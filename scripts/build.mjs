@@ -139,7 +139,13 @@ function checkManifest(manifest) {
   }
   manifest.files.forEach((file, index) => {
     const where = `files[${index}]${typeof file?.path === 'string' ? ` (${file.path})` : ''}`
-    if (!keys(file, ['path', 'sha256', 'sha512', 'url', 'curseforge', 'size', 'optional'], where))
+    if (
+      !keys(
+        file,
+        ['path', 'sha256', 'sha512', 'url', 'curseforge', 'size', 'optional', 'overwrite'],
+        where
+      )
+    )
       return
     if (!packPath(file.path))
       problem(`${where}: ścieżka musi leżeć w ${PACK_DIRS.join('/, ')}/ i mieć bezpieczne znaki`)
@@ -162,7 +168,32 @@ function checkManifest(manifest) {
       problem(`${where}: size musi być liczbą bajtów`)
     if (file.optional !== undefined && !groups.has(file.optional))
       problem(`${where}: nieznana grupa opcjonalna ${file.optional}`)
+    if (file.overwrite !== undefined && typeof file.overwrite !== 'boolean')
+      problem(`${where}: overwrite to true albo false`)
   })
+}
+
+// overwrite.txt: one path or pattern per line, relative to overrides/. * matches within a folder,
+// ** across folders, # starts a comment. Matching files get "overwrite": true in the manifest.
+function overwritePatterns() {
+  const path = join(ROOT, 'overwrite.txt')
+  if (!existsSync(path)) return []
+  return readFileSync(path, 'utf8')
+    .split(/\r?\n/)
+    .map((line) => line.replace(/#.*/, '').trim())
+    .filter(Boolean)
+    .map((pattern) => {
+      const source = pattern
+        .split('**')
+        .map((part) =>
+          part
+            .split('*')
+            .map((text) => text.replace(/[.+?^${}()|[\]\\]/g, '\\$&'))
+            .join('[^/]*')
+        )
+        .join('.*')
+      return { pattern, regex: new RegExp(`^${source}$`), used: false }
+    })
 }
 
 function checkPaths(files) {
@@ -198,6 +229,7 @@ function overrides() {
   const base = join(ROOT, 'overrides')
   if (!existsSync(base)) return []
   const repo = process.env.GITHUB_REPOSITORY || 'luki2428/meow-pack'
+  const patterns = overwritePatterns()
   let sha
   const files = []
   const walk = (dir, prefix) => {
@@ -217,6 +249,8 @@ function overrides() {
       }
       const bytes = readFileSync(full)
       sha ??= commit()
+      const forced = patterns.filter((entry) => entry.regex.test(path))
+      for (const entry of forced) entry.used = true
       files.push({
         path,
         sha256: createHash('sha256').update(bytes).digest('hex'),
@@ -224,11 +258,15 @@ function overrides() {
         url: `https://raw.githubusercontent.com/${repo}/${sha}/overrides/${path
           .split('/')
           .map(encodeURIComponent)
-          .join('/')}`
+          .join('/')}`,
+        ...(forced.length > 0 && { overwrite: true })
       })
     }
   }
   walk(base, '')
+  for (const entry of patterns)
+    if (!entry.used)
+      problem(`overwrite.txt: "${entry.pattern}" nie pasuje do żadnego pliku w overrides/`)
   if (files.length && !process.env.GITHUB_SHA)
     console.log(
       `Adresy plików z overrides/ wskazują commit ${sha.slice(0, 7)}. Zadziałają po wypchnięciu.`

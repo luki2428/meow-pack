@@ -1,0 +1,8 @@
+# Pliki z overrides/, które launcher przywraca do wersji z paczki przed każdym uruchomieniem gry,
+# także gdy zmienił je gracz albo sam mod. Pozostałe konfiguracje zachowują lokalne zmiany.
+# Jedna ścieżka albo wzorzec w linii, względem overrides/: * w obrębie folderu, ** w podfolderach.
+#
+# Przykłady:
+# config/create-server.toml
+# defaultconfigs/*.toml
+# kubejs/**

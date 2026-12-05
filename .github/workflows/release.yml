@@ -41,11 +41,11 @@ jobs:
             exit 0
           fi
           if git rev-parse -q --verify "refs/tags/v$version" >/dev/null; then
-            if git diff --quiet "v$version" HEAD -- manifest.json overrides; then
+            if git diff --quiet "v$version" HEAD -- manifest.json overrides overwrite.txt; then
               echo "::notice::Wersja $version jest już wydana i nic się w niej nie zmieniło."
               exit 0
             fi
-            echo "::error::manifest.json albo overrides/ zmieniły się od wydania $version. Podbij version w manifest.json, inaczej gracze nie dostaną zmian."
+            echo "::error::manifest.json, overrides/ albo overwrite.txt zmieniły się od wydania $version. Podbij version w manifest.json, inaczej gracze nie dostaną zmian."
             exit 1
           fi
           latest=$(gh release view --json tagName --jq .tagName 2>/dev/null || true)
