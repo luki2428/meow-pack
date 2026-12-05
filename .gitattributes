@@ -1,0 +1,3 @@
+* text=auto
+# Shipped byte for byte, so the checksum matches what raw.githubusercontent.com serves.
+overrides/** -text

@@ -1,0 +1,65 @@
+name: Paczka
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pack-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Tags and history, to see whether anything changed since the last release.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sprawdź paczkę i pobierz każdy plik
+        run: node scripts/build.mjs
+
+      - name: Wydaj nową wersję
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(node -p "require('./dist/manifest.json').version")
+          files=$(node -p "require('./dist/manifest.json').files.length")
+          if [ "$files" = "0" ]; then
+            echo "::notice::Paczka nie ma jeszcze plików. Wydanie pominięte."
+            exit 0
+          fi
+          if git rev-parse -q --verify "refs/tags/v$version" >/dev/null; then
+            if git diff --quiet "v$version" HEAD -- manifest.json overrides; then
+              echo "::notice::Wersja $version jest już wydana i nic się w niej nie zmieniło."
+              exit 0
+            fi
+            echo "::error::manifest.json albo overrides/ zmieniły się od wydania $version. Podbij version w manifest.json, inaczej gracze nie dostaną zmian."
+            exit 1
+          fi
+          latest=$(gh release view --json tagName --jq .tagName 2>/dev/null || true)
+          if [ -n "$latest" ]; then
+            node -e '
+              const [next, last] = process.argv.slice(1)
+              const [a, b] = [next, last].map((v) => v.split(".").map(Number))
+              if ((a[0] - b[0] || a[1] - b[1] || a[2] - b[2]) <= 0) {
+                console.log(`::error::Wersja ${next} nie jest nowsza od ostatniego wydania ${last}.`)
+                process.exit(1)
+              }
+            ' "$version" "${latest#v}"
+            gh release download "$latest" --pattern manifest.json --output dist/previous.json || true
+          fi
+          node scripts/notes.mjs dist/manifest.json dist/previous.json > dist/notes.md
+          gh release create "v$version" dist/manifest.json \
+            --target "$GITHUB_SHA" --title "$version" --notes-file dist/notes.md
