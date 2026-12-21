@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "minecraft": "1.21.1",
   "java": {
     "majorVersion": 21,
@@ -1365,6 +1365,24 @@
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
       "size": 1526850,
       "optional": "entity-culling"
+    },
+    {
+      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "sha512": "d9cb3396a0a33317d8622a21425e85a25792492457edd6f38235094b0b20a310fe07cfd90ea368307b897d6684e5eaac2688be6bcd5f7e9a42d1bb829cc0bd35",
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "size": 570318
+    },
+    {
+      "path": "mods/watermedia-3.0.4.jar",
+      "sha512": "057bf6a2fbc682277b7b47c2937ba85c43f51a365e6128beddc4941099862f2db4a6bbf4f858fc8481ae9fca1060a535e62cd9d709a702f35e9c7736a1c962e1",
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+      "size": 3481766
+    },
+    {
+      "path": "mods/watermedia_binaries-3.0.4.jar",
+      "sha512": "ddbcc16052cf1ae9868b771cecce043a85714a09ad37ceb283c40c0901445fcd4ec19bf8e07356bd199e758d4eea527b1de4b9f4a7d448a276f20097ad0d436f",
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+      "size": 152516392
     }
   ]
 }
