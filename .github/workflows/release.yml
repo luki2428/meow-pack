@@ -43,6 +43,11 @@ jobs:
           if git rev-parse -q --verify "refs/tags/v$version" >/dev/null; then
             if git diff --quiet "v$version" HEAD -- manifest.json overrides overwrite.txt; then
               echo "::notice::Wersja $version jest już wydana i nic się w niej nie zmieniło."
+              # A corrected changelog.json reaches players without a new version.
+              if [ -f dist/changelog.json ] && ! git diff --quiet "v$version" HEAD -- changelog.json; then
+                gh release upload "v$version" dist/changelog.json --clobber
+                echo "::notice::Zaktualizowano changelog.json w wydaniu $version."
+              fi
               exit 0
             fi
             echo "::error::manifest.json, overrides/ albo overwrite.txt zmieniły się od wydania $version. Podbij version w manifest.json, inaczej gracze nie dostaną zmian."
@@ -60,6 +65,9 @@ jobs:
             ' "$version" "${latest#v}"
             gh release download "$latest" --pattern manifest.json --output dist/previous.json || true
           fi
-          node scripts/notes.mjs dist/manifest.json dist/previous.json > dist/notes.md
-          gh release create "v$version" dist/manifest.json \
+          node scripts/notes.mjs dist/manifest.json dist/previous.json dist/changelog.json > dist/notes.md
+          # changelog.json sits next to manifest.json, where the launcher looks for it.
+          assets=(dist/manifest.json)
+          if [ -f dist/changelog.json ]; then assets+=(dist/changelog.json); fi
+          gh release create "v$version" "${assets[@]}" \
             --target "$GITHUB_SHA" --title "$version" --notes-file dist/notes.md

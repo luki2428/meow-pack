@@ -7,6 +7,7 @@ Paczka modów dla [Meow Launchera](https://github.com/luki2428/Meow-Launcher). L
 - `manifest.json`: wersja paczki, Minecraft, loader i lista modów. Każdy mod to adres pliku (np. na `cdn.modrinth.com`) z sumą kontrolną.
 - `overrides/`: pliki trzymane w repo: `config/`, `defaultconfigs/`, `kubejs/` oraz `mods/` dla modów spoza Modrinth. Trafiają do paczki bez zmian.
 - `overwrite.txt`: pliki z `overrides/`, które launcher przywraca do wersji z paczki przed każdą grą (opis niżej).
+- `changelog.json`: co nowego w każdej wersji, dla graczy. Dopisuje go launcher przy publikacji (opis niżej).
 - `scripts/build.mjs`: sprawdza paczkę według zasad launchera, pobiera każdy plik i porównuje sumy, a potem zapisuje gotowy `dist/manifest.json`.
 - `.github/workflows/release.yml`: po wypchnięciu na `main` buduje paczkę i publikuje wydanie `vX.Y.Z`.
 
@@ -30,6 +31,23 @@ Workflow odrzuca paczkę, która ich nie spełnia:
 - Bez źródeł `curseforge`: wymagałyby klucza API u każdego gracza.
 
 Pełny format manifestu, razem z grupami opcjonalnych modów: [docs/modpack.md](https://github.com/luki2428/Meow-Launcher/blob/main/docs/modpack.md).
+
+## Changelog
+
+Launcher przy każdej publikacji dopisuje do `changelog.json` wpis nowej wersji: notatkę twórcy i listę zmian ułożoną z różnic w paczce (nowe, usunięte i zaktualizowane mody, grupy opcjonalne, questy, KubeJS, konfiguracja). Workflow sprawdza plik i dołącza go do wydania obok `manifest.json`, a gracze widzą najnowszy wpis na ekranie głównym launchera i całą listę w zakładce Nowości.
+
+```json
+[
+  {
+    "id": "0.1.3",
+    "date": "2026-12-21",
+    "title": "Nowe mody opcjonalne",
+    "body": "- Nowe mody opcjonalne do włączenia w zakładce Paczka: Xaero's Minimap\n- Zmiany w questach"
+  }
+]
+```
+
+`id` to wersja paczki, `date` ma postać `RRRR-MM-DD`, `body` to zwykły tekst (linie zaczynające się od `- ` stają się listą). Wpis bez któregoś z tych pól workflow pomija z ostrzeżeniem, a plik, który nie jest listą, zatrzymuje budowanie. Poprawka samego `changelog.json` (np. literówka) nie wymaga nowej wersji: workflow podmienia go w ostatnim wydaniu.
 
 ## Nadpisywanie konfiguracji
 

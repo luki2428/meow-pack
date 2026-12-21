@@ -1,14 +1,22 @@
 #!/usr/bin/env node
 // Checks manifest.json against the rules of Meow Launcher, downloads every file to verify its
 // checksum, adds the files from overrides/ and writes dist/manifest.json, the file a release
-// publishes.
+// publishes. changelog.json, when present, is checked and copied to dist/changelog.json.
 //
 //   node scripts/build.mjs            full check, downloads every file
 //   node scripts/build.mjs --offline  rules and overrides only, no downloads
 
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
-import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  rmSync,
+  statSync,
+  writeFileSync
+} from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -31,6 +39,7 @@ const OPTIONAL_ID = /^[a-z0-9][a-z0-9_-]{0,63}$/
 const SHA256 = /^[a-f0-9]{64}$/i
 const SHA512 = /^[a-f0-9]{128}$/i
 const MAX_SIZE = 2 * 1024 ** 3
+const DATE = /^\d{4}-\d{2}-\d{2}$/
 const LOADERS = ['vanilla', 'fabric', 'forge', 'neoforge']
 
 const problems = []
@@ -211,6 +220,40 @@ function checkPaths(files) {
   }
 }
 
+// changelog.json: what players read in the launcher about each version. Meow Launcher writes it
+// when it publishes the pack. Entries the launcher would skip are left out with a warning; a file
+// that is not a JSON list stops the build.
+function changelog() {
+  const path = join(ROOT, 'changelog.json')
+  if (!existsSync(path)) return null
+  let entries
+  try {
+    entries = JSON.parse(readFileSync(path, 'utf8'))
+  } catch (error) {
+    problem(`changelog.json: ${error.message}`)
+    return null
+  }
+  if (!Array.isArray(entries)) {
+    problem('changelog.json: oczekiwano listy wpisów')
+    return null
+  }
+  return entries.flatMap((entry, index) => {
+    if (
+      isObject(entry) &&
+      isText(entry.id, 1, 100) &&
+      typeof entry.date === 'string' &&
+      DATE.test(entry.date) &&
+      isText(entry.title, 1, 200) &&
+      isText(entry.body, 1, 10000)
+    )
+      return [{ id: entry.id, date: entry.date, title: entry.title, body: entry.body }]
+    console.log(
+      `::warning::changelog.json: wpis ${index + 1} nie ma poprawnych pól id, date (RRRR-MM-DD), title i body. Launcher go pominie.`
+    )
+    return []
+  })
+}
+
 function commit() {
   if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA
   try {
@@ -350,6 +393,7 @@ const extra = overrides()
 const files = Array.isArray(manifest.files) ? manifest.files.map((file) => ({ ...file })) : []
 checkPaths([...files, ...extra])
 if (files.length + extra.length > 10000) problem('Paczka może mieć najwyżej 10000 plików')
+const news = changelog()
 
 if (!problems.length && !OFFLINE && files.length) await verify(files)
 
@@ -377,3 +421,7 @@ console.log(
   `Paczka ${output.version}: ${output.files.length} plików (modów: ${mods}, z overrides/: ${extra.length}), ${megabytes(bytes)}${OFFLINE ? ', bez pobierania' : ''}`
 )
 console.log('Zapisano dist/manifest.json')
+if (news) {
+  writeFileSync(join(ROOT, 'dist/changelog.json'), `${JSON.stringify(news, null, 2)}\n`)
+  console.log(`Zapisano dist/changelog.json (wpisów: ${news.length})`)
+} else rmSync(join(ROOT, 'dist/changelog.json'), { force: true })
