@@ -1,7 +1,7 @@
 {
 	id: "76FECF65E64E04C8"
 	group: "38885BDA2FBCB3BE"
-	order_index: 15
+	order_index: 16
 	filename: "industrial_foregoing"
 	icon: { id: "industrialforegoing:machine_frame_simple" }
 	default_hide_dependency_lines: false
@@ -61,18 +61,18 @@
 			id: "1A9C8090FF98ECFB"
 			x: 6.00d
 			y: -1.60d
-			icon: { id: "industrialforegoing:biofuel_generator" }
 			dependencies: ["5B1396211E1C94F1"]
 			tasks: [{ id: "3317E12CB35D706C", type: "item", item: { count: 1, id: "industrialforegoing:bioreactor" }, count: 1L }, { id: "3E44C501C047830A", type: "item", item: { count: 1, id: "industrialforegoing:biofuel_generator" }, count: 1L }]
+			icon: { id: "industrialforegoing:biofuel_generator" }
 			rewards: [{ id: "5E19C17BD3FA0507", type: "item", item: { count: 1, id: "minecraft:wheat_seeds" }, count: 32 }, { id: "78BA1DA9A2E72DF0", type: "xp", xp: 50 }]
 		}
 		{
 			id: "1716C26550A88745"
 			x: 8.00d
 			y: -1.60d
-			icon: { id: "industrialforegoing:plant_gatherer" }
 			dependencies: ["5B1396211E1C94F1"]
 			tasks: [{ id: "11B050D272FBAC28", type: "item", item: { count: 1, id: "industrialforegoing:plant_gatherer" }, count: 1L }, { id: "696C576129C5C093", type: "item", item: { count: 1, id: "industrialforegoing:plant_sower" }, count: 1L }]
+			icon: { id: "industrialforegoing:plant_gatherer" }
 			rewards: [{ id: "18196710A3CEF572", type: "item", item: { count: 1, id: "industrialforegoing:fertilizer" }, count: 16 }, { id: "348E79E86A8F31AA", type: "xp", xp: 50 }]
 		}
 		{
@@ -144,9 +144,9 @@
 			id: "3FFC0F9F57940C4B"
 			x: 12.00d
 			y: 3.20d
-			icon: { id: "industrialforegoing:infinity_drill" }
 			dependencies: ["713465D6DF3A6D4F"]
 			tasks: [{ id: "5AE122209B0CED48", type: "item", item: { count: 1, id: "industrialforegoing:infinity_drill" }, count: 1L }, { id: "6DD3E5D9F8CA6489", type: "item", item: { count: 1, id: "industrialforegoing:infinity_charger" }, count: 1L }]
+			icon: { id: "industrialforegoing:infinity_drill" }
 			rewards: [{ id: "5D0D69F2C2B790CE", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 4 }, { id: "2531D3D592D80DE9", type: "xp", xp: 100 }]
 		}
 		{
@@ -171,18 +171,18 @@
 			x: 16.00d
 			y: 1.60d
 			optional: true
-			icon: { id: "industrialforegoingsouls:soul_laser_base" }
 			dependencies: ["3BD6B6D4E0DC123E"]
 			tasks: [{ id: "27F48DF78DBE0A68", type: "item", item: { count: 1, id: "industrialforegoingsouls:soul_laser_base" }, count: 1L }, { id: "4896275A31CE7EE1", type: "item", item: { count: 1, id: "industrialforegoingsouls:soul_surge" }, count: 1L }]
+			icon: { id: "industrialforegoingsouls:soul_laser_base" }
 			rewards: [{ id: "12C54A5D1532C1E7", type: "item", item: { count: 1, id: "minecraft:echo_shard" }, count: 2 }, { id: "1F17685FD37FADE3", type: "xp", xp: 75 }]
 		}
 		{
 			id: "10E5ADAFAC457AC9"
 			x: 16.00d
 			y: -1.60d
-			icon: { id: "industrialforegoing:fluid_laser_base" }
 			dependencies: ["3BD6B6D4E0DC123E"]
 			tasks: [{ id: "2668CC3EF81BE632", type: "item", item: { count: 1, id: "industrialforegoing:fluid_laser_base" }, count: 1L }, { id: "3C5E86736437C7F2", type: "item", item: { count: 1, id: "industrialforegoing:stasis_chamber" }, count: 1L }]
+			icon: { id: "industrialforegoing:fluid_laser_base" }
 			rewards: [{ id: "1B2127B910EE80B2", type: "item", item: { count: 1, id: "minecraft:soul_sand" }, count: 8 }, { id: "3E1853402A702F43", type: "xp", xp: 75 }]
 		}
 		{

@@ -1,7 +1,7 @@
 {
 	id: "339D620B5FC53D66"
 	group: "5EB5D9AB5BA7941E"
-	order_index: 30
+	order_index: 31
 	filename: "the_end"
 	icon: { id: "minecraft:dragon_head" }
 	default_hide_dependency_lines: false
@@ -28,9 +28,9 @@
 			id: "450BA7B87F69E9A8"
 			x: 2.00d
 			y: 0.00d
-			icon: { id: "minecraft:end_portal_frame" }
 			dependencies: ["41B4C5F5B489A324"]
 			tasks: [{ id: "63BB47444149C4F1", type: "structure", structure: "betterstrongholds:stronghold" }]
+			icon: { id: "minecraft:end_portal_frame" }
 			rewards: [{ id: "3F6492E3743CEAAF", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 32 }, { id: "20B2710192A186C9", type: "xp", xp: 50 }]
 		}
 		{
@@ -39,9 +39,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "minecraft:end_stone" }
 			dependencies: ["450BA7B87F69E9A8"]
 			tasks: [{ id: "6101F1DEECB4D2DA", type: "dimension", dimension: "minecraft:the_end" }]
+			icon: { id: "minecraft:end_stone" }
 			rewards: [{ id: "2D569563CEC48DA1", type: "xp", xp: 50 }]
 		}
 		{
@@ -59,9 +59,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.70d
-			icon: { id: "minecraft:dragon_head" }
 			dependencies: ["2FF63F685C176874"]
 			tasks: [{ id: "2F3A0A652FBD7243", type: "kill", entity: "minecraft:ender_dragon", value: 1L }]
+			icon: { id: "minecraft:dragon_head" }
 			rewards: [{ id: "5E812F05E439B199", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }, { id: "4F7ABDBDD79AA9C2", type: "xp", xp: 100 }]
 		}
 		{
@@ -93,9 +93,9 @@
 			id: "24BAF10C81952303"
 			x: 9.00d
 			y: 0.00d
-			icon: { id: "minecraft:ender_pearl" }
 			dependencies: ["19BADFDA2DE96077"]
 			tasks: [{ id: "609489761FCD1E29", type: "biome", biome: "minecraft:end_highlands" }]
+			icon: { id: "minecraft:ender_pearl" }
 			rewards: [{ id: "36560E7554D01DAE", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 8 }, { id: "16EE478AD1D33F91", type: "xp", xp: 50 }]
 		}
 		{
@@ -111,18 +111,18 @@
 			id: "15693CE6C29BAD40"
 			x: 11.00d
 			y: 0.00d
-			icon: { id: "minecraft:purpur_block" }
 			dependencies: ["24BAF10C81952303"]
 			tasks: [{ id: "1A720BB7E8D57A3A", type: "structure", structure: "minecraft:end_city" }]
+			icon: { id: "minecraft:purpur_block" }
 			rewards: [{ id: "5CB535595C6B711D", type: "xp", xp: 50 }]
 		}
 		{
 			id: "2AACA3B2015D93A0"
 			x: 11.00d
 			y: -1.80d
-			icon: { id: "minecraft:shulker_box" }
 			dependencies: ["15693CE6C29BAD40"]
 			tasks: [{ id: "4D09AA7BC06CCC81", type: "item", item: { count: 1, id: "minecraft:shulker_shell" }, count: 4L }, { id: "4BB2A074AF794304", type: "item", item: { count: 1, id: "minecraft:shulker_box" }, count: 1L }]
+			icon: { id: "minecraft:shulker_box" }
 			rewards: [{ id: "2D97DFAB77CACAFD", type: "xp", xp: 50 }]
 		}
 		{
@@ -139,9 +139,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "draconicevolution:draconium_ingot" }
 			dependencies: ["14597A3249E7C42E"]
 			tasks: [{ id: "116FCBF0C954E53B", type: "checkmark" }]
+			icon: { id: "draconicevolution:draconium_ingot" }
 			rewards: [{ id: "1D6908AF732EC4F4", type: "xp", xp: 50 }]
 		}
 	]

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.2.0",
   "minecraft": "1.21.1",
   "java": {
     "majorVersion": 21,
@@ -9,6 +9,50 @@
     "type": "neoforge",
     "version": "21.1.268"
   },
+  "optional": [
+    {
+      "id": "journeymap",
+      "name": "JourneyMap",
+      "description": "Minimapa i pełna mapa świata z punktami nawigacyjnymi. Możesz ją wyłączyć, jeśli wolisz samą mapę FTB Chunks.",
+      "default": true
+    },
+    {
+      "id": "xaeros-minimap",
+      "name": "Xaero's Minimap i World Map",
+      "description": "Alternatywna minimapa i pełna mapa świata z punktami nawigacyjnymi. Jeśli je włączysz, wyłącz JourneyMap, żeby nie mieć dwóch map naraz.",
+      "default": false
+    },
+    {
+      "id": "iris",
+      "name": "Iris Shaders",
+      "description": "Obsługa shaderów. Wyłącz, jeśli masz słabszy komputer albo gra wysypuje się przez sterowniki karty graficznej.",
+      "default": true
+    },
+    {
+      "id": "dark-mode",
+      "name": "Dark Mode Everywhere",
+      "description": "Ciemny motyw okien i menu w grze.",
+      "default": true
+    },
+    {
+      "id": "narzedzia",
+      "name": "Chunky i spark",
+      "description": "Narzędzia techniczne: Chunky generuje świat z wyprzedzeniem w grze jednoosobowej, spark pomaga znaleźć przyczynę lagów. Na serwerze nie są potrzebne u gracza.",
+      "default": false
+    },
+    {
+      "id": "inventory-profiles-next",
+      "name": "Inventory Profiles Next",
+      "description": "Sortowanie ekwipunku i skrzyń, zablokowane sloty, przenoszenie pasujących przedmiotów i zestawy ekwipunku.",
+      "default": false
+    },
+    {
+      "id": "entity-culling",
+      "name": "Entity Culling",
+      "description": "Nie rysuje mobów i bloków ukrytych za ścianami, co poprawia wydajność w dużych bazach.",
+      "default": false
+    }
+  ],
   "files": [
     {
       "path": "mods/Ad Astra Asteroid Belt 1.21.1.jar",
@@ -68,7 +112,8 @@
       "path": "mods/Chunky-NeoForge-1.4.23.jar",
       "sha512": "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7",
       "url": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
-      "size": 340572
+      "size": 340572,
+      "optional": "narzedzia"
     },
     {
       "path": "mods/CodeChickenLib-1.21.1-4.6.1.529.jar",
@@ -620,7 +665,8 @@
       "path": "mods/darkmodeeverywhere-neoforge-1.21.1-1.4.0.jar",
       "sha512": "1f8a16805638e00ae3d875d9c7a04e1f7a9423d732f6c9161e22d1b6e6691e28e766cf4904d17c2ce459ecb526ea79a410cf0a53b1c40b246a14691612cad375",
       "url": "https://cdn.modrinth.com/data/k3lrwGqk/versions/PEHRE9ut/darkmodeeverywhere-neoforge-1.21.1-1.4.0.jar",
-      "size": 39416
+      "size": 39416,
+      "optional": "dark-mode"
     },
     {
       "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
@@ -764,7 +810,8 @@
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
-      "size": 2540723
+      "size": 2540723,
+      "optional": "iris"
     },
     {
       "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -776,7 +823,8 @@
       "path": "mods/journeymap-neoforge-1.21.1-6.0.11.jar",
       "sha512": "0e8b530c9b3f9ef0bceb1b2fe2aff00c3d52b8bc1834e697f3bea926fc9d76463ed11f1ab15c6fc2ddcdb7e0010a3e9b7cb858bf56d811db768d318ff63ae7b5",
       "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/qolm27Hq/journeymap-neoforge-1.21.1-6.0.11.jar",
-      "size": 4343288
+      "size": 4343288,
+      "optional": "journeymap"
     },
     {
       "path": "mods/justenoughbreeding-neoforge-1.21.1-3.3.1.jar",
@@ -1124,7 +1172,8 @@
       "path": "mods/spark-1.10.124-neoforge.jar",
       "sha512": "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4",
       "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
-      "size": 3642581
+      "size": 3642581,
+      "optional": "narzedzia"
     },
     {
       "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
@@ -1197,6 +1246,125 @@
       "sha512": "00d14ed0e63c18ea5566cc691efe2a49f9eb024701251f212a78541b545926a72d3d6f85ef0c578117150a445f9b95944569094e899110daa8e5aac3d6dddffb",
       "url": "https://cdn.modrinth.com/data/nCk7Sfz8/versions/WXZ06Rhq/wirelesschargers-1.0.9a-neoforge-mc1.21.jar",
       "size": 315836
+    },
+    {
+      "path": "mods/almostunified-neoforge-1.21.1-1.5.0.jar",
+      "sha512": "80b8bbeb3e04a1899c78d27b06708a4022f9fe69659c432c9f903eecb022b32981ad6159b33022c626e9eda8c14317e040ed7fb0bc628e2b8f757315e8f466ab",
+      "url": "https://cdn.modrinth.com/data/sdaSaQEz/versions/EFuxmU6A/almostunified-neoforge-1.21.1-1.5.0.jar",
+      "size": 296592
+    },
+    {
+      "path": "mods/polymorph-neoforge-1.2.0+1.21.1.jar",
+      "sha512": "dce77fffebae80532fec39d35c9c8b5817ba756bb03569022cc0854a8a6cf1868690f91451b587bd60d813e8403b5de91adbc324796bc423ef28deecfb13c775",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/9yWvrF5o/polymorph-neoforge-1.2.0%2B1.21.1.jar",
+      "size": 172671
+    },
+    {
+      "path": "mods/create_power_loader-2.0.5-mc1.21.1.jar",
+      "sha512": "e4f06cfe79eafa538a2edf45d0b173051475f2a20d6c2352668f6980f4433078f2cdd8ffdd047984c30dfd903142ea37eadde48ff71a3892f18154662f20eb57",
+      "url": "https://cdn.modrinth.com/data/wPQ6GgFE/versions/3Y4r0ItR/create_power_loader-2.0.5-mc1.21.1.jar",
+      "size": 442369
+    },
+    {
+      "path": "mods/sablepowerloadercompat-1.0.1.jar",
+      "sha512": "be9c4afd61d6285f49b4b4d5ac0cf78921452bfffb9afc98f3f8ce3d2ee996f6a108da45f9059436e8a36ab26dfe1d1e9d05221fe3e5e230d9708c1ceca092c9",
+      "url": "https://cdn.modrinth.com/data/2OkHvb6D/versions/sqXcd1eI/sablepowerloadercompat-1.0.1.jar",
+      "size": 16754
+    },
+    {
+      "path": "mods/functionalstoragecreateaero-1.0.0.jar",
+      "sha512": "22bebc848b4ab01e8c2fb3e5287cfac950162ee01397aae5a5819d210741b580023e78820f94997dc466b2c68dea5e27d395fae351dc4b9d4d74bd275f20783f",
+      "url": "https://cdn.modrinth.com/data/DvdmuWPu/versions/3x3kSOMY/functionalstoragecreateaero-1.0.0.jar",
+      "size": 39630
+    },
+    {
+      "path": "mods/everycomp-1.21-2.11.65-neoforge.jar",
+      "sha512": "74fe6c6ff344a26b92696963ec76dbe57efd5b01d20c636e20116bf8a1842357f22c80e4bfdb56bda678c617ee2452446502fa76b1ad643f69edce0c7bc28ff0",
+      "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/nXLlio7p/everycomp-1.21-2.11.65-neoforge.jar",
+      "size": 2480640
+    },
+    {
+      "path": "mods/garnished-2.1.9.2+1.21.1-neoforged.jar",
+      "sha512": "fe29eb676d6534e0063d1b7468130ad298bd40ac4c9e6703aee622d504da3cdca943dce22a815921d6291bf2f08a431ae671d6d165aaa5d9b4a5bc540928f6b6",
+      "url": "https://cdn.modrinth.com/data/6e2SlzR4/versions/EKUHxs6i/garnished-2.1.9.2%2B1.21.1-neoforged.jar",
+      "size": 3725336
+    },
+    {
+      "path": "mods/modular-routers-13.2.7+mc1.21.1.jar",
+      "sha512": "d5f560dadcc5c622fd41ab39ff5aad52503b57dfd8cee9213884b4772f9a73efc3135ddc3e129e5d915bf694d0cde2c1f630233bfd4b5a2b28b9044a5c59c22e",
+      "url": "https://cdn.modrinth.com/data/EuTS81Z3/versions/6qMDJ0mn/modular-routers-13.2.7%2Bmc1.21.1.jar",
+      "size": 1285765
+    },
+    {
+      "path": "mods/AetherVillages-1.21.1-1.0.8-neoforge.jar",
+      "sha512": "6721d6fcc1b3d5135facef730cdcca3accbae7e8f9a241b3ac2120242d8b8b6b91de5770a84edda57de16a041a8b8025dac6d7d21527a2d782dc844221c4e8b3",
+      "url": "https://cdn.modrinth.com/data/3P2XnNW6/versions/9l6te4eG/AetherVillages-1.21.1-1.0.8-neoforge.jar",
+      "size": 647447
+    },
+    {
+      "path": "mods/deep_aether-1.21.1-1.1.5.1.jar",
+      "sha512": "f848fee0a8a73d0696bf721753af1b752b067791900a19a949ce9faa0adcf1f03b29f44e5ea945404c4505891b14dadab89009253cd31cc85c241c07fe9c5684",
+      "url": "https://cdn.modrinth.com/data/gcHIih5B/versions/MSW5emg8/deep_aether-1.21.1-1.1.5.1.jar",
+      "size": 46236011
+    },
+    {
+      "path": "mods/irons_lib-1.21.1-2.5.0.jar",
+      "sha512": "38a3ca43d4056e5d80be54893049bef6d3418af4b6027e94833e2a3cecbae841dcfe77597e99047b9dd334c9b6c5a3898b561466e4e598fb59a83dc7d34ba3ee",
+      "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar",
+      "size": 515870
+    },
+    {
+      "path": "mods/irons_spellbooks-1.21.1-3.16.5.jar",
+      "sha512": "fc8eb198ee072765719ad520a45324ebc35df22b6323d689ae814a033953dd7ed378da713605fc698ac2962cead56f58f3bf5d0e1f0e86604c6fa429fdb7ffec",
+      "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar",
+      "size": 14079219
+    },
+    {
+      "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "sha512": "fc843ef350c4af6748d9fd6ecd3c28f96262cf46d46a8329029f49ea4f9eb87238113a8a415e8bba2c4f346c718bf450194f6f5823dfbf1ae7312529a81c3e5c",
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+      "size": 1223197
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+      "size": 203149
+    },
+    {
+      "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "sha512": "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "size": 2186351,
+      "optional": "xaeros-minimap"
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "size": 1427078,
+      "optional": "xaeros-minimap"
+    },
+    {
+      "path": "mods/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "sha512": "521296cc7e4fa48e06eb0c00d430968c7b879946db5b02e632cc724672759ac152e11bd9d320bd09f7418edd6fe4ece521a1a2cac49d7f5687519c69a0bcbf12",
+      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "size": 1295466,
+      "optional": "inventory-profiles-next"
+    },
+    {
+      "path": "mods/libIPN-neoforge-1.21.1-6.6.3.jar",
+      "sha512": "89383465eb8dfa296e7518dd0e6ddc1a242f4537a3183425f2319c79a3e97843ded0f5e13f86b095f2f09beacd2a1f249f554e0f4e18291209720826031a8b93",
+      "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/BGe4KMlE/libIPN-neoforge-1.21.1-6.6.3.jar",
+      "size": 626146,
+      "optional": "inventory-profiles-next"
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "sha512": "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "size": 1526850,
+      "optional": "entity-culling"
     }
   ]
 }

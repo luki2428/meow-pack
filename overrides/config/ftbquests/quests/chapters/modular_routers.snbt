@@ -1,0 +1,105 @@
+{
+	id: "77F0897CD0DE18A1"
+	group: "3EC4F57E1C5A360B"
+	order_index: 12
+	filename: "modular_routers"
+	icon: { id: "modularrouters:modular_router" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "404687151D52E7AD", image: "meowsmp:textures/quests/banner_age3.png", x: 6.00d, y: -4.40d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "197628CCB6757A98", image: "modularrouters:item/module/sender_module_3", x: 12.60d, y: -2.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "21427D86490990E7", image: "mekanisticrouters:item/module/chemical_module_mk1", x: 12.60d, y: 2.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "1FDDF4A39470577F"
+			x: 0.00d
+			y: 0.00d
+			dependencies: ["4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "2787B252A1FAA0E7", type: "item", item: { count: 1, id: "modularrouters:blank_module" }, count: 4L }]
+			rewards: [{ id: "3727BB66A2F655BB", type: "item", item: { count: 1, id: "minecraft:paper" }, count: 16 }, { id: "3852B8EA293987AC", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2833D30C68B7C62C"
+			x: 2.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.40d
+			dependencies: ["1FDDF4A39470577F"]
+			tasks: [{ id: "122F04D1E1C656D5", type: "item", item: { count: 1, id: "modularrouters:modular_router" }, count: 2L }]
+			rewards: [{ id: "31DB1822220F56E8", type: "xp", xp: 50 }]
+		}
+		{
+			id: "794053A3DA66D2EF"
+			x: 4.00d
+			y: -1.60d
+			dependencies: ["2833D30C68B7C62C"]
+			tasks: [{ id: "4AB1493F497CE2B8", type: "item", item: { count: 1, id: "modularrouters:sender_module_1" }, count: 1L }]
+			rewards: [{ id: "472E2AFCEE7EC257", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }, { id: "7419756F3FF9AD4E", type: "xp", xp: 25 }]
+		}
+		{
+			id: "374DE0E4B92CA1AE"
+			x: 4.00d
+			y: 0.00d
+			dependencies: ["2833D30C68B7C62C"]
+			tasks: [{ id: "3B890F1A102A472A", type: "item", item: { count: 1, id: "modularrouters:puller_module_1" }, count: 1L }]
+			rewards: [{ id: "6BDD3D4CD4AAFC8B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1353EB66A2E50ECD"
+			x: 4.00d
+			y: 1.60d
+			dependencies: ["2833D30C68B7C62C"]
+			tasks: [{ id: "37E02AC71F3EC17D", type: "item", item: { count: 1, id: "modularrouters:placer_module" }, count: 1L }, { id: "1FE4BDD9E782A0E4", type: "item", item: { count: 1, id: "modularrouters:vacuum_module" }, count: 1L }]
+			icon: { id: "modularrouters:vacuum_module" }
+			rewards: [{ id: "297B4900809141A8", type: "xp", xp: 50 }]
+		}
+		{
+			id: "60FDBDF4F3E8CB8E"
+			x: 6.00d
+			y: 0.00d
+			dependencies: ["374DE0E4B92CA1AE"]
+			tasks: [{ id: "2B5D9A499D70228E", type: "item", item: { count: 1, id: "modularrouters:speed_upgrade" }, count: 2L }, { id: "122A00830576BFD4", type: "item", item: { count: 1, id: "modularrouters:stack_upgrade" }, count: 1L }]
+			icon: { id: "modularrouters:speed_upgrade" }
+			rewards: [{ id: "289CE50E71A57241", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 4 }, { id: "36C70983732A072A", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1D3BAFE3CF82F155"
+			x: 8.00d
+			y: -1.60d
+			optional: true
+			dependencies: ["60FDBDF4F3E8CB8E"]
+			tasks: [{ id: "725350E99857C812", type: "item", item: { count: 1, id: "modularrouters:tag_filter" }, count: 1L }]
+			rewards: [{ id: "72B42D6FBFE131C2", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4533F86D4DD4EC95"
+			x: 8.00d
+			y: 1.60d
+			dependencies: ["60FDBDF4F3E8CB8E"]
+			tasks: [{ id: "718BD77DBA3D7B8A", type: "item", item: { count: 1, id: "modularrouters:fluid_module" }, count: 1L }, { id: "7F7C14E65689F80F", type: "item", item: { count: 1, id: "modularrouters:energy_output_module" }, count: 1L }]
+			icon: { id: "modularrouters:fluid_module" }
+			rewards: [{ id: "2790D9C54FD1B6F4", type: "xp", xp: 50 }]
+		}
+		{
+			id: "79620C6E0E347C73"
+			x: 10.00d
+			y: 1.60d
+			optional: true
+			dependencies: ["4533F86D4DD4EC95", "36F9272373F738C0"]
+			tasks: [{ id: "7DAC87C9C86068AA", type: "item", item: { count: 1, id: "mekanisticrouters:chemical_module_mk1" }, count: 1L }]
+			rewards: [{ id: "7FDED39D19BD0C4B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3137573AD4F1867A"
+			x: 10.00d
+			y: -3.00d
+			optional: true
+			dependencies: ["794053A3DA66D2EF", "1671340A5ACA245D"]
+			tasks: [{ id: "34179521BABCB052", type: "item", item: { count: 1, id: "modularrouters:sender_module_3" }, count: 1L }]
+			rewards: [{ id: "61FE65A14D9811D0", type: "xp", xp: 100 }]
+		}
+	]
+}

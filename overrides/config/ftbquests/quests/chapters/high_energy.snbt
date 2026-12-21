@@ -1,7 +1,7 @@
 {
 	id: "299B0157079906C4"
 	group: "79124BE20F43D124"
-	order_index: 25
+	order_index: 26
 	filename: "high_energy"
 	icon: { id: "kubejs:fusion_mechanism" }
 	default_hide_dependency_lines: false

@@ -51,9 +51,9 @@
 			id: "6CED0F8538C12AA1"
 			x: 4.00d
 			y: 0.40d
-			icon: { id: "create:encased_fan" }
 			dependencies: ["42DB78FC9B5DD941", "24F879EF8A242EC5"]
 			tasks: [{ id: "72611ED93B9F0FE7", type: "item", item: { count: 1, id: "minecraft:iron_nugget" }, count: 36L }]
+			icon: { id: "create:encased_fan" }
 			rewards: [{ id: "35EA9443A887C3FA", type: "xp", xp: 50 }]
 		}
 		{
@@ -84,9 +84,9 @@
 			id: "7EA70ACFC5167C07"
 			x: 4.00d
 			y: 3.20d
-			icon: { id: "create:andesite_funnel" }
 			dependencies: ["60496049E089281E"]
 			tasks: [{ id: "1AD2782B89F0A461", type: "item", item: { count: 1, id: "create:andesite_funnel" }, count: 2L }, { id: "54703ECA34109ACF", type: "item", item: { count: 1, id: "create:andesite_tunnel" }, count: 2L }]
+			icon: { id: "create:andesite_funnel" }
 			rewards: [{ id: "2E4D7A367D81D4A0", type: "xp", xp: 25 }]
 		}
 		{
@@ -102,9 +102,9 @@
 			id: "12F873EDBC1F6303"
 			x: 6.00d
 			y: 1.40d
-			icon: { id: "create:mechanical_pump" }
 			dependencies: ["4865CAC0FEFE38FD"]
 			tasks: [{ id: "4B7652465CA3FE4F", type: "item", item: { count: 1, id: "create:mechanical_pump" }, count: 1L }, { id: "77B680A1081B1597", type: "item", item: { count: 1, id: "create:fluid_pipe" }, count: 8L }, { id: "566F03907CFEDA6E", type: "item", item: { count: 1, id: "create:fluid_tank" }, count: 2L }]
+			icon: { id: "create:mechanical_pump" }
 			rewards: [{ id: "634E8181626F9F8D", type: "xp", xp: 25 }]
 		}
 		{
@@ -172,9 +172,9 @@
 			y: -3.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "minecraft:netherrack" }
 			dependencies: ["6CED0F8538C12AA1", "1EF9E5CAC754CB06"]
 			tasks: [{ id: "5F02FF16DAD322F9", type: "checkmark" }]
+			icon: { id: "minecraft:netherrack" }
 			rewards: [{ id: "4691FF9166693617", type: "item", item: { count: 1, id: "minecraft:flint_and_steel" }, count: 1 }, { id: "4927CB82EC6B2F78", type: "xp", xp: 50 }]
 		}
 	]

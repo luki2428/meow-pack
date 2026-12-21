@@ -88,9 +88,9 @@
 			x: 2.00d
 			y: 3.00d
 			optional: true
-			icon: { id: "create:windmill_bearing" }
 			dependencies: ["3D7F43977DC11D59"]
 			tasks: [{ id: "7EF06E3F7F8C8B6D", type: "item", item: { count: 1, id: "create:windmill_bearing" }, count: 1L }, { id: "2CA30E627A0813CB", type: "item", item: { count: 1, id: "create:white_sail" }, count: 12L }]
+			icon: { id: "create:windmill_bearing" }
 			rewards: [{ id: "18E61F93D4BB9D06", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 8 }, { id: "6C1655C5BB74773C", type: "xp", xp: 25 }]
 		}
 		{
@@ -142,7 +142,8 @@
 			x: 10.00d
 			y: -1.00d
 			dependencies: ["7D6BD99A218B0B38"]
-			tasks: [{ id: "2AF3EADB4549B972", type: "item", item: { count: 1, id: "create:iron_sheet" }, count: 8L }]
+			tasks: [{ id: "2AF3EADB4549B972", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:plates/iron)" } }, count: 8L }]
+			icon: { id: "create:iron_sheet" }
 			rewards: [{ id: "25E4E3CF0312D345", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }, { id: "50A750B5D6E08379", type: "xp", xp: 25 }]
 		}
 		{
@@ -185,9 +186,9 @@
 			y: -1.20d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "create:millstone" }
 			dependencies: ["46392364536121A4"]
 			tasks: [{ id: "128D82F37FA7F95F", type: "checkmark" }]
+			icon: { id: "create:millstone" }
 			rewards: [{ id: "7864FC608E3842FF", type: "xp", xp: 25 }]
 		}
 	]

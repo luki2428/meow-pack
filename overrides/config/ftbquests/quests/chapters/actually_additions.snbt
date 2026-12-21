@@ -61,9 +61,9 @@
 			id: "7951388AFFA746EB"
 			x: 8.00d
 			y: -1.40d
-			icon: { id: "actuallyadditions:enori_crystal" }
 			dependencies: ["1BEAE3F9E6F8D935"]
 			tasks: [{ id: "5AED13145D529F85", type: "item", item: { count: 1, id: "actuallyadditions:enori_crystal" }, count: 8L }, { id: "64DFDBE0FA52F20C", type: "item", item: { count: 1, id: "actuallyadditions:void_crystal" }, count: 4L }, { id: "6B7977F177A47710", type: "item", item: { count: 1, id: "actuallyadditions:palis_crystal" }, count: 4L }, { id: "2B841397711EBDDF", type: "item", item: { count: 1, id: "actuallyadditions:diamatine_crystal" }, count: 2L }, { id: "12AE668F7A28E57A", type: "item", item: { count: 1, id: "actuallyadditions:emeradic_crystal" }, count: 2L }]
+			icon: { id: "actuallyadditions:enori_crystal" }
 			rewards: [{ id: "23E1CC03739ECF2D", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16 }, { id: "21429964C84A4D12", type: "xp", xp: 50 }]
 		}
 		{
@@ -71,9 +71,9 @@
 			x: 8.00d
 			y: 1.40d
 			optional: true
-			icon: { id: "actuallyadditions:lens" }
 			dependencies: ["1BEAE3F9E6F8D935"]
 			tasks: [{ id: "24E36B568C5FDC2F", type: "item", item: { count: 1, id: "actuallyadditions:lens" }, count: 1L }, { id: "2B44482175C7B86A", type: "item", item: { count: 1, id: "actuallyadditions:lens_of_color" }, count: 1L }]
+			icon: { id: "actuallyadditions:lens" }
 			rewards: [{ id: "5D259D4C96E5B757", type: "xp", xp: 25 }]
 		}
 		{
@@ -89,9 +89,9 @@
 			id: "192EA984925AA657"
 			x: 10.00d
 			y: 0.00d
-			icon: { id: "actuallyadditions:advanced_coil" }
 			dependencies: ["7B4A318B168C9C1B"]
 			tasks: [{ id: "1971AD9E1736F780", type: "item", item: { count: 1, id: "actuallyadditions:basic_coil" }, count: 4L }, { id: "5C62D08836DB6C0D", type: "item", item: { count: 1, id: "actuallyadditions:advanced_coil" }, count: 2L }]
+			icon: { id: "actuallyadditions:advanced_coil" }
 			rewards: [{ id: "4DCD205E3ECC1F24", type: "item", item: { count: 1, id: "minecraft:gold_nugget" }, count: 16 }, { id: "5FAB3852778C14DE", type: "xp", xp: 50 }]
 		}
 		{
@@ -106,9 +106,9 @@
 			id: "561D33F1C9729032"
 			x: 10.00d
 			y: -2.80d
-			icon: { id: "actuallyadditions:laser_relay" }
 			dependencies: ["192EA984925AA657"]
 			tasks: [{ id: "1B385F6D8915467B", type: "item", item: { count: 1, id: "actuallyadditions:laser_relay" }, count: 4L }, { id: "4EB55707846D8DA2", type: "item", item: { count: 1, id: "actuallyadditions:laser_wrench" }, count: 1L }]
+			icon: { id: "actuallyadditions:laser_relay" }
 			rewards: [{ id: "67589DB44E3B5894", type: "item", item: { count: 1, id: "minecraft:obsidian" }, count: 8 }, { id: "27EB85C147876ED4", type: "xp", xp: 50 }]
 		}
 		{
@@ -132,9 +132,9 @@
 			id: "2D68FCB1D0138263"
 			x: 12.00d
 			y: 0.00d
-			icon: { id: "actuallyadditions:empowerer" }
 			dependencies: ["192EA984925AA657"]
 			tasks: [{ id: "22E3E677700B78D9", type: "item", item: { count: 1, id: "actuallyadditions:empowerer" }, count: 1L }, { id: "7DE6E9760A3A03FE", type: "item", item: { count: 1, id: "actuallyadditions:display_stand" }, count: 4L }]
+			icon: { id: "actuallyadditions:empowerer" }
 			rewards: [{ id: "6ECAC751F560CE13", type: "item", item: { count: 1, id: "minecraft:quartz_block" }, count: 8 }, { id: "19D83D3B63C383DA", type: "xp", xp: 50 }]
 		}
 		{
@@ -143,18 +143,18 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "actuallyadditions:empowered_restonia_crystal" }
 			dependencies: ["2D68FCB1D0138263"]
 			tasks: [{ id: "71D98AE031201FE6", type: "item", item: { count: 1, id: "actuallyadditions:empowered_restonia_crystal" }, count: 4L }, { id: "5CD0DF7F49D36AFD", type: "item", item: { count: 1, id: "actuallyadditions:empowered_diamatine_crystal" }, count: 2L }]
+			icon: { id: "actuallyadditions:empowered_restonia_crystal" }
 			rewards: [{ id: "1A5D802CAAF5CCAE", type: "xp", xp: 100 }]
 		}
 		{
 			id: "376F0C372E00D07E"
 			x: 14.00d
 			y: -1.40d
-			icon: { id: "actuallyadditions:phantom_itemface" }
 			dependencies: ["4E61B3BC940BBBAF"]
 			tasks: [{ id: "606E3DCB954F695F", type: "item", item: { count: 1, id: "actuallyadditions:phantom_itemface" }, count: 1L }, { id: "2F4BF0EC1652E741", type: "item", item: { count: 1, id: "actuallyadditions:phantom_connector" }, count: 1L }]
+			icon: { id: "actuallyadditions:phantom_itemface" }
 			rewards: [{ id: "176742A77A7B19E7", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 4 }, { id: "2EE50E28090228F2", type: "xp", xp: 50 }]
 		}
 		{

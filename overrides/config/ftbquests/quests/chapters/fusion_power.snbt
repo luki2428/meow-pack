@@ -1,7 +1,7 @@
 {
 	id: "29EB764BB7659664"
 	group: "79124BE20F43D124"
-	order_index: 27
+	order_index: 28
 	filename: "fusion_power"
 	icon: { id: "mekanismgenerators:fusion_reactor_controller" }
 	default_hide_dependency_lines: false
@@ -27,27 +27,27 @@
 			id: "4B15309133860A7B"
 			x: 2.50d
 			y: -1.60d
-			icon: { id: "mekanismgenerators:tritium_bucket" }
 			dependencies: ["46FDDE0B47930A09"]
 			tasks: [{ id: "30ED4FD850579F7B", type: "checkmark" }]
+			icon: { id: "mekanismgenerators:tritium_bucket" }
 			rewards: [{ id: "1E639F2A42284A03", type: "xp", xp: 50 }]
 		}
 		{
 			id: "49C7B0734F21DFCE"
 			x: 2.50d
 			y: -3.20d
-			icon: { id: "mekanism:electric_pump" }
 			dependencies: ["6C770C56FC06607C"]
 			tasks: [{ id: "2E7054407BFF51E1", type: "item", item: { count: 1, id: "mekanism:electric_pump" }, count: 1L }, { id: "1713A943CA1B9B61", type: "item", item: { count: 1, id: "mekanism:upgrade_filter" }, count: 1L }]
+			icon: { id: "mekanism:electric_pump" }
 			rewards: [{ id: "2FC7B7D6540167FD", type: "xp", xp: 50 }]
 		}
 		{
 			id: "4F633A7CC52B51D7"
 			x: 5.00d
 			y: -2.40d
-			icon: { id: "mekanismgenerators:fusion_fuel_bucket" }
 			dependencies: ["4B15309133860A7B", "49C7B0734F21DFCE"]
 			tasks: [{ id: "628B76B8348AB3D9", type: "checkmark" }]
+			icon: { id: "mekanismgenerators:fusion_fuel_bucket" }
 			rewards: [{ id: "43FBF67D871B8576", type: "xp", xp: 50 }]
 		}
 		{
@@ -70,18 +70,18 @@
 			id: "6E10BD56BE938640"
 			x: 2.50d
 			y: 1.60d
-			icon: { id: "mekanism:basic_induction_cell" }
 			dependencies: ["46FDDE0B47930A09"]
 			tasks: [{ id: "7B8D76523D4662C4", type: "item", item: { count: 1, id: "mekanism:induction_casing" }, count: 16L }, { id: "13A0B1F461528983", type: "item", item: { count: 1, id: "mekanism:induction_port" }, count: 2L }, { id: "48C58C9E852DA4EF", type: "item", item: { count: 1, id: "mekanism:basic_induction_cell" }, count: 1L }, { id: "7AB46B79F90A592C", type: "item", item: { count: 1, id: "mekanism:basic_induction_provider" }, count: 1L }]
+			icon: { id: "mekanism:basic_induction_cell" }
 			rewards: [{ id: "427CE11D93E900D0", type: "xp", xp: 100 }]
 		}
 		{
 			id: "3FB0CF5DFA326BF1"
 			x: 5.00d
 			y: 0.80d
-			icon: { id: "mekanism:laser_amplifier" }
 			dependencies: ["6E10BD56BE938640"]
 			tasks: [{ id: "584B5767F025D8F3", type: "item", item: { count: 1, id: "mekanism:laser" }, count: 1L }, { id: "5C197AF94505252F", type: "item", item: { count: 1, id: "mekanism:laser_amplifier" }, count: 1L }]
+			icon: { id: "mekanism:laser_amplifier" }
 			rewards: [{ id: "742AA075B5ADBBCE", type: "xp", xp: 50 }]
 		}
 		{
@@ -90,27 +90,27 @@
 			y: -1.60d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "mekanismgenerators:fusion_reactor_controller" }
 			dependencies: ["5F1648F7A055BABD", "62BB99F6AF106EBA", "3FB0CF5DFA326BF1", "64399B47F3C36F53"]
 			tasks: [{ id: "36B3EC2728832D6E", type: "item", item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }, count: 1L }, { id: "1D6FB707AAE2E7ED", type: "item", item: { count: 1, id: "mekanismgenerators:fusion_reactor_port" }, count: 2L }, { id: "13872F7862E27222", type: "item", item: { count: 1, id: "mekanismgenerators:laser_focus_matrix" }, count: 1L }]
+			icon: { id: "mekanismgenerators:fusion_reactor_controller" }
 			rewards: [{ id: "3E5C6DD8A0761540", type: "xp", xp: 100 }]
 		}
 		{
 			id: "5D652177011EF5BC"
 			x: 12.50d
 			y: -1.60d
-			icon: { id: "mekanismgenerators:laser_focus_matrix" }
 			dependencies: ["14BF0A118496ABB5"]
 			tasks: [{ id: "3D75D7A7C290BE6E", type: "checkmark" }]
+			icon: { id: "mekanismgenerators:laser_focus_matrix" }
 			rewards: [{ id: "2D32DBF1258063D9", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
 			id: "1F1C478B639B00A1"
 			x: 5.00d
 			y: 2.60d
-			icon: { id: "mekanism:sps_port" }
 			dependencies: ["6E10BD56BE938640", "539AB8F877637378", "43690E47FF26A5F3"]
 			tasks: [{ id: "310101B4502B85C0", type: "item", item: { count: 1, id: "mekanism:sps_casing" }, count: 4L }, { id: "62FC3358813D9E84", type: "item", item: { count: 1, id: "mekanism:sps_port" }, count: 2L }, { id: "7F0B96A6C5D0BB43", type: "item", item: { count: 1, id: "mekanism:supercharged_coil" }, count: 1L }]
+			icon: { id: "mekanism:sps_port" }
 			rewards: [{ id: "4211F0EDB1F3C550", type: "xp", xp: 100 }]
 		}
 		{
@@ -135,9 +135,9 @@
 			id: "1002DB89F943720D"
 			x: 2.50d
 			y: 4.00d
-			icon: { id: "mekanism:mekasuit_helmet" }
 			dependencies: ["6E10BD56BE938640", "43690E47FF26A5F3", "2302F53D98B292FF"]
 			tasks: [{ id: "19B5F8618424FF57", type: "item", item: { count: 1, id: "mekanism:mekasuit_helmet" }, count: 1L }, { id: "433323D9503B7E29", type: "item", item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }, count: 1L }, { id: "5C698112578EA1A6", type: "item", item: { count: 1, id: "mekanism:mekasuit_pants" }, count: 1L }, { id: "6B0B14E8B07FD037", type: "item", item: { count: 1, id: "mekanism:mekasuit_boots" }, count: 1L }]
+			icon: { id: "mekanism:mekasuit_helmet" }
 			rewards: [{ id: "3B660DC3CFEBE725", type: "xp", xp: 100 }]
 		}
 		{
@@ -161,9 +161,9 @@
 			id: "234F33736C2487CF"
 			x: 10.00d
 			y: 4.40d
-			icon: { id: "mekanism:module_base" }
 			dependencies: ["6179C4659F94EF30", "4ED48C3D164D02E5"]
 			tasks: [{ id: "3CFD068384CC8BC9", type: "checkmark" }]
+			icon: { id: "mekanism:module_base" }
 			rewards: [{ id: "5FD8AC297A029677", type: "xp", xp: 50 }]
 		}
 		{
@@ -172,9 +172,9 @@
 			y: 1.00d
 			shape: "hexagon"
 			size: 1.40d
-			icon: { id: "draconicevolution:draconium_core" }
 			dependencies: ["5D652177011EF5BC", "4ED48C3D164D02E5"]
 			tasks: [{ id: "35E2A376B5A478B3", type: "checkmark" }]
+			icon: { id: "draconicevolution:draconium_core" }
 			rewards: [{ id: "2CD3850C4266A61D", type: "xp", xp: 100 }]
 		}
 	]

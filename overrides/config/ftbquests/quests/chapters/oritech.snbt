@@ -1,7 +1,7 @@
 {
 	id: "79A88889FB07A168"
 	group: "38885BDA2FBCB3BE"
-	order_index: 16
+	order_index: 17
 	filename: "oritech"
 	icon: { id: "oritech:assembler_block" }
 	default_hide_dependency_lines: false
@@ -21,16 +21,17 @@
 			shape: "hexagon"
 			size: 1.50d
 			dependencies: ["23D99A1B7599ED32"]
-			tasks: [{ id: "651904F3C58B89F5", type: "item", item: { count: 1, id: "oritech:nickel_ingot" }, count: 16L }]
+			tasks: [{ id: "651904F3C58B89F5", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:ingots/nickel)" } }, count: 16L }]
+			icon: { id: "oritech:nickel_ingot" }
 			rewards: [{ id: "707C82815C60400E", type: "item", item: { count: 1, id: "oritech:steel_ingot" }, count: 4 }, { id: "37AB61395D0F149C", type: "xp", xp: 25 }]
 		}
 		{
 			id: "18C016C7ABFCEAD9"
 			x: 2.00d
 			y: -1.60d
-			icon: { id: "oritech:energy_pipe" }
 			dependencies: ["3B40582F067EF173"]
 			tasks: [{ id: "207963BE9C3C62C6", type: "item", item: { count: 1, id: "oritech:energy_pipe" }, count: 8L }, { id: "15C923ACBBE87481", type: "item", item: { count: 1, id: "oritech:item_pipe" }, count: 8L }]
+			icon: { id: "oritech:energy_pipe" }
 			rewards: [{ id: "15CDED102D1D4343", type: "item", item: { count: 1, id: "oritech:nickel_ingot" }, count: 4 }, { id: "19BFB95C23363897", type: "xp", xp: 25 }]
 		}
 		{
@@ -71,9 +72,9 @@
 			id: "1E21D200AEC6C1D3"
 			x: 6.00d
 			y: 0.00d
-			icon: { id: "oritech:machine_core_2" }
 			dependencies: ["263134366A7F3BD7"]
 			tasks: [{ id: "4EAC97AD109FCBC0", type: "item", item: { count: 1, id: "oritech:machine_core_1" }, count: 8L }, { id: "615432D11999F14E", type: "item", item: { count: 1, id: "oritech:machine_core_2" }, count: 4L }]
+			icon: { id: "oritech:machine_core_2" }
 			rewards: [{ id: "2136FEDFFB306202", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 8 }, { id: "530CA3A54FA29CEE", type: "xp", xp: 25 }]
 		}
 		{
@@ -131,9 +132,9 @@
 			id: "736050E0C211410E"
 			x: 12.00d
 			y: 1.60d
-			icon: { id: "oritech:machine_speed_addon" }
 			dependencies: ["5EFD5720D2BBF255"]
 			tasks: [{ id: "208F4F126C3D4D1E", type: "item", item: { count: 1, id: "oritech:machine_speed_addon" }, count: 1L }, { id: "71F122E9E5C12A3D", type: "item", item: { count: 1, id: "oritech:machine_efficiency_addon" }, count: 1L }]
+			icon: { id: "oritech:machine_speed_addon" }
 			rewards: [{ id: "76A6C224B8AC2E4C", type: "xp", xp: 50 }]
 		}
 		{
@@ -176,9 +177,9 @@
 			x: 14.00d
 			y: 3.20d
 			optional: true
-			icon: { id: "oritech:machine_frame_block" }
 			dependencies: ["1BE16C48D1EE4477"]
 			tasks: [{ id: "48AC2D4B3F4C76CE", type: "item", item: { count: 1, id: "oritech:machine_frame_block" }, count: 12L }, { id: "771E635A88810F2E", type: "item", item: { count: 1, id: "oritech:destroyer_block" }, count: 1L }]
+			icon: { id: "oritech:machine_frame_block" }
 			rewards: [{ id: "4CF82C2B25276C73", type: "xp", xp: 50 }]
 		}
 		{

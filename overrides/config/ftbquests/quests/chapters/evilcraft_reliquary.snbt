@@ -1,7 +1,7 @@
 {
 	id: "642FD9ACD663E34F"
 	group: "2CD8268861E0B958"
-	order_index: 40
+	order_index: 41
 	filename: "evilcraft_reliquary"
 	icon: { id: "evilcraft:dark_gem" }
 	default_hide_dependency_lines: false
@@ -103,9 +103,9 @@
 			id: "2F37487C69A937AD"
 			x: 4.00d
 			y: -3.20d
-			icon: { id: "evilcraft:box_of_eternal_closure" }
 			dependencies: ["66763784CA1A748D"]
 			tasks: [{ id: "5CB4113DB94A2FFB", type: "item", item: { count: 1, id: "evilcraft:vengeance_focus" }, count: 1L }, { id: "79001D43027197B2", type: "item", item: { count: 1, id: "evilcraft:box_of_eternal_closure" }, count: 1L }]
+			icon: { id: "evilcraft:box_of_eternal_closure" }
 			rewards: [{ id: "1242B457E1DD56A9", type: "xp", xp: 75 }]
 		}
 		{
@@ -133,9 +133,9 @@
 			y: 3.40d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "reliquary:zombie_heart" }
 			dependencies: ["2B7008D5D604CE8F"]
 			tasks: [{ id: "6E9582649231A0FA", type: "item", item: { count: 1, id: "reliquary:zombie_heart" }, count: 1L }, { id: "297EE3F844C8AFF3", type: "item", item: { count: 1, id: "reliquary:rib_bone" }, count: 1L }, { id: "31B6F105B2FEFDBA", type: "item", item: { count: 1, id: "reliquary:chelicerae" }, count: 1L }]
+			icon: { id: "reliquary:zombie_heart" }
 			rewards: [{ id: "5A8ADEE7E18A794A", type: "xp", xp: 50 }]
 		}
 		{
@@ -176,9 +176,9 @@
 			id: "3C0378FB5CDDB3F0"
 			x: 2.00d
 			y: 5.80d
-			icon: { id: "reliquary:apothecary_cauldron" }
 			dependencies: ["12887A1747CB8AB1"]
 			tasks: [{ id: "2432043E99FA38F2", type: "item", item: { count: 1, id: "reliquary:apothecary_mortar" }, count: 1L }, { id: "5743FF898563D9E0", type: "item", item: { count: 1, id: "reliquary:apothecary_cauldron" }, count: 1L }]
+			icon: { id: "reliquary:apothecary_cauldron" }
 			rewards: [{ id: "762F28BD121B8E4D", type: "item", item: { count: 1, id: "minecraft:quartz_block" }, count: 4 }, { id: "725395EC169035CC", type: "xp", xp: 50 }]
 		}
 		{
@@ -186,9 +186,9 @@
 			x: 0.00d
 			y: 5.80d
 			optional: true
-			icon: { id: "relics:ring_of_the_seven_deadly_sins" }
 			dependencies: ["2B7008D5D604CE8F"]
 			tasks: [{ id: "5EBA0921FD0208C8", type: "checkmark" }]
+			icon: { id: "relics:ring_of_the_seven_deadly_sins" }
 			rewards: [{ id: "1559D37856DFF56D", type: "xp", xp: 50 }]
 		}
 	]

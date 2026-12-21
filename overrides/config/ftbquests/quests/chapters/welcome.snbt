@@ -18,8 +18,8 @@
 			y: 0.00d
 			shape: "gear"
 			size: 2.20d
-			icon: { id: "kubejs:meow_star" }
 			tasks: [{ id: "328DF6AFD2E4A07E", type: "checkmark" }]
+			icon: { id: "kubejs:meow_star" }
 			rewards: [{ id: "33A501BB12D73682", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 8 }, { id: "6920E6B118E56F01", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 16 }, { id: "2247138026CA3121", type: "xp", xp: 50 }]
 		}
 		{
@@ -28,9 +28,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "kubejs:kinetic_mechanism" }
 			dependencies: ["371815D940E30758"]
 			tasks: [{ id: "49D203C6157BC785", type: "checkmark" }]
+			icon: { id: "kubejs:kinetic_mechanism" }
 			rewards: [{ id: "2D3F72B239AA6084", type: "xp", xp: 25 }]
 		}
 		{
@@ -39,36 +39,36 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "ftbquests:book" }
 			dependencies: ["371815D940E30758"]
 			tasks: [{ id: "16028DCB964C2807", type: "checkmark" }]
+			icon: { id: "ftbquests:book" }
 			rewards: [{ id: "213CD9099A351256", type: "xp", xp: 25 }]
 		}
 		{
 			id: "21BD252329A42744"
 			x: -5.40d
 			y: -1.60d
-			icon: { id: "minecraft:crafting_table" }
 			dependencies: ["1EF7B4AA752EF2CB"]
 			tasks: [{ id: "78AE4073E81B1013", type: "checkmark" }]
+			icon: { id: "minecraft:crafting_table" }
 			rewards: [{ id: "699922D5E1E646B2", type: "xp", xp: 25 }]
 		}
 		{
 			id: "58CF2D8F815C54B3"
 			x: -5.40d
 			y: 1.60d
-			icon: { id: "minecraft:filled_map" }
 			dependencies: ["1EF7B4AA752EF2CB"]
 			tasks: [{ id: "1C0AB5959A49E465", type: "checkmark" }]
+			icon: { id: "minecraft:filled_map" }
 			rewards: [{ id: "2B8639C536403444", type: "xp", xp: 25 }]
 		}
 		{
 			id: "32513E6C78C800C7"
 			x: 0.00d
 			y: -2.40d
-			icon: { id: "minecraft:player_head" }
 			dependencies: ["371815D940E30758"]
 			tasks: [{ id: "2DACE5B5D1CA5735", type: "checkmark" }]
+			icon: { id: "minecraft:player_head" }
 			rewards: [{ id: "1D75EB89D1CFF13D", type: "xp", xp: 25 }]
 		}
 		{
@@ -84,9 +84,9 @@
 			x: -3.20d
 			y: 2.40d
 			optional: true
-			icon: { id: "minecraft:skeleton_skull" }
 			dependencies: ["1EF7B4AA752EF2CB"]
 			tasks: [{ id: "47B330E313DC2A47", type: "checkmark" }]
+			icon: { id: "minecraft:skeleton_skull" }
 			rewards: [{ id: "3FCEA870113C8533", type: "xp", xp: 10 }]
 		}
 		{
@@ -94,9 +94,9 @@
 			x: 2.60d
 			y: -2.40d
 			optional: true
-			icon: { id: "minecraft:note_block" }
 			dependencies: ["32513E6C78C800C7"]
 			tasks: [{ id: "7F7F62B752C412FC", type: "checkmark" }]
+			icon: { id: "minecraft:note_block" }
 			rewards: [{ id: "35C2593BBBCB30B6", type: "xp", xp: 10 }]
 		}
 		{
@@ -104,10 +104,30 @@
 			x: -7.60d
 			y: 0.00d
 			optional: true
-			icon: { id: "minecraft:spyglass" }
 			dependencies: ["21BD252329A42744"]
 			tasks: [{ id: "6A1C111351DB5049", type: "checkmark" }]
+			icon: { id: "minecraft:spyglass" }
 			rewards: [{ id: "1753CB099079C8C8", type: "xp", xp: 10 }]
+		}
+		{
+			id: "549928ED6A5582FC"
+			x: -7.60d
+			y: -2.20d
+			optional: true
+			dependencies: ["21BD252329A42744"]
+			tasks: [{ id: "43F42EB3B307EF17", type: "checkmark" }]
+			icon: { id: "minecraft:crafting_table" }
+			rewards: [{ id: "66729116198BAA31", type: "xp", xp: 10 }]
+		}
+		{
+			id: "73C468579410631F"
+			x: 5.40d
+			y: -1.20d
+			optional: true
+			dependencies: ["39F6C6E0D4FC8EF5"]
+			tasks: [{ id: "2C7155D1F2EFAB00", type: "checkmark" }]
+			icon: { id: "minecraft:iron_ingot" }
+			rewards: [{ id: "2E25248B19B43868", type: "xp", xp: 10 }]
 		}
 	]
 }

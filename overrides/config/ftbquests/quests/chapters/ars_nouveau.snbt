@@ -1,7 +1,7 @@
 {
 	id: "12BEDA82D0A0E2AD"
 	group: "2CD8268861E0B958"
-	order_index: 34
+	order_index: 35
 	filename: "ars_nouveau"
 	icon: { id: "ars_nouveau:source_gem" }
 	default_hide_dependency_lines: false
@@ -71,9 +71,9 @@
 			x: 6.00d
 			y: -3.20d
 			optional: true
-			icon: { id: "ars_nouveau:agronomic_sourcelink" }
 			dependencies: ["7107817149867F4C"]
 			tasks: [{ id: "4ED27F86E5D0A550", type: "item", item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }, count: 1L }, { id: "5FA7E5949BE6F2F3", type: "item", item: { count: 1, id: "ars_nouveau:mycelial_sourcelink" }, count: 1L }]
+			icon: { id: "ars_nouveau:agronomic_sourcelink" }
 			rewards: [{ id: "76DF9782352C92D8", type: "xp", xp: 50 }]
 		}
 		{
@@ -82,9 +82,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "ars_nouveau:enchanting_apparatus" }
 			dependencies: ["5BE0480C38646BDD", "27DFAA1C45847DAB"]
 			tasks: [{ id: "6FEC068039EE6440", type: "item", item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }, count: 1L }, { id: "1B4B1838939CC438", type: "item", item: { count: 1, id: "ars_nouveau:arcane_core" }, count: 1L }, { id: "19930090CE45028F", type: "item", item: { count: 1, id: "ars_nouveau:arcane_pedestal" }, count: 4L }]
+			icon: { id: "ars_nouveau:enchanting_apparatus" }
 			rewards: [{ id: "148131FCD0D1C086", type: "item", item: { count: 1, id: "ars_nouveau:sourcestone" }, count: 16 }, { id: "2EE7AD34AE1CF3DB", type: "xp", xp: 75 }]
 		}
 		{
@@ -99,18 +99,18 @@
 			id: "13A4CCEA57C06583"
 			x: 14.00d
 			y: -1.60d
-			icon: { id: "ars_nouveau:wilden_horn" }
 			dependencies: ["1AE92DEA31890431"]
 			tasks: [{ id: "1F38B2BAD095D9B4", type: "item", item: { count: 1, id: "ars_nouveau:wilden_horn" }, count: 1L }, { id: "23F71F7AAB4C8B68", type: "item", item: { count: 1, id: "ars_nouveau:wilden_wing" }, count: 1L }, { id: "2C430B36A6F1082E", type: "item", item: { count: 1, id: "ars_nouveau:wilden_spike" }, count: 1L }]
+			icon: { id: "ars_nouveau:wilden_horn" }
 			rewards: [{ id: "12D16C46C3B01131", type: "xp", xp: 75 }]
 		}
 		{
 			id: "52C7A46BC93FC9A8"
 			x: 15.50d
 			y: 0.00d
-			icon: { id: "ars_nouveau:ritual_wilden_summon" }
 			dependencies: ["13A4CCEA57C06583", "1AE92DEA31890431"]
 			tasks: [{ id: "39BD8F3BBAB92BBE", type: "kill", entity: "ars_nouveau:wilden_boss", value: 1L }]
+			icon: { id: "ars_nouveau:ritual_wilden_summon" }
 			rewards: [{ id: "4F4BBA7879D4FC84", type: "xp", xp: 100 }]
 		}
 		{
@@ -160,9 +160,9 @@
 			id: "464E0A7B0E929900"
 			x: 8.00d
 			y: 1.60d
-			icon: { id: "ars_nouveau:fire_essence" }
 			dependencies: ["5BE0480C38646BDD"]
 			tasks: [{ id: "1E8C0333306AEAAD", type: "item", item: { count: 1, id: "ars_nouveau:fire_essence" }, count: 1L }, { id: "261AF1872CA5A26B", type: "item", item: { count: 1, id: "ars_nouveau:manipulation_essence" }, count: 1L }]
+			icon: { id: "ars_nouveau:fire_essence" }
 			rewards: [{ id: "19743AA9DF7429E2", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 4 }, { id: "383279FACDE78E91", type: "xp", xp: 50 }]
 		}
 		{
@@ -187,9 +187,9 @@
 			x: 13.00d
 			y: 2.80d
 			optional: true
-			icon: { id: "ars_nouveau:drygmy_charm" }
 			dependencies: ["2CC8551DEDC3724E"]
 			tasks: [{ id: "3EFFEABF6B45C56E", type: "item", item: { count: 1, id: "ars_nouveau:drygmy_charm" }, count: 1L }, { id: "74390C11CD9144FB", type: "item", item: { count: 1, id: "ars_nouveau:whirlisprig_charm" }, count: 1L }]
+			icon: { id: "ars_nouveau:drygmy_charm" }
 			rewards: [{ id: "25D9B66C2BACF5F6", type: "xp", xp: 50 }]
 		}
 		{

@@ -1,7 +1,7 @@
 {
 	id: "37018A73BD4C7842"
 	group: "1F87C288DC34E475"
-	order_index: 44
+	order_index: 47
 	filename: "farming_food"
 	icon: { id: "farmersdelight:roast_chicken_block" }
 	default_hide_dependency_lines: false
@@ -28,9 +28,9 @@
 			x: -2.00d
 			y: 0.00d
 			optional: true
-			icon: { id: "minecraft:apple" }
 			dependencies: ["5419EBB781FC3CE4"]
 			tasks: [{ id: "50FCF3CC68C5B883", type: "checkmark" }]
+			icon: { id: "minecraft:apple" }
 			rewards: [{ id: "1B1697B26A66091E", type: "xp", xp: 10 }]
 		}
 		{
@@ -102,9 +102,9 @@
 			id: "77ED7D4F538573A8"
 			x: 4.00d
 			y: 0.00d
-			icon: { id: "create:blaze_burner" }
 			dependencies: ["1C5C2FB88599ECCE", "783379A759249E6B"]
 			tasks: [{ id: "21BCCB17C0B49053", type: "checkmark" }]
+			icon: { id: "create:blaze_burner" }
 			rewards: [{ id: "387ABBBC93ECAACC", type: "xp", xp: 50 }]
 		}
 		{
@@ -127,9 +127,9 @@
 			id: "444D0171D1AC5023"
 			x: 4.00d
 			y: 1.60d
-			icon: { id: "pamhc2crops:windygarden" }
 			dependencies: ["703570A4FA438BFC"]
 			tasks: [{ id: "26DD1621F96B4CB5", type: "checkmark" }]
+			icon: { id: "pamhc2crops:windygarden" }
 			rewards: [{ id: "40CE44691E8DCC42", type: "xp", xp: 25 }]
 		}
 		{
@@ -168,9 +168,9 @@
 			id: "24AB98A54CED9601"
 			x: 2.00d
 			y: 4.80d
-			icon: { id: "minecraft:wheat" }
 			dependencies: ["5419EBB781FC3CE4"]
 			tasks: [{ id: "2F5186F94D88A4D9", type: "checkmark" }]
+			icon: { id: "minecraft:wheat" }
 			rewards: [{ id: "3F27134918080303", type: "item", item: { count: 1, id: "minecraft:wheat" }, count: 16 }, { id: "21C7A547567888F6", type: "xp", xp: 25 }]
 		}
 		{
@@ -180,6 +180,33 @@
 			dependencies: ["24AB98A54CED9601"]
 			tasks: [{ id: "2A31B16A0163BA9F", type: "item", item: { count: 1, id: "farmingforblockheads:feeding_trough" }, count: 1L }]
 			rewards: [{ id: "287D724D3E4B09C1", type: "item", item: { count: 1, id: "minecraft:hay_block" }, count: 2 }, { id: "3134CB8C23787CF2", type: "xp", xp: 50 }]
+		}
+		{
+			id: "798575933646972F"
+			x: 10.00d
+			y: 3.20d
+			optional: true
+			dependencies: ["16DDDB499B965CF3"]
+			tasks: [{ id: "5C446F06F46C2F0C", type: "item", item: { count: 1, id: "garnished:ungarnished_cashew" }, count: 4L }]
+			rewards: [{ id: "751D9797F2C8A966", type: "item", item: { count: 1, id: "minecraft:bone_meal" }, count: 16 }, { id: "14244D7802CD74A2", type: "xp", xp: 25 }]
+		}
+		{
+			id: "7A8061AB7F55C37E"
+			x: 12.00d
+			y: 3.20d
+			optional: true
+			dependencies: ["798575933646972F"]
+			tasks: [{ id: "326B4D02D57A82B0", type: "item", item: { count: 1, id: "garnished:cashew" }, count: 4L }]
+			rewards: [{ id: "49A194919768637F", type: "xp", xp: 25 }]
+		}
+		{
+			id: "778F9E5E76DB6569"
+			x: 14.00d
+			y: 3.20d
+			optional: true
+			dependencies: ["7A8061AB7F55C37E"]
+			tasks: [{ id: "441D65B35B4269AD", type: "item", item: { count: 1, id: "garnished:nut_mix" }, count: 2L }]
+			rewards: [{ id: "2811B47109828B85", type: "item", item: { count: 1, id: "minecraft:sweet_berries" }, count: 8 }, { id: "58E8509D08880402", type: "xp", xp: 25 }]
 		}
 	]
 }

@@ -1,7 +1,7 @@
 {
 	id: "7A08F80899072908"
 	group: "79124BE20F43D124"
-	order_index: 29
+	order_index: 30
 	filename: "defense"
 	icon: { id: "mffs:projector" }
 	default_hide_dependency_lines: false
@@ -19,9 +19,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "openmodularturrets:turret_base_tier_one" }
 			dependencies: ["23D99A1B7599ED32"]
 			tasks: [{ id: "23BAAE222A01C1D3", type: "checkmark" }]
+			icon: { id: "openmodularturrets:turret_base_tier_one" }
 			rewards: [{ id: "1B5F60A2570E7A5A", type: "xp", xp: 50 }]
 		}
 		{
@@ -45,18 +45,18 @@
 			id: "22DAB93A63788D27"
 			x: 4.00d
 			y: -2.20d
-			icon: { id: "openmodularturrets:crossbow_turret" }
 			dependencies: ["2BEC8FBF2A735776"]
 			tasks: [{ id: "1E7A3389F42E4F2A", type: "item", item: { count: 1, id: "openmodularturrets:crossbow_turret" }, count: 1L }, { id: "7A4089EE10CAAF55", type: "item", item: { count: 1, id: "openmodularturrets:ammo_bolt" }, count: 32L }]
+			icon: { id: "openmodularturrets:crossbow_turret" }
 			rewards: [{ id: "1CCABBA81B7A7D65", type: "item", item: { count: 1, id: "minecraft:feather" }, count: 16 }, { id: "26591B2D474487DE", type: "xp", xp: 50 }]
 		}
 		{
 			id: "13F763030E25442C"
 			x: 6.00d
 			y: -2.20d
-			icon: { id: "openmodularturrets:machine_gun_turret" }
 			dependencies: ["22DAB93A63788D27"]
 			tasks: [{ id: "32669E21052FF0C1", type: "item", item: { count: 1, id: "openmodularturrets:turret_base_tier_two" }, count: 1L }, { id: "2ECD42B4F78BE624", type: "item", item: { count: 1, id: "openmodularturrets:machine_gun_turret" }, count: 1L }]
+			icon: { id: "openmodularturrets:machine_gun_turret" }
 			rewards: [{ id: "4D15A953BD613AF6", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 16 }, { id: "58272D5AAE96D1D1", type: "xp", xp: 50 }]
 		}
 		{
@@ -64,9 +64,9 @@
 			x: 8.00d
 			y: -2.20d
 			optional: true
-			icon: { id: "openmodularturrets:rocket_turret" }
 			dependencies: ["13F763030E25442C"]
 			tasks: [{ id: "63F075EB54C06368", type: "item", item: { count: 1, id: "openmodularturrets:turret_base_tier_four" }, count: 1L }, { id: "45C63BFD52DC3F42", type: "item", item: { count: 1, id: "openmodularturrets:rocket_turret" }, count: 1L }]
+			icon: { id: "openmodularturrets:rocket_turret" }
 			rewards: [{ id: "26C0D728E72B0E02", type: "xp", xp: 75 }]
 		}
 		{
@@ -81,9 +81,9 @@
 			id: "5D816F3FA8399422"
 			x: 4.00d
 			y: 0.00d
-			icon: { id: "mffs:coercion_deriver" }
 			dependencies: ["1C404DBC9F3ACC4D"]
 			tasks: [{ id: "11DD2D0A4C3C173D", type: "item", item: { count: 1, id: "mffs:coercion_deriver" }, count: 1L }, { id: "208B19AB7142B8D2", type: "item", item: { count: 1, id: "mffs:fortron_capacitor" }, count: 1L }]
+			icon: { id: "mffs:coercion_deriver" }
 			rewards: [{ id: "76BA491E941F2067", type: "xp", xp: 50 }]
 		}
 		{
@@ -92,27 +92,27 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "mffs:projector" }
 			dependencies: ["5D816F3FA8399422"]
 			tasks: [{ id: "1E266FE0EAE32DE1", type: "item", item: { count: 1, id: "mffs:projector" }, count: 1L }, { id: "2FB5216DC127C173", type: "item", item: { count: 1, id: "mffs:sphere_mode" }, count: 1L }]
+			icon: { id: "mffs:projector" }
 			rewards: [{ id: "1DFDB9804F98689C", type: "xp", xp: 75 }]
 		}
 		{
 			id: "7C4BBA88999FBD54"
 			x: 8.00d
 			y: 0.00d
-			icon: { id: "mffs:biometric_identifier" }
 			dependencies: ["5FC448078C309F01"]
 			tasks: [{ id: "202EBCE33BF71463", type: "item", item: { count: 1, id: "mffs:biometric_identifier" }, count: 1L }, { id: "7C910B11B9EFD811", type: "item", item: { count: 1, id: "mffs:id_card" }, count: 2L }]
+			icon: { id: "mffs:biometric_identifier" }
 			rewards: [{ id: "426C40EA82718391", type: "xp", xp: 50 }]
 		}
 		{
 			id: "62485C9ABBFEF348"
 			x: 10.00d
 			y: 0.00d
-			icon: { id: "mffs:interdiction_matrix" }
 			dependencies: ["7C4BBA88999FBD54"]
 			tasks: [{ id: "2D4208229353B402", type: "item", item: { count: 1, id: "mffs:interdiction_matrix" }, count: 1L }, { id: "656E4BB30EBAAE2F", type: "item", item: { count: 1, id: "mffs:anti_hostile_module" }, count: 1L }]
+			icon: { id: "mffs:interdiction_matrix" }
 			rewards: [{ id: "628A5EEB4426AC49", type: "xp_levels", xp_levels: 3 }, { id: "23713B4F46681691", type: "xp", xp: 50 }]
 		}
 		{
@@ -154,9 +154,9 @@
 			x: 4.00d
 			y: 3.60d
 			optional: true
-			icon: { id: "mekanism_lasers:basic_laser" }
 			dependencies: ["13B96486A61879F7"]
 			tasks: [{ id: "263ED22D27824E70", type: "item", item: { count: 1, id: "mekanism_lasers:basic_laser" }, count: 2L }, { id: "1196ED550F09AB8C", type: "item", item: { count: 1, id: "mekanism_lasers:basic_toggleable_laser" }, count: 1L }]
+			icon: { id: "mekanism_lasers:basic_laser" }
 			rewards: [{ id: "5D62FA89A776DC2C", type: "xp", xp: 50 }]
 		}
 	]

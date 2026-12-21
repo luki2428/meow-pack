@@ -1,7 +1,7 @@
 {
 	id: "2EC1578C3B4C18D3"
 	group: "1F87C288DC34E475"
-	order_index: 45
+	order_index: 48
 	filename: "storage"
 	icon: { id: "sophisticatedbackpacks:diamond_backpack" }
 	default_hide_dependency_lines: false
@@ -101,9 +101,9 @@
 			x: 8.00d
 			y: 1.60d
 			optional: true
-			icon: { id: "create:mechanical_bearing" }
 			dependencies: ["1981E2A664BB0016"]
 			tasks: [{ id: "364502F2896F98D0", type: "checkmark" }]
+			icon: { id: "create:mechanical_bearing" }
 			rewards: [{ id: "647A572AB7A7C697", type: "xp", xp: 25 }]
 		}
 		{
@@ -163,6 +163,57 @@
 			dependencies: ["2D774E8D3BF8DE51"]
 			tasks: [{ id: "61596F14474678FF", type: "item", item: { count: 1, id: "enderstorage:ender_tank" }, count: 1L }]
 			rewards: [{ id: "65461DC1AFF82750", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5C111C6DD30A7693"
+			x: 2.00d
+			y: 6.40d
+			dependencies: ["4F117D8F67EB229F"]
+			tasks: [{ id: "305417C1F7469E5B", type: "item", item: { count: 1, id: "functionalstorage:oak_1" }, count: 1L }]
+			rewards: [{ id: "6F185E7600FDA7F4", type: "item", item: { count: 1, id: "minecraft:chest" }, count: 4 }, { id: "3018BBAC7C41F2E8", type: "xp", xp: 25 }]
+		}
+		{
+			id: "175B1D0BFF6E07F5"
+			x: 4.00d
+			y: 6.40d
+			dependencies: ["5C111C6DD30A7693"]
+			tasks: [{ id: "2E3A4CD8A6A3C26B", type: "item", item: { count: 1, id: "functionalstorage:compacting_drawer" }, count: 1L }]
+			rewards: [{ id: "1A233C4213E865BD", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2B825CB5A744ACA6"
+			x: 6.00d
+			y: 6.40d
+			dependencies: ["175B1D0BFF6E07F5"]
+			tasks: [{ id: "47F012F3C3BACC59", type: "item", item: { count: 1, id: "functionalstorage:storage_controller" }, count: 1L }]
+			rewards: [{ id: "108F4275640D83DE", type: "item", item: { count: 1, id: "functionalstorage:linking_tool" }, count: 1 }, { id: "1B821BCDB96AF9FD", type: "xp", xp: 50 }]
+		}
+		{
+			id: "16DE569173769DF4"
+			x: 2.00d
+			y: 8.00d
+			dependencies: ["5C111C6DD30A7693"]
+			tasks: [{ id: "45D4CF8B4808277D", type: "item", item: { count: 1, id: "functionalstorage:copper_upgrade" }, count: 1L }, { id: "6AB2A2CC4B1F94EB", type: "item", item: { count: 1, id: "functionalstorage:gold_upgrade" }, count: 1L }]
+			icon: { id: "functionalstorage:gold_upgrade" }
+			rewards: [{ id: "3C5DF54173DA9C98", type: "xp", xp: 25 }]
+		}
+		{
+			id: "10DA770ED38C76A9"
+			x: 4.00d
+			y: 8.00d
+			optional: true
+			dependencies: ["16DE569173769DF4"]
+			tasks: [{ id: "2CD66304D46407E8", type: "item", item: { count: 1, id: "functionalstorage:diamond_upgrade" }, count: 1L }]
+			rewards: [{ id: "5F035E9B5741EB1B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1C780282B9BB8882"
+			x: 6.00d
+			y: 8.00d
+			optional: true
+			dependencies: ["2B825CB5A744ACA6", "1671340A5ACA245D"]
+			tasks: [{ id: "5FF11DD64EA97AFA", type: "item", item: { count: 1, id: "functionalstorage:ender_drawer" }, count: 1L }]
+			rewards: [{ id: "2E69ABB84A8C5D60", type: "xp", xp: 50 }]
 		}
 	]
 }

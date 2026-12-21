@@ -47,6 +47,10 @@
 		"Druga Strona, Wieczne Gwiazdy i droga na planety"
 	]
 	chapter.28C25C8D2E587602.title: "Inne wymiary"
+	chapter.29543B91B61DE78F.chapter_subtitle: [
+		"Zwoje, księgi zaklęć i Kowadło Czarów"
+	]
+	chapter.29543B91B61DE78F.title: "Iron's Spells: magia bitewna"
 	chapter.299B0157079906C4.chapter_subtitle: [
 		"Bramka Epoki VI: polon, blutonium i kryształy w jednej kuli"
 	]
@@ -103,6 +107,10 @@
 		"Meteoryty, procesory, sieć ME i autocrafting"
 	]
 	chapter.430D4F6CF76FEBEE.title: "Applied Energistics 2"
+	chapter.46CC931DDE370F26.chapter_subtitle: [
+		"Portal z jasnogłazu, trzy lochy, Deep Aether i cytadela"
+	]
+	chapter.46CC931DDE370F26.title: "Aether: wyspy w chmurach"
 	chapter.4A377D6E8AC0DF74.chapter_subtitle: [
 		"Wither, Strażnik, potwory z Cataclysm i Najeźdźcy Apotheosis"
 	]
@@ -179,6 +187,10 @@
 		"Lateks, plastik, ramy maszyn i lasery"
 	]
 	chapter.76FECF65E64E04C8.title: "Industrial Foregoing"
+	chapter.77F0897CD0DE18A1.chapter_subtitle: [
+		"Modular Routers: przedmioty, płyny i prąd bez rur"
+	]
+	chapter.77F0897CD0DE18A1.title: "Routery modułowe"
 	chapter.79A88889FB07A168.chapter_subtitle: [
 		"Silniki, wielobloki, fluksyt i lasery"
 	]
@@ -204,6 +216,7 @@
 	image.11B0FE4CBFA434A5.title: "Drabina epok: każdy mechanizm powstaje na maszynach poprzedniej epoki"
 	image.11B3E3D7679C5F39.title: "Mechanizm przemysłowy: dwie sztuki z jednej receptury"
 	image.11F0E2659FB67B08.title: "Przetwór miodowy z genem przenosi cechy na pszczoły"
+	image.1264611B38DF90B5.title: "Księga wiedzy opisze każdy przedmiot z Aetheru"
 	image.12F353FE96C94AA3.title: "Mechanizm logiczny: w komorze symulacji"
 	image.138B9681EDA215AB.title: "Oko Kresu prowadzi do twierdzy"
 	image.14287981F9115CD2.title: "Harmonogram kolejowy"
@@ -212,16 +225,19 @@
 	image.17EE66CCD711EF60.title: "Ostateczny układ sterowania: kryształy niotyczne Powah"
 	image.183B543CE6F3B8C5.title: "Super Chip AI: owoc kuźni atomowej"
 	image.18D15B0FEB8C786F.title: "Płynne doświadczenie: paliwo maszyn Create Enchantment Industry"
+	image.197628CCB6757A98.title: "Moduł nadawczy Mk3"
 	image.1B10FE36D7C7D43E.title: "Mechanizm logiczny: kadłuby MV i HV"
 	image.1B619FF62BFC6D3D.title: "Mechanizm fuzyjny: 4 mln FE w kuli energetyzującej"
 	image.1BB56C6648BFD097.title: "x5: kryształ z krystalizatora chemicznego"
 	image.1BCA27FDA7FB6F73.title: "Kryształ restonii"
 	image.1C94C9A498C1C908.title: "Kryształ nitro"
 	image.1CE4A18FC934A71E.title: "Sztabka blutonium: do mechanizmu fuzyjnego i kryształu nitro"
+	image.1DC79E50E8C575AA.title: "Zwój: jedno zaklęcie gotowe do wpisania w księgę"
 	image.1F339A6FAA306151.title: "Mechanizm kinetyczny"
 	image.1FB1260B109A0DB2.title: "Nasiona żelaza: przykład nasion surowca z ołtarza infuzji"
 	image.20680FEEDDA95A30.title: "Zużyty notatnik: dokumentacja Ars Nouveau z przepisami, glifami i rytuałami"
 	image.20B5DB18D6748ED5.title: "Infuzowany stop: trafi do mechanizmu przemysłowego"
+	image.21427D86490990E7.title: "Moduł chemiczny"
 	image.22685C11FC03EA3E.title: "Dysk pamięci: liczy przedmioty, nie typy"
 	image.230EE722F993E139.title: "Kulka antymaterii: składnik Gwiazdy Meow"
 	image.2364B5A38665CC92.title: "Rdzeń chaosu"
@@ -239,6 +255,7 @@
 	image.2E89828E46256F74.title: "Kryształy Kresu leczą smoka: zniszcz je najpierw"
 	image.348A2069D12DF7DA.title: "Sztabka stali"
 	image.375F6CC400661940.title: "Procesor obliczeniowy AE2: górna część mechanizmu logicznego"
+	image.37EDBB4371212A12.title: "Nekronomikon: łup Umarłego Króla z katakumb"
 	image.38122F19F7EDB715.title: "Płytka drukowana: mózg dronów i linii montażowej"
 	image.39F10D456C51E7E5.title: "Głęboki uczeń: model uczy się, gdy walczysz"
 	image.3A014332C183DFE5.title: "Młotek FramedBlocks zdejmuje wygląd z ramki"
@@ -247,6 +264,7 @@
 	image.3AF69A1007519DF1.title: "Celestigem: kryształ z mazi trzeciego poziomu"
 	image.3B64948FEED59D7D.title: "Silnik kalorytowy: wymaga mechanizmu fuzyjnego"
 	image.3E06D343CCDF3CE7.title: "Upakowany proch strzelniczy"
+	image.3F32CE68D3657B22.title: "Starożytny Kodeks: 12 miejsc na zaklęcia, cel tego rozdziału"
 	image.4153AE7DD9AB176A.title: "Serce głębi: składnik Gwiazdy Meow"
 	image.4191791C8476FDEE.title: "Zaawansowany procesor RS"
 	image.42060E474F6A8A37.title: "Mechanizm przemysłowy: w podstawowym kadłubie (LV)"
@@ -257,8 +275,10 @@
 	image.44CA555D1449CB6D.title: "Wzmocniony kryształ restonii"
 	image.465EB1B14C0B2940.title: "Origins of Darkness: dziennik EvilCraft z opisem każdej maszyny"
 	image.46F7DAD55E9E62AE.title: "Latarnia na łańcuchu z Macaw's Lights"
+	image.4781AD4632A3C8F1.title: "Złoty klucz otwiera skarbiec Ducha Słońca"
 	image.48CCFC9320D6A207.title: "Gwiazda Netheru budzi Prekursora"
 	image.4C9878B2B1F8945D.title: "Rdzeń drakonium"
+	image.4D3BA2D0FD56440C.title: "Burzowy miecz z mosiężnego lochu odrzuca wrogów"
 	image.4D51BF19A6349BBC.title: "Elitarny układ sterowania: procesory obliczeniowe AE2"
 	image.4E9582EB11F4517B.title: "Zaklęta księga: tu zaczyna się każda kolekcja zaklęć"
 	image.4ED47067FA8AA169.title: "MekaPancerz: kulki polonu, HDPE i ostateczne układy"
@@ -355,6 +375,14 @@
 		"&6Lity pocisk&r rozbija bloki samym uderzeniem. Pociski wybuchowe i odłamkowe potrzebują zapalnika."
 	]
 	quest.10AC63FCB6076477.title: "Proch i pociski"
+	quest.10ADCCAA001EEF0F.quest_desc: [
+		"Każde zaklęcie należy do szkoły, a każda szkoła ma &6fokus&r: &cOgień&r płomienną różdżkę, &bMróz&r Zamarzniętą Kość, &eGrom&r Piorun w Butelce, &6Świętość&r Niebiańską Perłę, &5Kres&r perłę Kresu, &4Krew&r Fiolkę Krwi, &aEwokacja&r szmaragd, a &2Natura&r trujący ziemniak."
+		""
+		"Zamarzniętą Kość zostawiają tułacze. Piorun w Butelce złapiesz, klikając pustą butelką naładowanego creepera. Niebiańską Perłę zrobisz ze sztabki złota i odłamka ametystu."
+		""
+		"Szkoła &5Wypaczenia&r jest inna: jej zaklęć uczysz się z &6Wypaczonych Manuskryptów&r, sklejanych z ośmiu Skrawków Starożytnej Wiedzy i odłamka echa."
+	]
+	quest.10ADCCAA001EEF0F.title: "Szkoły i fokusy"
 	quest.10B75F0C2E6A700A.quest_desc: [
 		"Magiczny gaj (Mystic Grove) to jeden z rzadszych biomów Biomes O' Plenty: kolorowe magiczne drzewa, kwiaty i świecące rośliny."
 		""
@@ -373,6 +401,16 @@
 		"Zrobisz ją z ośmiu desek i plastra miodu."
 	]
 	quest.10D27A0F7A3DD6F7.title: "Skrzynia rozszerzeń"
+	quest.10DA770ED38C76A9.quest_desc: [
+		"Diamentowe ulepszenie powstaje ze złotego i diamentów. Netherytowe zrobisz z diamentowego na stole kowalskim. Jedna szuflada z najlepszym ulepszeniem pomieści całą kopalnię."
+	]
+	quest.10DA770ED38C76A9.title: "Diamentowe ulepszenie"
+	quest.10E24F58C4981205.quest_desc: [
+		"Mod &bAether Villages&r dodaje do lasów i łąk Aetheru &6Olimpijskie cytadele&r: ogromne świątynie-miasta rozłożone na kilku wyspach. Są rzadkie, więc szukaj ich kompasem odkrywcy."
+		""
+		"Mieszkają tu osadnicy, a w budynkach stoją łóżka, stanowiska pracy, dzwon i skrzynie z jedzeniem, złotem, diamentami i jasnogłazem. W obrębie cytadeli nie pojawiają się potwory, więc to dobre miejsce na pierwszą bazę w chmurach."
+	]
+	quest.10E24F58C4981205.title: "Olimpijska cytadela"
 	quest.10E5ADAFAC457AC9.quest_desc: [
 		"Podstawa lasera płynów działa jak ta do rud, ale wydobywa płyny. Z &6fioletową soczewką&r i Witherem pod sobą zbiera z niego &6gaz eteryczny&r."
 		""
@@ -472,6 +510,14 @@
 	]
 	quest.1292C324857CB37B.quest_subtitle: "Niech surowce zbierają się same"
 	quest.1292C324857CB37B.title: "Farmy Epoki V"
+	quest.12A6D730F0968390.quest_desc: [
+		"&6Złoże grawitytu&r to najrzadsza ruda Aetheru. Leży nisko w wyspach, a wydobędziesz je kilofem zanitowym albo lepszym. Gdy nad złożem jest powietrze, &6unosi się do góry&r, więc łap je, zanim odleci."
+		""
+		"Na ołtarzu złoże zmieni się w &6zaklęty grawityt&r (Enchanted Gravitite). Z niego zrobisz najlepsze narzędzia i pancerz Aetheru. Grawitytowe narzędzie kliknięte prawym przyciskiem &6unosi trafiony blok&r w powietrze."
+		""
+		"Blok zaklętego grawitytu też potrafi latać: wzlatuje, gdy dostanie sygnał redstone."
+	]
+	quest.12A6D730F0968390.title: "Zaklęty grawityt"
 	quest.12AA351052826569.quest_desc: [
 		"Wiązarka łączy duszę z fiolki z przedmiotem. Oprócz prądu zużywa trochę doświadczenia."
 		""
@@ -510,6 +556,12 @@
 		"Lawa, woda, miód i czekolada: wszystko popłynie. Duży zbiornik z palnikami zamieni się później w &6kocioł parowy&r."
 	]
 	quest.12F873EDBC1F6303.title: "Pompa i rury"
+	quest.1353EB66A2E50ECD.quest_desc: [
+		"Moduły potrafią też działać na świecie: &6stawiający&r kładzie bloki, &6niszczący&r je wykopuje, a &6odkurzający&r zbiera leżące przedmioty z okolicy, także doświadczenie z odpowiednim ulepszeniem."
+		""
+		"Router z modułem niszczącym przed generatorem kamienia to najmniejsza kopalnia, jaką zbudujesz."
+	]
+	quest.1353EB66A2E50ECD.title: "Router w świecie"
 	quest.13605C1D5CA7D264.quest_desc: [
 		"Refined Storage to cyfrowy magazyn prostszy od AE2: nie ma kanałów ani limitu typów, a dysk liczy po prostu przedmioty. Możesz wybrać go zamiast AE2 albo używać obu, np. RS jako magazyn w domu, a AE2 do wielkiego autocraftingu."
 		""
@@ -771,6 +823,10 @@
 		"Pizza to ciasto, ser, pomidor i patelnia Croptopii. Ciasto i ser zrobisz w garnku Croptopii, a pomidory z Farmer's Delight i Pam's też się nadadzą, bo mody dzielą składniki przez tagi."
 	]
 	quest.16DDDB499B965CF3.title: "Pizza z Croptopii"
+	quest.16DE569173769DF4.quest_desc: [
+		"Ulepszenia z miedzi, złota, diamentu i netherytu wkładasz do szuflady, a jej pojemność rośnie kilkukrotnie. Są też ulepszenia wypychające, wciągające i niszczące nadmiar."
+	]
+	quest.16DE569173769DF4.title: "Ulepszenia pojemności"
 	quest.1706DF81A399A516.quest_desc: [
 		"&6Wyciskarka&r wyciska z nasion &6olej roślinny&r, a &6fermentor&r robi &6etanol&r z trzciny cukrowej, ziemniaków i owoców. Obie to maszyny z lekkiej inżynierii."
 		""
@@ -790,6 +846,12 @@
 	]
 	quest.173DFD30214602C1.quest_subtitle: "Pierwszy poziom ram"
 	quest.173DFD30214602C1.title: "Prymitywna Rama Maszyny"
+	quest.175B1D0BFF6E07F5.quest_desc: [
+		"Szuflada kompaktująca sama zamienia bryłki w sztabki, a sztabki w bloki. Wkładasz żelazo, a wyjmujesz, co chcesz: bryłki, sztabki albo bloki."
+		""
+		"To najprostszy sposób na porządek w kopalnianych zapasach."
+	]
+	quest.175B1D0BFF6E07F5.title: "Szuflada kompaktująca"
 	quest.17AF13A085845946.quest_desc: [
 		"Komora reakcji ciśnieniowych łączy naraz przedmiot, płyn i gaz. Składasz ją z komory wzbogacania, zbiornika dynamicznego, dwóch zbiorników chemicznych, stali, stopu i układów."
 		""
@@ -835,6 +897,14 @@
 		"Naładuj go przed wyprawą: każdy skok zjada sporo energii."
 	]
 	quest.1832EC83E0F8CE1A.title: "Przenośny teleporter"
+	quest.184FD1A8AC1F1282.quest_desc: [
+		"&6Create: Power Loader&r trzyma chunki załadowane, gdy ciebie nie ma: farmy i linie produkcyjne pracują dalej. Najpierw zrób &6pustą ładowarkę&r: szkło, kotwica odrodzenia, wał, andezytowa obudowa, a w tej paczce także &6mechanizm kinetyczny&r."
+		""
+		"Pustą ładowarką kliknij w &6ghasta&r w Netherze, żeby go złapać. Postaw ładowarkę i doprowadź do niej obroty: dopóki się kręci, chunk, na którym stoi, pozostaje załadowany."
+		""
+		"Za wolne obroty nie wystarczą. Po zaniku napędu chunk wyładuje się dopiero po krótkiej chwili, więc chwilowe przerwy nie szkodzą."
+	]
+	quest.184FD1A8AC1F1282.title: "Andezytowa ładowarka chunków"
 	quest.18756CE38BF8159D.quest_desc: [
 		"Buty zasilane prądem chronią przed obrażeniami od upadku i same wchodzą na stopnie wysokie na jeden blok."
 		""
@@ -1041,7 +1111,7 @@
 	quest.1B7A7786759484A2.quest_desc: [
 		"Kamienie teleportacyjne stoją też w wioskach, a czasem w dziczy. Kliknij każdy, który znajdziesz: trafi na twoją listę celów."
 		""
-		"Klejnot teleportacyjny przeniesie cię do dowolnego aktywnego kamienia z każdego miejsca. W tej paczce wymaga &6mechanizmu kinetycznego&r i to przez niego każdy kamień teleportacyjny potrzebuje mechanizmu."
+		"Klejnot teleportacyjny przeniesie cię do dowolnego aktywnego kamienia z każdego miejsca. W tej paczce wymaga &6mechanizmu kinetycznego&r. Klejnot jest też składnikiem kamieni teleportacyjnych, więc każdy kamień również potrzebuje mechanizmu."
 		""
 		"Po użyciu klejnot musi się chwilę naładować."
 	]
@@ -1132,6 +1202,10 @@
 		"W ręce działa też jako całkiem solidna broń."
 	]
 	quest.1C5C2FB88599ECCE.title: "Patelnia"
+	quest.1C780282B9BB8882.quest_desc: [
+		"Szuflady Kresu z tą samą częstotliwością dzielą zawartość, nawet w innych wymiarach. Jak wszystko, co nagina przestrzeń, w tej paczce wymaga &5mechanizmu arkanowego&r."
+	]
+	quest.1C780282B9BB8882.title: "Szuflada Kresu"
 	quest.1C9068020300650A.quest_desc: [
 		"Dołóż trzeci pierścień &628 run&r (razem 52). Cztery &6cegły z krwawnika&r stoją w narożnikach, sześć bloków od ołtarza w każdej osi i dwa bloki nad poziomem misy. Sprawdź podgląd w księdze."
 		""
@@ -1184,6 +1258,10 @@
 	]
 	quest.1D3AB20BEB6E2FE5.quest_subtitle: "Rudy x4"
 	quest.1D3AB20BEB6E2FE5.title: "Komora wtrysku chemicznego"
+	quest.1D3BAFE3CF82F155.quest_desc: [
+		"Moduły mają własny filtr na kilka przedmiotów, a filtry z osobnych przedmiotów rozpoznają całe tagi, mody albo nazwy. Filtr tagów przepuści na przykład wszystkie rudy albo wszystkie sztabki."
+	]
+	quest.1D3BAFE3CF82F155.title: "Filtry"
 	quest.1D3D6777A5BD61D3.quest_desc: [
 		"&6Hodowca&r z dwoma osadnikami i jedzeniem daje dzieci osadników. &6Rolnik&r to osadnik, który uprawia plony w bloku."
 		""
@@ -1221,7 +1299,7 @@
 	]
 	quest.1D5993B9BB5C27CA.title: "Esencja Tertium"
 	quest.1D6D3654BA7EB968.quest_desc: [
-		"Na stole kowalskim połącz netherytowy element pancerza, &6szablon ulepszenia nadzorcy&r i wzmocniony odłamek echa. Szablon znajdziesz w skrzyniach starożytnych miast i świątyń Drugiej Strony."
+		"Na stole kowalskim połącz netherytowy element pancerza, &6szablon ulepszenia nadzorcy&r i wzmocniony odłamek pogłosu. Szablon znajdziesz w skrzyniach starożytnych miast i świątyń Drugiej Strony."
 		""
 		"Zacznij od napierśnika, a potem zrób resztę zestawu. Pełna zbroja nadzorcy to świetna ochrona przed bossami."
 	]
@@ -1372,6 +1450,12 @@
 	]
 	quest.1FC45129D1FE9284.quest_subtitle: "Wymaga mechanizmu indukcyjnego"
 	quest.1FC45129D1FE9284.title: "Generator miodu"
+	quest.1FDDF4A39470577F.quest_desc: [
+		"&6Modular Routers&r to małe bloki, które przenoszą przedmioty, płyny i prąd według włożonych do nich modułów. Zamiast budować rury, stawiasz router obok skrzyni i mówisz mu, co ma robić."
+		""
+		"Każdy moduł zaczyna się od &6czystego modułu&r: papier, redstone i bryłki złota."
+	]
+	quest.1FDDF4A39470577F.title: "Czysty moduł"
 	quest.1FF0C57B05DFBEED.quest_desc: [
 		"Piasek dusz (albo glebę dusz) i złoto stopisz w Wytapiarce na &6Stop Dusz&r."
 		""
@@ -1474,12 +1558,29 @@
 		"Zrób kilka na zapas: każde nowe nasiono zużywa jedną bazę."
 	]
 	quest.21622018BB7FD3D6.title: "Baza nasion"
+	quest.2196762F50200499.quest_desc: [
+		"Najlepsza księga, jaką zrobisz. W tej paczce wymaga &6mechanizmu logicznego&r z Ery cyfrowej, a do tego sztabki netherytu, trzech Czarotkanin, dwóch &6Fiolek Krwi&r, &6Pioruna w Butelce&r i &6Zniszczonej Księgi&r."
+		""
+		"Zniszczona Księga leży w skrzyniach starożytnych miast, głęboko pod ziemią wśród sculku. Fiolki Krwi nabierzesz z Kotła Alchemicznego, a Piorun w Butelce złapiesz pustą butelką przy naładowanym creeperze."
+		""
+		"Kodeks mieści &612 zaklęć&r. Wzmocnij go kulami ulepszeń w Kowadle Czarów, a zostanie z tobą do końca gry."
+	]
+	quest.2196762F50200499.quest_subtitle: "12 miejsc, wymaga mechanizmu logicznego"
+	quest.2196762F50200499.title: "Starożytny Kodeks"
 	quest.2197056F8E756350.quest_desc: [
 		"Farming for Blockheads dodaje &6targ&r: za szmaragdy kupisz nasiona, sadzonki, glebę i grzyby. To najprostszy sposób na uprawy z odległych biomów."
 		""
 		"Nawozy z tego moda klikasz na pole uprawne: czerwony daje większe plony, zielony szybszy wzrost, a żółty sprawia, że pole się nie zadepcze."
 	]
 	quest.2197056F8E756350.title: "Targ"
+	quest.21B2BB64FC331718.quest_desc: [
+		"Zwykły kocioł, cztery sztabki żelaza, dwie Esencje Czarów i &6Esencja Płomieni&r. Kocioł Alchemiczny trzyma płyny: wodę wlewasz wiadrem, atramenty butelkami, i tak samo je nabierasz."
+		""
+		"Wrzuć zbędny zwój do kotła z wodą: mniej więcej połowa zwojów rozpuści się w atrament ich rzadkości, reszta przepadnie. W kotle uwarzysz też eliksiry i lepsze atramenty."
+		""
+		"Stwór wrzucony do kotła ugotuje się na &4krew&r. Nabierzesz ją pustą butelką jako &6Fiolkę Krwi&r: fokus szkoły Krwi i składnik Starożytnego Kodeksu."
+	]
+	quest.21B2BB64FC331718.title: "Kocioł Alchemiczny"
 	quest.21B41B5DC04882F9.quest_desc: [
 		"&6Smoczy wtryskiwacz&r robisz w fuzji z wtryskiwacza wywerny (katalizator): dwa rdzenie wywerny, blok przebudzonego drakonium i cztery diamenty."
 		""
@@ -1689,7 +1790,7 @@
 	quest.24BCE101C4FA5069.quest_desc: [
 		"Create Enchantment Industry przenosi zaklinanie na taśmy Create. &6Szlifierka mechaniczna&r ze stopu andezytu i wału działa jak kamień szlifierski i papier ścierny naraz."
 		""
-		"Kliknij nią odsączarkę, a powstanie &6odpływ szlifierki&r. Postaw na nim drugą szlifierkę: zdejmie zaklęcia z wrzuconych przedmiotów i zamieni doświadczenie w płyn. Bryłki doświadczenia też zmieli na płyn."
+		"Kliknij nią odpływ, a powstanie &6odpływ szlifierki&r. Postaw na nim drugą szlifierkę: zdejmie zaklęcia z wrzuconych przedmiotów i zamieni doświadczenie w płyn. Bryłki doświadczenia też zmieli na płyn."
 	]
 	quest.24BCE101C4FA5069.quest_subtitle: "Create Enchantment Industry"
 	quest.24BCE101C4FA5069.title: "Szlifierka mechaniczna"
@@ -1798,6 +1899,12 @@
 		"Lateks przyda się też sam: w Komorze Rozpuszczania jest składnikiem prostej ramy, soczewek i rozszerzeń."
 	]
 	quest.2699B473AAB1FA91.title: "Jednostka Przetwarzania Lateksu"
+	quest.26B39D14DAF64BBC.quest_desc: [
+		"&6Czarotkanina&r to wełna otoczona ośmioma Esencjami Czarów. Składasz z niej zbroję jak ze zwykłego materiału: osiem Czarotkanin daje Szaty Maga, pięć Hełm Maga, siedem nogawice, a cztery buty."
+		""
+		"Szaty Maga są mocniejsze od stroju wędrowca i są podstawą &6zbroi szkół&r. Czarotkanina trafi też do Czarodziejskiej Księgi i Starożytnego Kodeksu, więc zbieraj esencję na zapas."
+	]
+	quest.26B39D14DAF64BBC.title: "Szaty Maga"
 	quest.26C754FA31C5A847.quest_desc: [
 		"Odpady jądrowe i radioaktywne gazy napromieniowują ciebie i okolicę. Promieniowanie powoli szkodzi zdrowiu i długo się utrzymuje."
 		""
@@ -1830,6 +1937,12 @@
 		"Kontroler zasila sieć i rozdziela kanały między urządzenia. Kable, napędy, terminale i autocrafting opisuje rozdział &6Applied Energistics 2&r."
 	]
 	quest.2747FAF64217F194.title: "Kontroler ME"
+	quest.2758C7381FCFC12F.quest_desc: [
+		"Inkubator to osiem bloków świętokamienia wokół pochodni z ambrozjum. Wykluwa &6młode moa&r z jaj, a jego paliwem są również &6pochodnie z ambrozjum&r. Wykluwanie trwa długo, więc dorzuć ich zapas."
+		""
+		"Moa to wielkie ptaki z lasów i łąk Aetheru, które co jakiś czas znoszą jaja. Niebieskie są najczęstsze, białe rzadsze, a czarne najrzadsze. Z jaja wykluje się moa w tym samym kolorze."
+	]
+	quest.2758C7381FCFC12F.title: "Inkubator"
 	quest.2759EF8BE5752273.quest_desc: [
 		"&6Rdzeń wywerny&r to cztery rdzenie drakonium i cztery sztabki drakonium wokół środka. Zamiast gwiazdy Netheru jest tam teraz &6ostateczny układ sterowania&r Mekanism (ten wymaga kryształów niotycznych Powah)."
 		""
@@ -1863,6 +1976,17 @@
 		"Łożysko obraca przyklejoną konstrukcję wokół osi: wiatraki, karuzele, obrotowe drzwi."
 	]
 	quest.279A74B17FA40311.title: "Mechaniczne łożysko"
+	quest.27B571C7476BB916.quest_desc: [
+		"&6Mosiężny loch&r z Deep Aether wisi wysoko w chmurnych biomach, mniej więcej na wysokości Y = 185. Wespnij się po niebieskich aerochmurach, dosiądź moa albo leć w pancerzu walkirii."
+		""
+		"Panem lochu jest &6Oko Burzy&r (Eye of the Storm), istota z wielu chmurnych segmentów. Strzela kryształami wiatru, a jego podmuchy odpychają, więc walcz z dala od krawędzi."
+		""
+		"Pokonane Oko zostawia &6mosiężny klucz&r do skrzyni ze skarbem. Znajdziesz w niej między innymi jadeitowy pancerz, &6burzowy miecz&r, który odrzuca wrogów, i &6burzowy łuk&r, który tworzy trąby powietrzne."
+		""
+		"Deep Aether nagradza też czystą walkę: boss Aetheru pokonany bez ani jednego trafienia zostawia dodatkowe trofeum, na przykład oko Slidera albo medal honoru od Królowej Walkirii."
+	]
+	quest.27B571C7476BB916.quest_subtitle: "Mosiężny loch"
+	quest.27B571C7476BB916.title: "Oko Burzy"
 	quest.27B8713754EB3C6E.quest_desc: [
 		"Diament otoczony czterema odłamkami prosperytu i czterema esencjami Inferium. Kryształ podnosi esencje o poziom."
 		""
@@ -1907,6 +2031,12 @@
 		"Rosną tu drzewa glacian, a na lodowych szczytach stoją wieże-lochy. To koniec programu kosmicznego: dalej czeka już tylko Kres i smoki z Epoki VII."
 	]
 	quest.283239D713125907.title: "Glacio"
+	quest.2833D30C68B7C62C.quest_desc: [
+		"Router to żelazo, żelazne kraty i czysty moduł, a w tej paczce także &6mechanizm indukcyjny&r. Ma kilka slotów na moduły i ulepszenia, które pracują po kolei."
+		""
+		"Router działa w kierunku, w którym patrzy jego przód. Przełącznik redstone w jego oknie decyduje, czy pracuje zawsze, czy tylko z sygnałem."
+	]
+	quest.2833D30C68B7C62C.title: "Router modułowy"
 	quest.2834E53B15774081.quest_desc: [
 		"Dwie sztabki stali i redstone dają osiem kabli energetycznych. Przewodzą prąd (FE) do każdej maszyny, także z innych modów."
 		""
@@ -2057,6 +2187,12 @@
 		"Napierśnik ma tarczę, która pochłania obrażenia, dopóki ma prąd."
 	]
 	quest.29C1CBA3B8BEA9A4.title: "Sprzęt wywerny"
+	quest.29C2222BF1555FBB.quest_desc: [
+		"Najprostsza zbroja maga: skórzany element połączony z jedną Esencją Czarów. Komplet Wędrownego Maga podnosi &bmaksymalną manę&r, więc rzucisz więcej zaklęć pod rząd."
+		""
+		"Zrób cały komplet: kaptur, szatę, nogawice i buty. Na początku mana liczy się bardziej niż pancerz."
+	]
+	quest.29C2222BF1555FBB.title: "Szata Wędrownego Maga"
 	quest.29CBA150D011418D.quest_desc: [
 		"Każda matryca odciska swój obwód: obliczeniowa na &6krysztale certusu&r, logiczna na &6sztabce złota&r, inżynieryjna na &6diamencie&r, a krzemowa na &6krzemie&r."
 		""
@@ -2075,6 +2211,14 @@
 		"Gadżety działają na prąd: naładuj je w ładowarce. Gadżet kopiuj-wklej przeniesie nawet całą budowlę."
 	]
 	quest.2A2C592FFB10C34A.title: "Gadżety budowlane"
+	quest.2A2EC2E21CCE16C9.quest_desc: [
+		"&6Świętokamień&r to biały kamień, z którego zbudowane są wyspy. Wykop go niebokorzennym kilofem, a z trzech bloków i dwóch niebokorzennych patyków zrób kilof świętokamienny."
+		""
+		"Świętokamienne narzędzia &6czasem wyrzucają odłamki ambrozjum&r przy pracy. Takim kilofem wydobędziesz też &6złoże zanitu&r i &6lodokamień&r."
+		""
+		"Odłóż kilkadziesiąt bloków świętokamienia: ołtarz, zamrażarka i inkubator są zbudowane głównie z niego."
+	]
+	quest.2A2EC2E21CCE16C9.title: "Świętokamienny kilof"
 	quest.2A371B415F2AC30E.quest_desc: [
 		"Pręt energetyzujący (kwarc, obudowa, małe kondensatory i pręt dielektryczny) stawiasz w pobliżu kuli i zasilasz prądem. Pręt wysyła energię wiązką prosto do kuli."
 		""
@@ -2197,12 +2341,18 @@
 		"Na razie przetapiaj surowe żelazo w piecu. Za chwilę zbudujesz &6żarna&r i &6koła kruszące&r Create, które z jednej rudy dadzą prawie dwie sztabki."
 	]
 	quest.2B7008D5D604CE8F.title: "Żelazo"
+	quest.2B825CB5A744ACA6.quest_desc: [
+		"Kontroler łączy szuflady w okolicy w jeden magazyn: lejek albo rura podłączona do kontrolera rozłoży przedmioty do właściwych szuflad. W tej paczce kontroler wymaga &6mechanizmu kinetycznego&r."
+		""
+		"Narzędziem łączenia dodasz szuflady do kontrolera, a punkt dostępu przedłuży jego zasięg."
+	]
+	quest.2B825CB5A744ACA6.title: "Kontroler szuflad"
 	quest.2B8A5FFA737FAF24.quest_desc: [
 		"Najważniejszy warsztat Ars Nouveau. W tej paczce urządzenie wymaga &6mechanizmu precyzyjnego&r z Create, otoczonego kamieniem źródłowym i złotem. Kamień źródłowy to osiem bloków kamienia wokół klejnotu źródłowego."
 		""
 		"Postaw urządzenie na &6tajemnym rdzeniu&r, a w promieniu trzech bloków ustaw &6tajemne piedestały&r. Połóż składniki na piedestałach i kliknij urządzenie przedmiotem głównym. Źródło pobierze ze słoików obok."
 		""
-		"Tu powstaje &5mechanizm arkanowy&r: mechanizm precyzyjny w urządzeniu, a na piedestałach klejnoty z czterech szkół magii. Rozdział &5Mechanizm arkanowy&r opisuje, co dzięki niemu otworzysz."
+		"Tu powstaje &5mechanizm arkanowy&r: mechanizm precyzyjny w urządzeniu, a na piedestałach przedmioty z pięciu szkół magii. Rozdział &5Mechanizm arkanowy&r opisuje, co dzięki niemu otworzysz."
 	]
 	quest.2B8A5FFA737FAF24.quest_subtitle: "Warsztat Ars Nouveau z mechanizmem precyzyjnym"
 	quest.2B8A5FFA737FAF24.title: "Aparatura zaklinająca"
@@ -2222,6 +2372,15 @@
 		"Klejem zaznaczasz bloki, które mają się ruszać razem. Kliknij jeden róg i drugi róg obszaru."
 	]
 	quest.2C02C5C699A09A5E.title: "Super klej"
+	quest.2C09CED53BC79156.quest_desc: [
+		"&6Brązowe lochy&r to najczęstsze lochy Aetheru: korytarze z rzeźbionego kamienia wydrążone wewnątrz wysp. Uważaj na &ckamiennych wartowników&r (Sentry), którzy skaczą na intruzów, i na skrzynie, które okazują się &cmimikami&r."
+		""
+		"W komnacie bossa czeka &6Slider&r, wielki kamienny blok. Budzi się, gdy go uderzysz, i sunie po sali, miażdżąc wszystko na drodze. Rani go &6tylko kilof&r, więc weź najlepszy i odskakuj, zanim w ciebie uderzy."
+		""
+		"Slider upuszcza &6brązowy klucz&r. Kliknij nim w skrzynię ze skarbem w jego komnacie: zawsze jest w niej element zbroi Neptuna i jeden ze skarbów lochu, na przykład &6lanca walkirii&r, młot Kingbdogza albo buty wartownika."
+	]
+	quest.2C09CED53BC79156.quest_subtitle: "Brązowy loch"
+	quest.2C09CED53BC79156.title: "Slider"
 	quest.2C4EA3CA133B6487.quest_desc: [
 		"Pręty to paliwo statywu do mikstur, a później kryształy Powah. Zbierz zapas, zanim wrócisz."
 	]
@@ -2283,6 +2442,15 @@
 		"Zamiast układu sterowania ma w recepturze &6mechanizm indukcyjny&r, jak każdy generator w tej paczce."
 	]
 	quest.2D0FEE78DA97C04F.title: "Turbina wiatrowa"
+	quest.2D1A6E10292E72FD.quest_desc: [
+		"&6Złoże zanitu&r leży w niższych częściach wysp, poniżej Y = 75. Kop je kilofem świętokamiennym albo lepszym, a dostaniesz &6klejnoty zanitu&r, tutejszy odpowiednik żelaza."
+		""
+		"Zanitowe narzędzia &6są tym silniejsze, im bardziej się zużyją&r. Naprawa przywraca im wytrzymałość, ale też dawną, słabszą formę. Zanitowy pancerz chroni tak jak żelazny."
+		""
+		"Dopiero kilofem zanitowym wydobędziesz &6złoże grawitytu&r i niebiański jadeit z Deep Aether. Klejnot zanitu trafi też do ołtarza."
+	]
+	quest.2D1A6E10292E72FD.quest_subtitle: "Żelazo Aetheru"
+	quest.2D1A6E10292E72FD.title: "Zanitowy kilof"
 	quest.2D2370DC5548BDA7.quest_desc: [
 		"Procesory robisz w dwóch krokach. Najpierw &6surowy procesor&r: spoiwo procesora (nici i kula szlamu), krzem, redstone oraz żelazo (podstawowy), złoto (ulepszony) albo diament (zaawansowany). Potem przetop go w piecu."
 		""
@@ -2424,7 +2592,7 @@
 	]
 	quest.2F4C6B4EF5A66F9C.title: "Logistyka dronów"
 	quest.2F6EE3905FD12045.quest_desc: [
-		"Świat jest pełen nowych potworów: inne pnącza, endermani i wielkie bossy. Tarcza w drugiej ręce blokuje większość ciosów i strzał."
+		"Świat jest pełen potworów: creepery, endermani, nowe stwory z modów i wielkie bossy. Tarcza w drugiej ręce blokuje większość ciosów i strzał."
 	]
 	quest.2F6EE3905FD12045.title: "Tarcza"
 	quest.2F7143926D2CE093.quest_desc: [
@@ -2445,6 +2613,14 @@
 		"Arkusze są w neutronowym aktywatorze słonecznym (Epoka VI), formach modułów, obudowach ZFN (SPS) i całym MekaPancerzu. Zautomatyzuj komorę reakcji, bo plastiku będzie trzeba dużo."
 	]
 	quest.2F83EB7AA9BB966D.title: "Arkusz HDPE"
+	quest.2FCA1E9997C70CC3.quest_desc: [
+		"Zrób cały zestaw: hełm, napierśnik, nogawice, buty i rękawice. Rękawice to akcesorium: zakładasz je w menu akcesoriów Aetheru (przycisk w ekwipunku), tak jak pierścienie, wisiory i peleryny."
+		""
+		"Pełny zestaw pozwala &6skakać bardzo wysoko&r i chroni przed obrażeniami od upadku. To najlepsza ochrona na złoty loch i na wyprawy na wysokie wyspy."
+		""
+		"Całość kosztuje 26 bloków zaklętego grawitytu. Później ulepszysz ten sprzęt sztabkami stratusu z Deep Aether."
+	]
+	quest.2FCA1E9997C70CC3.title: "Grawitytowy pancerz"
 	quest.2FD1C611A1FB24FA.quest_desc: [
 		"Mekanism to cała fabryka w jednym modzie: przeróbka rud, chemia, reaktory i MekaPancerz. Zaczyna się od &6osmu&r, niebieskawego metalu, którego rudę znajdziesz pod ziemią, także w łupku."
 		""
@@ -2464,6 +2640,15 @@
 		"Przygotuj się: łuk i dużo strzał, bloki do budowania, wiadro wody, mikstury powolnego opadania, jedzenie i dobra zbroja. Nie patrz endermanom w oczy, a dynia na głowie pomoże ich nie drażnić."
 	]
 	quest.2FF63F685C176874.title: "Kres"
+	quest.30089400805ABA54.quest_desc: [
+		"Ołtarz to osiem bloków świętokamienia z klejnotem zanitu w środku. Działa jak piec: przedmiot kładziesz na górze, a paliwem są &6odłamki ambrozjum&r albo blok ambrozjum."
+		""
+		"Ołtarz zamienia złoże grawitytu w &6zaklęty grawityt&r, świętokamień w &6kamień leczenia&r, niebieskie jagody w zaklęte, szybkoziemię w szkło, a chłodną aerochmurę (Cold Aercloud) w złotą. Z czterech złotych aerochmur zrobisz złoty spadochron."
+		""
+		"Uszkodzone narzędzie albo element pancerza włożony do ołtarza zostanie &6naprawiony&r."
+	]
+	quest.30089400805ABA54.quest_subtitle: "Zaklinanie i naprawa"
+	quest.30089400805ABA54.title: "Ołtarz"
 	quest.3016C561A97DC59A.quest_desc: [
 		"Totem trzymany w ręce raz uratuje cię przed śmiercią: przywróci trochę życia i da krótką regenerację oraz odporność na ogień."
 		""
@@ -2528,6 +2713,12 @@
 		"Kliknij nim ziemię, żeby narysować &6krąg alchemiczny&r. Połóż na nim najpierw składnik bazowy, potem katalizator. Gdy animacja się skończy, wynik upadnie na środek kręgu."
 	]
 	quest.31131787F3477BEC.title: "Arkanowy rylec"
+	quest.3137573AD4F1867A.quest_desc: [
+		"Mk3 wysyła przedmioty do zapisanego miejsca w &6dowolnym wymiarze&r. Jak wszystko, co nagina przestrzeń, w tej paczce wymaga &5mechanizmu arkanowego&r."
+		""
+		"Z modułem gracza (Mk3, moduł wciągający Mk2, diamentowy hełm i napierśnik, czaszka witherowego szkieleta) router sięgnie nawet do twojego ekwipunku."
+	]
+	quest.3137573AD4F1867A.title: "Moduł nadawczy Mk3"
 	quest.316446981B3696E6.quest_desc: [
 		"Obsydian zmiel w kruszarce na pył (jeden blok daje cztery), a pył z 10 jednostkami diamentu da w infuzerze &6pył rafinowanego obsydianu&r."
 		""
@@ -2710,6 +2901,14 @@
 		"&6Przełącznik rozjazdu&r przestawia zwrotnicę. Andezytowy sterujesz dźwignią albo redstonem, a mosiężny (z mechanizmem precyzyjnym) przestawia się sam dla nadjeżdżających pociągów."
 	]
 	quest.3584540FB22AE7C1.title: "Semafory i rozjazdy"
+	quest.359329CF26892F03.quest_desc: [
+		"Zwoje to pierwszy smak tej magii. Znajdziesz je w skrzyniach i dostaniesz od pokonanych magów. Każdy zwój niesie jedno zaklęcie na konkretnym poziomie."
+		""
+		"Zwój możesz od razu przeczytać: zaklęcie zadziała bez many i bez odnowienia, ale zwój zniknie. Lepiej wpisz go do księgi na Stole Skryby, a rzucisz to zaklęcie, ile razy zechcesz."
+		""
+		"Niepotrzebnych zwojów nie wyrzucaj. Kocioł Alchemiczny z wodą rozpuści je w atrament."
+	]
+	quest.359329CF26892F03.title: "Pierwszy zwój"
 	quest.35E78AB6578C58CC.quest_desc: [
 		"Serce głębi wypada tylko ze &cStrażnika&r (Warden). Pokonaj go w starożytnym mieście; porady do walki znajdziesz w rozdziale &6Bossowie&r. Strażnik zostawia też od jednego do trzech &6pancerzy nadzorcy&r."
 		""
@@ -2756,6 +2955,14 @@
 		"Włóż blok, wybierz wariant i wyjmij tyle, ile potrzebujesz."
 	]
 	quest.36E2BD7B40317993.title: "Stoły Chipped"
+	quest.36E9FF643B38FB90.quest_desc: [
+		"Najczęstsze drzewo Aetheru to &6niebokorzeń&r. Z jego desek zrobisz &6niebokorzenne patyki&r, a z nich trzonki wszystkich tutejszych narzędzi. Zwykłe patyki się do tego nie nadają."
+		""
+		"Niebokorzenne narzędzia mają &6podwójny łup&r: świętokamień i złoże ambrozjum wykopane takim kilofem dają dwa razy więcej."
+		""
+		"Z niebokorzennych desek zrobisz też stół rzemieślniczy i &6niebokorzenne wiadro&r na wodę, mleko albo truciznę aechory."
+	]
+	quest.36E9FF643B38FB90.title: "Niebokorzenny kilof"
 	quest.36F9272373F738C0.quest_desc: [
 		"Infuzer łączy przedmiot z &6materiałem infuzyjnym&r: miedź z redstone daje stop, żelazo z węglem stal, a osm z redstone układ sterowania."
 		""
@@ -2781,6 +2988,10 @@
 	]
 	quest.371815D940E30758.quest_subtitle: "Od koła wodnego do gwiazd"
 	quest.371815D940E30758.title: "Witaj na MeowSMP!"
+	quest.374DE0E4B92CA1AE.quest_desc: [
+		"Moduł wciągający (czysty moduł i lepki tłok) zabiera przedmioty z magazynu przed routerem do jego bufora. Z modułem nadawczym w drugim slocie zrobisz przenośnik w dowolną stronę."
+	]
+	quest.374DE0E4B92CA1AE.title: "Moduł wciągający"
 	quest.375440380FF99B0F.quest_desc: [
 		"ExtendedAE dodaje większe wersje urządzeń: &6rozszerzony dostawca wzorów&r (dużo więcej miejsc na wzory), rozszerzony napęd, interfejs i asembler."
 		""
@@ -2823,6 +3034,15 @@
 		"Barwnikiem zmienisz kolor windy."
 	]
 	quest.37C1AAE274A9A6A8.title: "Winda"
+	quest.37C9FDED052020C5.quest_desc: [
+		"Mod &bDeep Aether&r dodaje do Aetheru nowe biomy: lasy aerglow, pola aerlawendy, Złote Wzgórza, bagna yagroot z jeziorami trucizny, świecące lasy, Święte Ziemie i wielkie chmury. Rosną w nich nowe drzewa, a żyją przepiórki i inne zwierzęta."
+		""
+		"Nisko w wyspach, poniżej Y = 60, trafisz na &6złoże niebiańskiego jadeitu&r (Skyjade Ore). Najwięcej jest go w Świętych Ziemiach (Sacred Lands). Wydobędziesz je kilofem zanitowym albo lepszym, a wypadną z niego klejnoty jadeitu."
+		""
+		"Jadeitowe narzędzia i pancerz działają odwrotnie niż zanitowe: na początku są &6bardzo silne&r, a słabną w miarę zużycia."
+	]
+	quest.37C9FDED052020C5.quest_subtitle: "Deep Aether"
+	quest.37C9FDED052020C5.title: "Niebiański jadeit"
 	quest.382EDFB7D7045FF8.quest_desc: [
 		"Na serwerze działa czat głosowy zależny od odległości. Klawisz &eV&r otwiera jego ustawienia: wybierz mikrofon i tryb mówienia."
 		""
@@ -2902,6 +3122,14 @@
 		"Łącz ją tylko z zaawansowanymi rurami i maszynami, które to ciśnienie wytrzymają."
 	]
 	quest.39C4F568D9EF5224.title: "Zaawansowana sprężarka"
+	quest.39E8B17AC40C3586.quest_desc: [
+		"&6Łączarka&r (Combiner) z Deep Aether łączy trzy składniki w jeden przedmiot. Zrobisz ją z niebokorzennych desek, świętokamienia, trzech klejnotów niebiańskiego jadeitu i odłamka ambrozjum."
+		""
+		"Służy głównie do &6karmy dla moa&r (Moa Fodder): złoty bursztyn i złotolistne jagody zamrożone w zamrażarce plus trzeci składnik. Jajo przepiórki daje moa dodatkowe skoki w powietrzu, niebieska jagoda wyższy skok, a lodokamień odporność na ogień."
+		""
+		"Złoty bursztyn wypada ze złotych dębów ściętych siekierą zanitową albo grawitytową, a przepiórki znoszą jaja tak jak kury."
+	]
+	quest.39E8B17AC40C3586.title: "Łączarka i karma dla moa"
 	quest.39F6C6E0D4FC8EF5.quest_desc: [
 		"Każda epoka kończy się &6mechanizmem&r. Robisz go na maszynach z tej epoki, a potrzebujesz go do maszyn z następnej:"
 		""
@@ -3368,12 +3596,28 @@
 		"Filtry, przyciągacze i blokady to kolejne nakładki na rury. Kable LV-EV tego moda przewodzą energię Modern Industrialization."
 	]
 	quest.432431D9AB387C6B.title: "Rury Modern Dynamics"
+	quest.432F37BC78E2EBEE.quest_desc: [
+		"&6Ruda Mitrylu&r leży głęboko w Overworldzie, między Y -63 a -38, i zawsze jest otoczona skałą: nie zobaczysz jej w ścianie jaskini. Wykopiesz ją dopiero &6netherytowym kilofem&r, a złom netherytu od rycerzy się tu przyda."
+		""
+		"Surowy Mitryl przetop w &6piecu hutniczym&r na Skrawki Mitrylu, a cztery skrawki złóż w Sztabkę Mitrylu. Mitryl z Czarometalem da też Odłamki Broni na ostrza maga, np. Ametystowy Rapier."
+		""
+		"Skrawki Mitrylu to też serce biżuterii maga. &6Pierścień Ognioluba&r (skrawek i cztery Esencje Płomieni) chroni przed ogniem, a &6Amulet Koncentracji&r sprawia, że nikt nie przerwie ci długiego zaklęcia."
+	]
+	quest.432F37BC78E2EBEE.title: "Mitryl"
 	quest.43342E29518E30B7.quest_desc: [
 		"&6Kryształ nitro&r robi kula energetyzująca Powah. W tej paczce wymaga &6sztabki blutonium&r z Extreme Reactors."
 		""
 		"Ten sam kryształ siedzi w rdzeniu smoczym, więc zrób od razu kilka."
 	]
 	quest.43342E29518E30B7.title: "Kryształ nitro"
+	quest.4358AF2F463B5EB0.quest_desc: [
+		"Zdobądź dowolny element ekwipunku walkirii ze skarbca srebrnego lochu: pancerz, rękawice albo narzędzie."
+		""
+		"Pełny pancerz walkirii razem z rękawicami daje &6skrzydła&r: przez krótką chwilę możesz latać, a potem musisz wylądować. Kilof walkirii sięga dalej niż zwykły."
+		""
+		"Peleryna walkirii i złote pióro spowalniają opadanie, więc upadek z wyspy przestaje być groźny."
+	]
+	quest.4358AF2F463B5EB0.title: "Skrzydła walkirii"
 	quest.43690E47FF26A5F3.quest_desc: [
 		"Gazowy polon z aktywatora zamień w kulki w &6komorze reakcji ciśnieniowych&r: polon, woda i pył fluorytu dają kulkę polonu. Zostają zużyte odpady, które też trzymaj w beczce."
 		""
@@ -3444,6 +3688,15 @@
 		"Z plonu zrobisz nasiona na stole. Drzewa owocowe Pam's znajdziesz w lasach: owoce rosną prosto na gałęziach."
 	]
 	quest.444D0171D1AC5023.title: "Ogrody Pam's"
+	quest.4467C9179041B21D.quest_desc: [
+		"W Netherze, w tych samych biomach co bastiony, znajdziesz &cCytadelę&r i stare pola bitew. Strzegą ich &cStarożytni Rycerze&r, a kolejny rycerz budzi się, gdy rozbijesz &6Stertę Zbrój&r."
+		""
+		"Pokonany rycerz zostawia &6Esencję Płomieni&r, a czasem złom netherytu. Jedna esencja pójdzie na Kocioł Alchemiczny, a cztery na każdą Pustą Kulę Ulepszeń."
+		""
+		"To ciężka walka. Weź mikstury odporności na ogień i najlepszy pancerz, jaki masz."
+	]
+	quest.4467C9179041B21D.quest_subtitle: "Starożytni Rycerze z Netheru"
+	quest.4467C9179041B21D.title: "Esencja Płomieni"
 	quest.44B2978E2188007D.quest_desc: [
 		"Dodaje do plecaka stół rzemieślniczy: siatkę 3 na 3, z której skorzystasz w każdym miejscu, nawet w głębokiej kopalni."
 	]
@@ -3462,6 +3715,10 @@
 		"&6Automatyczny handlarz&r (z netherytem w recepturze) handluje sam: wkładasz towar rurą, odbierasz zapłatę."
 	]
 	quest.4526E143157F1F2D.title: "Farma żelaza"
+	quest.4533F86D4DD4EC95.quest_desc: [
+		"&6Moduł płynów&r przelewa płyny między zbiornikami i wiadrami, a &6moduł oddający energię&r przekazuje prąd z bufora routera do maszyn obok. Do bufora energii potrzebne jest ulepszenie energetyczne."
+	]
+	quest.4533F86D4DD4EC95.title: "Płyny i prąd"
 	quest.453DE6C8142328A4.quest_desc: [
 		"Productive Bees zna surowce innych modów. Plastry pszczół &6Inferium&r i wyższych dają esencje Mystical Agriculture, a plastry arkanowe klejnoty źródłowe Ars Nouveau."
 		""
@@ -3553,6 +3810,12 @@
 		"Na piętrach postaw przywoływacze windy. To wygodna winda do wysokiej bazy albo głębokiej kopalni."
 	]
 	quest.47467AE3B0AD3AA2.title: "Winda pneumatyczna"
+	quest.47596F42C0BCF309.quest_desc: [
+		"Drewniana łopata, sztabka żelaza i Esencja Czarów. Kostur to narzędzie do rzucania: kliknij nim prawym przyciskiem, a rzucisz aktywne zaklęcie z księgi. Większość kosturów daje też premie dla maga."
+		""
+		"&6Laskę Wynalazcy&r zrobisz z ametystu, karmazynowych desek i złota. &6Kostur Grzmotów&r powstanie, gdy użyjesz &6Naładowanego Rdzenia&r (osiem Piorunów w Butelce wokół bloku miedzi) na piorunochronie."
+	]
+	quest.47596F42C0BCF309.title: "Kostur Siwobrodego"
 	quest.479FFDEF196E084C.quest_desc: [
 		"Ars Nouveau to magia zaklęć składanych z glifów. Zacznij od &6lasu Archwood&r: kolorowe drzewa rosną w osobnym biomie, a każdy kolor ma inne właściwości. Zetnij kilka i zrób deski."
 		""
@@ -3625,6 +3888,14 @@
 		"Zbierz stopy i układy na zapas, poznaj Immersive Engineering, a potem otwórz grupę &6Epoka IV&r."
 	]
 	quest.4876721C0D4C17B2.title: "Stalowa obudowa i Epoka IV"
+	quest.4885165F71E00E08.quest_desc: [
+		"Wlej do kotła cztery butelki atramentu i wrzuć składnik, a dostaniesz butelkę atramentu wyższej rzadkości: Pospolity z miedzią daje Niepospolity, Niepospolity z żelazem Rzadki, Rzadki ze złotem Epicki, a Epicki z odłamkiem ametystu Legendarny."
+		""
+		"Każdy szczebel kosztuje cztery razy więcej, więc Legendarny Atrament to setki pospolitych. Lepsze atramenty wypadają też z magów i leżą w skarbcach ich budowli."
+		""
+		"Atramenty to płyny, więc pomoże Create: &6Dozownik&r rozleje je do butelek, a &6Odpływ&r wyleje z butelek z powrotem."
+	]
+	quest.4885165F71E00E08.title: "Drabina atramentów"
 	quest.4892CB65CD461F4B.quest_desc: [
 		"Garnek gotuje zupy, gulasze i potrawki. Postaw go na rozpalonym ognisku albo na kuchence."
 		""
@@ -3638,6 +3909,15 @@
 	]
 	quest.48F19E2274831A0B.quest_subtitle: "Most z magią"
 	quest.48F19E2274831A0B.title: "Rdzeń teleportacyjny"
+	quest.494E857E1DC8E517.quest_desc: [
+		"&6Kompas Duszy&r (cztery Esencje Czarów, cztery sztabki żelaza i latarnia dusz) wskaże drogę do &cKatakumb&r, podziemnych krypt pełnych zombie."
+		""
+		"W głębi katakumb czekają zwłoki &cUmarłego Króla&r. Zaczep je, a król powstanie. To jeden z najtrudniejszych bossów tej magii, więc przyjdź z dobrą księgą i pełnym zapasem many."
+		""
+		"Może zostawić &6Nekronomikon&r, unikalną księgę mrocznych zaklęć, i &6Krwawe Berło&r, kostur do przywoływania sług."
+	]
+	quest.494E857E1DC8E517.quest_subtitle: "Boss: Katakumby"
+	quest.494E857E1DC8E517.title: "Umarły Król"
 	quest.4951749DFEE3EC42.quest_desc: [
 		"&6Draconic Additions&r rozszerza Draconic Evolution. &6Naszyjnik wywerny&r (złoto i rdzeń wywerny) nosisz w slocie akcesoriów: to dodatkowe miejsce na moduły, takie jak w napierśniku."
 		""
@@ -3702,6 +3982,15 @@
 		"Piec nie potrzebuje paliwa: wypala &6węgiel w koks&r i przy okazji zbiera &6olej kreozotowy&r. Kreozot zlejesz do wiadra w okienku pieca albo wypompujesz rurą."
 	]
 	quest.4A469D2C72882FB3.title: "Piec koksowniczy"
+	quest.4A83E50B3A6EA584.quest_desc: [
+		"&6Złoże ambrozjum&r znajdziesz w świętokamieniu na każdej wysokości. Wykopiesz je dowolnym kilofem, a wypadną z niego &6odłamki ambrozjum&r. Niebokorzenny kilof podwaja łup."
+		""
+		"Odłamek na niebokorzennym patyku daje cztery &6pochodnie z ambrozjum&r (Ambrosium Torch). To jedyne pochodnie, które postawisz w Aetherze."
+		""
+		"Zjedzony odłamek przywraca trochę zdrowia, a kliknięty w trawę Aetheru zamienia ją w zaklętą trawę. Odłamki to też paliwo ołtarza, więc zbieraj je przy każdej okazji."
+	]
+	quest.4A83E50B3A6EA584.quest_subtitle: "Światło i leczenie"
+	quest.4A83E50B3A6EA584.title: "Ambrozjum"
 	quest.4AEDAEFAC54FDF3C.quest_desc: [
 		"Mystical Agradditions dokłada szósty poziom. Cztery esencje Supremium wokół kryształu infuzji dają jedną esencję &6Insanium&r."
 		""
@@ -3758,6 +4047,15 @@
 	]
 	quest.4C95EC8E7318BBEA.quest_subtitle: "Ender Storage"
 	quest.4C95EC8E7318BBEA.title: "Międzywymiarowa skrzynia i zbiornik"
+	quest.4C9FC2A62A1F055C.quest_desc: [
+		"Stół Skryby wpisuje zaklęcia ze zwojów do księgi. W tej paczce robisz go z &6mechanizmu precyzyjnego&r i książki na górze receptury, trzech drewnianych płyt pośrodku i dwóch płotów jako nóg."
+		""
+		"Włóż księgę zaklęć i zwój, a stół zapisze zaklęcie w wolnym miejscu księgi. Zaklęcie możesz też wyjąć z księgi z powrotem jako zwój."
+		""
+		"To inny blok niż stół skryby z Ars Nouveau, choć nazwy są podobne."
+	]
+	quest.4C9FC2A62A1F055C.quest_subtitle: "Wymaga mechanizmu precyzyjnego"
+	quest.4C9FC2A62A1F055C.title: "Stół Skryby (Iron's Spells)"
 	quest.4CEC7EEA01C47414.quest_desc: [
 		"Złoty plecak powstaje z żelaznego i ośmiu sztabek złota, a diamentowy ze złotego i ośmiu diamentów."
 		""
@@ -3783,6 +4081,15 @@
 	]
 	quest.4D19A9ECF1A7B1F4.quest_subtitle: "Bramka Epoki III"
 	quest.4D19A9ECF1A7B1F4.title: "Mechanizm indukcyjny"
+	quest.4D2720E1C5A614A3.quest_desc: [
+		"Dwie sztabki miedzi, nitka i sześć kartek papieru. Skleciony Dziennik mieści &65 zaklęć&r, a to wystarczy na start."
+		""
+		"Księga działa dopiero założona w miejscu &6Księga Zaklęć&r w ekwipunku akcesoriów (Curios). Zaklęcie wybierasz &6Wybierakiem Zaklęć&r i rzucasz klawiszem &6Rzuć Wybrane Zaklęcie&r. Oba klawisze ustawisz w Sterowaniu."
+		""
+		"Każde zaklęcie kosztuje &bmanę&r, która odnawia się z czasem. Więcej many dadzą ci szaty maga z dolnej gałęzi tego rozdziału."
+	]
+	quest.4D2720E1C5A614A3.quest_subtitle: "Pierwsza księga zaklęć, 5 miejsc"
+	quest.4D2720E1C5A614A3.title: "Skleciony Dziennik"
 	quest.4DA1AF9240254D70.quest_desc: [
 		"Młyn SAG mieli rudy i kamienie, często dorzucając coś ekstra. Zbuduj go z Ramy Pustki, tłoka, krzemienia, zębatek, żelaza i obsydianu, a potem włóż kondensator."
 		""
@@ -3815,6 +4122,14 @@
 		"Z cegieł zbudujesz sprężarkę, a osiem cegieł da aż szesnaście ścian komory ciśnieniowej."
 	]
 	quest.4E3DF90D07F3CF08.title: "Wzmocnione cegły"
+	quest.4E5751C171BAC3B6.quest_desc: [
+		"Stratus to najlepszy metal Deep Aether. Sztabkę złożysz na stole z pięciu &6tęczowych aerochmur&r (Chromatic Aercloud), zaklętego grawitytu, klejnotu zanitu, odłamka ambrozjum i niebiańskiego jadeitu."
+		""
+		"Tęczową aerochmurę zrobisz na ołtarzu ze &6srebrzystej aerochmury&r (Sterling Aercloud). Srebrzyste chmury rzadko trafiają się bardzo wysoko, powyżej Y = 200, a czasem leżą w skrzyniach lochów."
+		""
+		"Szablon ulepszenia stratusu trafia się w skarbcach lochów Aetheru. Na stole kowalskim zamienisz nim grawitytowy sprzęt w stratusowy: pełny pancerz daje zryw i wysoki skok. Mając jeden szablon, skopiujesz go z diamentów albo zaklętego grawitytu i świętokamienia."
+	]
+	quest.4E5751C171BAC3B6.title: "Sztabka stratusu"
 	quest.4E59EBEBF833162D.quest_desc: [
 		"Włóż do prasy drukującej: na górę &6procesor obliczeniowy&r, w środek &6mechanizm przemysłowy&r, na dół &6zaawansowany układ sterowania&r. Prasa zużyje wszystkie trzy części i wytłoczy jeden mechanizm logiczny."
 		""
@@ -4067,6 +4382,15 @@
 		"Postaw je wokół farm i wejść do bazy, zanim zainwestujesz w drogie wieżyczki."
 	]
 	quest.52A5DBE16FA28CC6.title: "Ogrodzenie elektryczne"
+	quest.52A8B58EAA6E3112.quest_desc: [
+		"Witaj w &bAetherze&r. Pod wyspami nie ma ziemi, tylko chmury i pustka. Upadek z krawędzi kończy się długim lotem w dół, więc uważaj, gdzie stawiasz kroki."
+		""
+		"Przy pierwszym wejściu dostaniesz &6złoty spadochron&r i &6księgę wiedzy&r. Spadochron otworzysz prawym przyciskiem, a w Aetherze otwiera się też sam, gdy spadasz z wyspy. Do księgi włóż dowolny przedmiot z Aetheru, a opisze ci, do czego służy."
+		""
+		"Zwykłych pochodni i latarni tu nie postawisz, a krzesiwem prawie nic nie podpalisz. Światło dadzą ci &6pochodnie z ambrozjum&r. Nad Aetherem trwa wieczny dzień, dopóki żyje &6Duch Słońca&r."
+	]
+	quest.52A8B58EAA6E3112.quest_subtitle: "Wyspy w chmurach"
+	quest.52A8B58EAA6E3112.title: "Aether"
 	quest.52AA2DE7579E8BBA.quest_desc: [
 		"Rozszczepiacz atomowy to narzędzie na prąd: kopie, rąbie, kopie łopatą i nadaje się na broń. Ma tryby pracy, w tym wykopywanie całej żyły rudy naraz. Przełączasz je Shift + kółkiem myszy."
 		""
@@ -4117,6 +4441,15 @@
 	]
 	quest.5384E78CB7FD21F4.quest_subtitle: "Draconic Evolution"
 	quest.5384E78CB7FD21F4.title: "Rdzeń fuzji"
+	quest.538B2528B61F7830.quest_desc: [
+		"Iron's Spells 'n Spellbooks to magia bitewna: zaklęcia wpisujesz do księgi i rzucasz za &bmanę&r. Wszystko zaczyna się od &6Esencji Czarów&r."
+		""
+		"Znajdziesz ją w skrzyniach lochów, świątyń na pustyni i w dżungli, wraków, ruin portali i posterunków grabieżców. Dużo więcej leży w budowlach magów, a esencja wypada też z samych magów. Uważaj: mag broni skrzyń w swojej budowli."
+		""
+		"Stałe źródło da ci &6pszczoła esencji czarów&r z Productive Bees (JEI pokaże, jak ją zdobyć). Warsztaty tej magii wymagają w tej paczce &6mechanizmu precyzyjnego&r z Create."
+	]
+	quest.538B2528B61F7830.quest_subtitle: "Wejście do Iron's Spells"
+	quest.538B2528B61F7830.title: "Esencja Czarów"
 	quest.539AB8F877637378.quest_desc: [
 		"Przeciążona cewka zasila zmiennik fazy nadkrytycznej (SPS, w grze ZFN). W tej paczce w jej środku zamiast lasera siedzi &6mechanizm fuzyjny&r, a obok trzy kulki polonu, dwa ostateczne obwody i miedź."
 		""
@@ -4212,6 +4545,12 @@
 		"Sadzonkę innego świata dostaniesz, wrzucając sadzonkę dębu do duchowego ognia. Drzewo wygląda jak dąb, więc ścinaj je z Trzecim okiem."
 	]
 	quest.5498262AF4C5AC97.title: "Biała kreda"
+	quest.549928ED6A5582FC.quest_desc: [
+		"Przy tylu modach zdarza się, że ten sam układ na stole rzemieślniczym pasuje do dwóch receptur. Wtedy obok wyniku pojawia się mały przycisk &6Polymorph&r: kliknij go i wybierz, co chcesz dostać."
+		""
+		"Wybór zapamiętuje się dla tego stołu, więc przy masowym craftingu nie musisz klikać za każdym razem."
+	]
+	quest.549928ED6A5582FC.title: "Konflikty receptur"
 	quest.54BCF9BA07F226C4.quest_desc: [
 		"Mgławicowe serce, bryłka złota, perła szlamu i skrzydło nietoperza. Moneta przyciąga przedmioty i doświadczenie z okolicy."
 		""
@@ -4436,6 +4775,13 @@
 		"Przeciągnij lewym przyciskiem po mapie FTB Chunks, aby zająć teren bazy. Zajęte chunki są chronione przed innymi graczami. Z wciśniętym Shift możesz je też trzymać załadowane, gdy cię nie ma."
 	]
 	quest.58CF2D8F815C54B3.title: "Mapa i działki"
+	quest.58E114E7112EB13C.quest_desc: [
+		"W tej paczce ta księga wymaga &5mechanizmu arkanowego&r. Do tego dwa diamenty, trzy Skóry Hoglina, dwie &6Czarotkaniny&r i zaczarowana książka."
+		""
+		"Mieści &610 zaklęć&r. Z taką księgą i kilkoma ulepszeniami z Kowadła Czarów możesz iść na najgroźniejszych magów."
+	]
+	quest.58E114E7112EB13C.quest_subtitle: "10 miejsc, wymaga mechanizmu arkanowego"
+	quest.58E114E7112EB13C.title: "Czarodziejska Księga Zaklęć"
 	quest.591CFCCB4735F882.quest_desc: [
 		"Ignis upuszcza &6płomienne sztabki&r (ignitium), najlepszy metal Cataclysm. Szablon płomiennego ulepszenia zrobisz z szablonu ulepszenia netherytu, płomiennego proszku i netherowych cegieł."
 		""
@@ -4467,6 +4813,15 @@
 		"Rurami dusz z odłamkami echa prowadzisz je do &6Soul Surge&r, który przyspiesza sąsiednie maszyny."
 	]
 	quest.59CF3DD847E42D63.title: "Dusze Wardena"
+	quest.59D0D4D2C000E6C5.quest_desc: [
+		"Trzy sztabki złota, cztery Esencje Czarów i dwie &6Skóry Hoglina&r. Skórę zostawiają hogliny z karmazynowych lasów Netheru."
+		""
+		"Księga ucznia mieści &68 zaklęć&r. To ostatnia księga bez mechanizmów z Epok: następna wymaga już &5mechanizmu arkanowego&r."
+		""
+		"Skóry Hoglina zbieraj na zapas. Czarodziejska Księga Zaklęć potrzebuje trzech kolejnych."
+	]
+	quest.59D0D4D2C000E6C5.quest_subtitle: "8 miejsc, skóra z Netheru"
+	quest.59D0D4D2C000E6C5.title: "Księga Zaklęć Ucznia"
 	quest.5A6A44513CB27F1E.quest_desc: [
 		"&6Płomienną sztabkę&r (ignitium) upuszcza &6Ignis&r, ognisty boss L_Ender's Cataclysm (rozdział Bossowie)."
 		""
@@ -4507,6 +4862,15 @@
 		"Miotłę składasz z trzech części: drążka, szczotki i nasadki. Części z różnych materiałów (miedź, srebro, lód, szmaragdy, wełna) zmieniają jej prędkość i zwrotność."
 	]
 	quest.5B3D79336B08C136.title: "Miotła"
+	quest.5B89FC07FFEDFC86.quest_desc: [
+		"&6Złoty loch&r kryje się wewnątrz osobnej, ogromnej wyspy. To najrzadszy loch Aetheru, a jego ścian z piekielnego kamienia nie zniszczysz, dopóki Duch Słońca żyje. Weź najlepszy pancerz i dużo jedzenia."
+		""
+		"Duch Słońca ciska &6kryształami ognia&r i przywołuje ogniste sługi, a zwykłe ciosy go nie ranią. Klucz to jego &6lodowe kryształy&r: odbij je uderzeniem z powrotem w Ducha, a gdy zamarznie, atakuj."
+		""
+		"Duch zostawia &6złoty klucz&r i &6ołtarz słońca&r, którym ustawisz porę dnia (od teraz w Aetherze zapada też noc). W skarbcu czeka element &6zbroi feniksa&r albo &6kryształ zdrowia&r, który na stałe dodaje serce. Pełna zbroja feniksa chroni przed ogniem i pozwala pływać w lawie."
+	]
+	quest.5B89FC07FFEDFC86.quest_subtitle: "Złoty loch"
+	quest.5B89FC07FFEDFC86.title: "Duch Słońca"
 	quest.5BCE3E8491E0E931.quest_desc: [
 		"Create Propulsion dodaje napęd odrzutowy. &6Silnik odrzutowy&r spala paliwo płynne doprowadzone rurą i pcha pojazd dużo mocniej niż śmigło."
 		""
@@ -4527,12 +4891,25 @@
 		"Komparator przy słoiku pokaże, jak bardzo jest pełny. Słoik możesz rozbić i przenieść razem z zawartością."
 	]
 	quest.5BE0480C38646BDD.title: "Słoik źródłowy"
+	quest.5C111C6DD30A7693.quest_desc: [
+		"&6Functional Storage&r dodaje szuflady: każda trzyma mnóstwo sztuk jednego przedmiotu i pokazuje go na froncie. Klikasz, żeby włożyć, a lewym przyciskiem wyjmujesz."
+		""
+		"Szuflady 1x1 mieszczą najwięcej jednego przedmiotu, a 2x2 cztery różne. Robisz je z desek dowolnego drewna i skrzyni."
+	]
+	quest.5C111C6DD30A7693.title: "Szuflada"
 	quest.5C2C1622257F9907.quest_desc: [
 		"Afrit to duch ognia. Najpierw przywołasz go jako &6niezwiązanego&r: rytuał potrzebuje netherracku, sztabki iesnium, krzesiwa i prochu, a do tego ofiary z &6krowy&r zabitej przy pentaklu."
 		""
 		"Niezwiązany afrit jest wrogi. Pokonaj go, a zostawi &6esencję afryta&r. Z niej zrobisz czerwoną kredę do wiązania afrytów."
 	]
 	quest.5C2C1622257F9907.title: "Afrit"
+	quest.5C5CB98FE059C769.quest_desc: [
+		"Trzy łańcuchy, cztery skóry i dwie kartki papieru. Tom Żelaza ma &66 miejsc&r na zaklęcia i jest prawie tak tani jak dziennik."
+		""
+		"Przy zmianie księgi nie tracisz zaklęć: wyjmij je ze starej na Stole Skryby jako zwoje i wpisz do nowej."
+	]
+	quest.5C5CB98FE059C769.quest_subtitle: "6 miejsc"
+	quest.5C5CB98FE059C769.title: "Tom Żelaza"
 	quest.5D652177011EF5BC.quest_desc: [
 		"Włóż napełniony pojemnik termonuklearny do kontrolera, a w GUI reaktora ustaw szybkość wtrysku paliwa. Naładuj wzmacniacz lasera ogromną porcją energii i wystrzel ją w matrycę skupienia lasera."
 		""
@@ -4659,6 +5036,15 @@
 		"&6Moduły&r zmieniają pole: skala je powiększa, przesunięcie odsuwa od projektora, obrót obraca, kopuła zostawia tylko górną połowę, a kamuflaż nadaje mu wygląd bloku. Moduł wstrząsu sprawi, że pole parzy."
 	]
 	quest.5FC448078C309F01.title: "Projektor pola siłowego"
+	quest.5FCA18F534BE89C1.quest_desc: [
+		"&6Srebrne lochy&r to wielkie świątynie z anielskiego kamienia, zbudowane na chmurach. Są dużo rzadsze od brązowych, więc rozejrzyj się z grzbietu moa albo użyj kompasu odkrywcy."
+		""
+		"W środku mieszkają &6walkirie&r. Każda pokonana zostawia &6medal zwycięstwa&r. Pułapki i mimiki też tu są, więc patrz pod nogi i nie otwieraj skrzyń bez zastanowienia."
+		""
+		"&6Królowa Walkirii&r stanie do walki dopiero wtedy, gdy pokażesz jej &6dziesięć medali&r."
+	]
+	quest.5FCA18F534BE89C1.quest_subtitle: "Srebrny loch"
+	quest.5FCA18F534BE89C1.title: "Medale zwycięstwa"
 	quest.60496049E089281E.quest_desc: [
 		"Z suszonych wodorostów zrobisz taśmociąg. Kliknij nią dwa wały w jednej linii, a powstanie przenośnik."
 		""
@@ -4673,6 +5059,12 @@
 		"Na start spróbuj prostych kręgów: &6Rytuał pełnego źródła&r stawia wodę, a &6Rytuał rozrostu&r przyspiesza rośliny wokół."
 	]
 	quest.606F0B2F316F8DB9.title: "Pierwszy rytuał"
+	quest.60FDBDF4F3E8CB8E.quest_desc: [
+		"&6Ulepszenia szybkości&r skracają przerwę między ruchami routera, a &6ulepszenia stosu&r pozwalają przenosić więcej sztuk naraz. Ulepszenie zasięgu wydłuża działanie modułów nadawczych."
+		""
+		"Ulepszenia wkładasz do osobnych slotów routera i możesz je łączyć."
+	]
+	quest.60FDBDF4F3E8CB8E.title: "Ulepszenia routera"
 	quest.6145333BE265EC4D.quest_desc: [
 		"Design n' Decor dodaje przemysłowy wystrój do Create: pomosty, lampy, blachy, belki, kontenery i kolorowe koła zębate."
 		""
@@ -4701,6 +5093,14 @@
 		"Piec przetopi rudy na sztabki i upiecze jedzenie. Paliwem może być węgiel, drewno albo węgiel drzewny."
 	]
 	quest.619E21D11984C88D.title: "Piec"
+	quest.61ABA5A30060FE7B.quest_desc: [
+		"&6Czysty Kamień Runiczny&r znajdziesz w skrzyniach lochów i budowli magów. Otocz go ośmioma fokusami jednej szkoły, a dostaniesz &6runę&r tej szkoły. Na początek zrób &6Runę Ognia&r z ośmiu płomiennych różdżek."
+		""
+		"Element Szat Maga połączony z runą i Esencją Czarów staje się &6zbroją szkoły&r: Hełm Maga z Runą Ognia da Kapelusz Pyromanty. Taka zbroja wzmacnia zaklęcia swojej szkoły."
+		""
+		"Kamień otoczony ośmioma Esencjami Czarów da Runę Czarów. Osiem jednakowych run wokół Pustej Kuli Ulepszeń da kulę tej szkoły, więc odkładaj runy na później."
+	]
+	quest.61ABA5A30060FE7B.title: "Runy i zbroje szkół"
 	quest.61AEB6D12B656089.quest_desc: [
 		"Najwyższy poziom podstawowego Mystical Agriculture. Supremium potrzebują nasiona piątego poziomu, takie jak diamentowe."
 		""
@@ -5086,6 +5486,14 @@
 	]
 	quest.68BCB8ED270DDDC3.quest_subtitle: "Chlorowodór"
 	quest.68BCB8ED270DDDC3.title: "Infuzer chemiczny"
+	quest.68D56813F3BBBBDD.quest_desc: [
+		"Pusta Kula Ulepszeń to Sztabka Mitrylu otoczona czterema &6Sztabkami Czarometalu&r i czterema Esencjami Płomieni. Czarometal zrobisz ze sztabki żelaza, miedzi albo złota i ośmiu Esencji Czarów."
+		""
+		"Otocz kulę ośmioma runami jednej szkoły, a dostaniesz kulę tej szkoły. Osiem Run Czarów da &6Kulę Ulepszeń Many&r."
+		""
+		"W Kowadle Czarów połącz kulę z księgą zaklęć albo elementem zbroi. Ulepszyć możesz każdą zbroję i każdą księgę zaklęć."
+	]
+	quest.68D56813F3BBBBDD.title: "Kule ulepszeń"
 	quest.68FE99FC8540E094.quest_desc: [
 		"Smoka przywołasz ponownie, stawiając 4 &6kryształy Kresu&r na krawędziach portalu powrotnego, po jednym z każdej strony. Kryształ zrobisz ze szkła, oka Kresu i łzy ghasta."
 		""
@@ -5110,6 +5518,12 @@
 		"Dron lata na sprężonym powietrzu. Naładujesz go na stacji ładowania, a w programie możesz kazać mu wracać tam samemu."
 	]
 	quest.696A7E9ED614219B.title: "Drony i programator"
+	quest.697ED448079A2B26.quest_desc: [
+		"&6Every Compat&r dorabia warianty mebli, drzwi, płotów i innych dekoracji dla każdego drewna w paczce, także z Biomes O' Plenty. Jeśli lubisz jakiś gatunek drzewa, znajdziesz z niego prawie wszystko."
+		""
+		"W JEI wpisz nazwę drewna, np. &ejodła&r, żeby zobaczyć wszystkie jego warianty."
+	]
+	quest.697ED448079A2B26.title: "Meble z każdego drewna"
 	quest.699EA8FF4FD3197C.quest_desc: [
 		"Ostateczny instalator (stopy atomowe, ostateczne układy i diamenty) daje fabrykę z dziewięcioma slotami. Jedna ostateczna fabryka z ulepszeniami prędkości przerobi więcej, niż zdążysz wykopać."
 		""
@@ -5173,6 +5587,12 @@
 		"Przetwory z genami (próbkami genetycznymi) przenoszą na pszczoły cechy, na przykład wyższą produktywność. Więcej o genach pokaże JEI."
 	]
 	quest.6B1D8498A5D4080C.title: "Przetwór miodowy"
+	quest.6BAA08348167A427.quest_desc: [
+		"Mosiężną ładowarkę składasz na mechanicznym stole rzemieślniczym z mosiężnych obudów, szkła, kotwicy odrodzenia i trzech &6mechanizmów precyzyjnych&r, a potem łapiesz w nią ghasta jak w andezytową."
+		""
+		"Na panelu ustawiasz, ile chunków wokół ma trzymać, ale większy zasięg wymaga szybszych obrotów. Działa też na ruchomych konstrukcjach i przy stacjach kolejowych: ładuje obszar, gdy pociąg stoi na stacji."
+	]
+	quest.6BAA08348167A427.title: "Mosiężna ładowarka chunków"
 	quest.6BAEB7266FD07BDB.quest_desc: [
 		"EvilCraft to mroczna magia krwi i duchów. Wszystko zaczyna się od &6mrocznej rudy&r: leży mniej więcej na głębokości rudy redstone, czasem wyżej. Wykopiesz ją co najmniej żelaznym kilofem."
 		""
@@ -5298,6 +5718,15 @@
 		"Dodatek Quartz Arsenal daje &6bezprzewodowy terminal rzemieślniczy&r: siatkę 3x3 z dostępem do sieci w każdym miejscu w zasięgu nadajnika."
 	]
 	quest.6DD70A5FBB4FCB0B.title: "Quartz Arsenal"
+	quest.6DFA33CDD0349102.quest_desc: [
+		"Nad chmurami leży &bAether&r: wymiar latających wysp, jasnych lasów i spokojnych zwierząt, ale też lochów z trzema bossami. Bramę do niego zbudujesz z &6jasnogłazu&r, a ten zdobędziesz tylko w Netherze."
+		""
+		"Jasnogłaz zwisa z sufitów Netheru. Rozbity zwykle rozsypuje się na jasnopył: cztery jasnopyły złożysz z powrotem w blok, a narzędzie z &6Jedwabnym dotykiem&r zachowa cały blok."
+		""
+		"Rama ma taki sam kształt jak portal do Netheru: co najmniej 4 na 5 bloków, a narożniki możesz pominąć. Nie podpalaj jej, tylko &6wylej do środka wiadro wody&r."
+	]
+	quest.6DFA33CDD0349102.quest_subtitle: "Brama do Aetheru"
+	quest.6DFA33CDD0349102.title: "Rama z jasnogłazu"
 	quest.6DFBD0E7FAE0683E.quest_desc: [
 		"Ołtarz zrobisz z kamienia, złota i &6mechanizmu precyzyjnego&r. Wokół niego stoi osiem &6piedestałów infuzji&r: postawiony ołtarz sam pokaże, gdzie je ustawić."
 		""
@@ -5315,6 +5744,15 @@
 		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
 	]
 	quest.6E10BD56BE938640.title: "Matryca indukcyjna"
+	quest.6E64FF9C8355A528.quest_desc: [
+		"W lasach, na wzgórzach, równinach, pustyniach i sawannach stoją &cforty przywoływaczy&r. W wieży fortu czeka &cArcyprzywoływacz&r, a pilnują go łowcy magów."
+		""
+		"Pokonany zostawia zwoje, dobry atrament, Esencję Czarów i &6Runę Ewokacji&r, a czasem &6Grymuar Ewokacji&r, unikalną księgę z gotowymi zaklęciami."
+		""
+		"Uwolnij też uwięzionych osadników: dobra opinia w wioskach może ci kiedyś przynieść Biblię Osadników."
+	]
+	quest.6E64FF9C8355A528.quest_subtitle: "Boss: Fort Przywoływaczy"
+	quest.6E64FF9C8355A528.title: "Arcyprzywoływacz"
 	quest.6E65142F6DA59CF0.quest_desc: [
 		"Druga Strona to ciemny, sculkowy świat pod skałą macierzystą. Ma cztery biomy: kwitnące jaskinie, głębiny, las echa i zachmurzone kolumny."
 		""
@@ -5348,6 +5786,14 @@
 		"Z &6kartą kształtu kamieniołomu&r (karta kształtu, diamentowy kilof i łopata) zamienia się w kopalnię: wykopuje wskazany obszar i oddaje surowce do skrzyni."
 	]
 	quest.6EC47911CE07D1FA.title: "Budowniczy"
+	quest.6F0745F92B454721.quest_desc: [
+		"Włóż jajo moa do inkubatora i poczekaj, aż się wykluje. Młode karm &6płatkami aechory&r, aż dorośnie. Płatki zostawiają aechory: mięsożerne rośliny, które plują trucizną."
+		""
+		"Dorosłemu moa załóż &6siodło&r i ruszaj. Moa skacze w powietrzu: niebieskie trzy razy, białe cztery, a czarne aż osiem. Siodło zrobisz na stole z pięciu kawałków skóry i nici."
+		""
+		"&6Laską natury&r (Nature Staff) z klejnotu zanitu i niebokorzennego patyka każesz młodemu moa zostać w miejscu."
+	]
+	quest.6F0745F92B454721.title: "Własne moa"
 	quest.6F1235FD85D7DA4C.quest_desc: [
 		"Zaawansowana rama, dwa plastiki, dwie sztabki netherytu, diamenty i diamentowa zębatka, a do tego trochę &6gazu eterycznego&r."
 		""
@@ -5428,6 +5874,15 @@
 		"Każda maszyna potrzebuje też &6bloku inżynierii redstone&r (blachy, miedź i redstone), który jest jej panelem sterowania. Resztę konstrukcji, czyli stalowe rusztowania i płoty, dołożysz według podręcznika."
 	]
 	quest.70EC07073F44BA1E.title: "Lekka inżynieria"
+	quest.70F1F0A8902A0DF0.quest_desc: [
+		"Najważniejszy warsztat tej magii. Zrobisz go z trzech bloków ametystu, &5mechanizmu arkanowego&r, diamentu, zwykłego kowadła i dwóch bloków polerowanego łupka."
+		""
+		"Tu &6ulepszysz zwój&r atramentem kolejnej rzadkości, &6nastroisz broń&r zaklęciem ze zwoju, a &6kulami ulepszeń&r wzmocnisz księgę albo szaty. Unikalną księgę, np. Nekronomikon, podniesiesz zwojem tego samego zaklęcia na wyższym poziomie."
+		""
+		"Nastrojona broń rzuca swoje zaklęcie za manę. Ulepszenia i nastrojenia zdejmiesz Kamieniem Oczyszczającym w kowadle."
+	]
+	quest.70F1F0A8902A0DF0.quest_subtitle: "Wymaga mechanizmu arkanowego"
+	quest.70F1F0A8902A0DF0.title: "Kowadło Czarów"
 	quest.7107817149867F4C.quest_desc: [
 		"Linki źródła wytwarzają źródło i wysyłają je do słoików w pobliżu. Wulkaniczny spala paliwo, a zrobisz go z dwóch klejnotów źródłowych, dwóch sztabek złota i wiadra lawy."
 		""
@@ -5571,6 +6026,12 @@
 		"Są też pylony ochronne: jeden przegania niechcianych graczy, a drugi blokuje pojawianie się wybranych mobów."
 	]
 	quest.73829BE8BC6EEF0E.title: "Pylony"
+	quest.738C9C41E451F6A5.quest_desc: [
+		"Porozmawiaj z Królową w jej komnacie na końcu lochu i pokaż jej medale. Królowa ciska &6kryształami burzy&r, więc nie stój długo w jednym miejscu. &6Lanca walkirii&r z brązowego lochu ma większy zasięg i bardzo się tu przydaje."
+		""
+		"Pokonana Królowa zostawia &6srebrny klucz&r do skrzyni ze skarbem. Czeka w niej najczęściej element ekwipunku walkirii, a do tego broń i skarby, na przykład miecz błyskawic, święty miecz na nieumarłych, peleryna niewidzialności albo &6kamień regeneracji&r."
+	]
+	quest.738C9C41E451F6A5.title: "Królowa Walkirii"
 	quest.738F3BFAFE776FCB.quest_desc: [
 		"Akcelerator to tor z Pierścieni Kierujących, na którym silniki liniowe rozpędzają cząstki. Ich zderzenia tworzą rzadkie materiały, między innymi fluksyt i związek enderyczny."
 		""
@@ -5582,6 +6043,12 @@
 		"Plecak na sprężone powietrze z miedzianego zbiornika. Lata krótko, ale pozwala wspiąć się na każdy klif."
 	]
 	quest.73AFD572ED71E4BD.title: "Plecak odrzutowy Create"
+	quest.73C468579410631F.quest_desc: [
+		"Wiele modów ma własną stal, miedź, ołów czy blachy. &6Almost Unified&r łączy je w jeden wariant: maszyny dają ten sam przedmiot, a zbędne kopie znikają z JEI."
+		""
+		"Questy proszące o takie materiały przyjmują dowolny wariant z tagu, np. &6dowolną sztabkę stali&r. Nie musisz szukać stali z konkretnego moda."
+	]
+	quest.73C468579410631F.title: "Jeden materiał z wielu modów"
 	quest.7475799B14F36843.quest_desc: [
 		"Rdzeń Kresu (oko Kresu, obudowa i mały kondensator w kuli) zamknięty w obsydianie daje &6ogniwo Kresu&r. Wszystkie twoje ogniwa Kresu na tym samym kanale dzielą jeden magazyn energii, gdziekolwiek stoją."
 		""
@@ -5630,7 +6097,7 @@
 		""
 		"Pancerz nadzorcy wypada ze Strażnika, a czasem leży w skrzyniach miast. Wzmocniony odłamek to materiał na zbroję nadzorcy."
 	]
-	quest.7587F5A9BB15668F.title: "Wzmocniony odłamek echa"
+	quest.7587F5A9BB15668F.title: "Wzmocniony odłamek pogłosu"
 	quest.759A16AE894C44BE.quest_desc: [
 		"Najszybsza wirowarka: napędzana wirowarka, dwa ulepszenia szybkości, bloki miedzi, żelazo i &6nieaktywne jajo smoka&r. Przerabia też całe bloki plastrów."
 		""
@@ -5666,6 +6133,14 @@
 		"Im szybszy wał, tym więcej energii. Najlepiej podłączyć go do silników parowych przez kontroler prędkości obrotowej ustawiony na 256 obr./min."
 	]
 	quest.76C2828BC9D10AEC.title: "Alternator"
+	quest.76C85FA167AAD9A7.quest_desc: [
+		"Zamrażarkę (Freezer) zrobisz z pięciu bloków świętokamienia, &6lodokamienia&r i trzech niebokorzennych desek. Lodokamień to lodowy kamień spotykany w wyspach, a zarazem paliwo zamrażarki."
+		""
+		"Zamrażarka zamienia wodę w lód, lawę w obsydian, a chłodne aerochmury w &6niebieskie&r. Niebieska aerochmura wyrzuca w górę każdego, kto na nią wejdzie: kilka takich chmur to szybka droga na wyższe wyspy."
+		""
+		"Żelazny albo złoty pierścień i wisior zamrozisz w &6lodowe&r. Lodowa biżuteria zamienia wodę i lawę pod twoimi stopami w lód i obsydian."
+	]
+	quest.76C85FA167AAD9A7.title: "Zamrażarka"
 	quest.76F8E416DFF9F035.quest_desc: [
 		"Konfigurator to klucz Mekanism. Ma kilka trybów, które przełączasz Shift + kółkiem myszy: konfiguracja ścian, opróżnianie, obracanie i zwykły klucz do zdejmowania maszyn."
 		""
@@ -5701,6 +6176,10 @@
 		"&6Konstruktor&r stawia przed sobą bloki z sieci, a &6Destruktor&r niszczy blok przed sobą i wkłada go do sieci. Razem zbudujesz z nich generator bruku, farmę albo automatyczne zbieranie bloków."
 	]
 	quest.775185AB74D11749.title: "Konstruktor i destruktor"
+	quest.778F9E5E76DB6569.quest_desc: [
+		"Dwa przyprawione orzechy i jagody dają &6mieszankę orzechów&r, sycącą przekąskę na długie wyprawy. Garnished ma też koktajle, ciasta i potrawy z Netheru i Kresu: zajrzyj do JEI."
+	]
+	quest.778F9E5E76DB6569.title: "Mieszanka orzechów"
 	quest.77941ADE463C0991.quest_desc: [
 		"Piec łukowy topi metal prądem przez &6elektrody grafitowe&r. Zrobisz je w &6maszynie do butelkowania&r (lekka inżynieria): forma pręta, cztery pyły grafitowe z wyciskarki i kreozot."
 		""
@@ -5833,12 +6312,28 @@
 		"Czerwony pył wydłuża działanie mikstury, a jasnopył ją wzmacnia. Create uwarzy mikstury także w mechanicznym mikserze nad podgrzanym tyglem."
 	]
 	quest.793D274A18C62270.title: "Statyw alchemiczny"
+	quest.794053A3DA66D2EF.quest_desc: [
+		"Moduł nadawczy przenosi przedmioty z magazynu za routerem do magazynu przed nim, w linii prostej na kilka bloków. To najprostsza taśma bez taśmy."
+		""
+		"Wersja &6Mk2&r (z perłą Kresu) wysyła do dowolnego miejsca w zasięgu, które zapiszesz, klikając je modułem."
+	]
+	quest.794053A3DA66D2EF.title: "Moduł nadawczy"
 	quest.7951388AFFA746EB.quest_desc: [
 		"Każdy surowiec ma swój kryształ: &6enori&r z żelaza, &6pustki&r z węgla, &6palis&r z lapisu, &6diamatyna&r z diamentu i &6szmaragdowy&r ze szmaragdu."
 		""
 		"Enori pójdzie do prasy rzepaku, wiertła i farmera, a kryształ pustki do zbieracza."
 	]
 	quest.7951388AFFA746EB.title: "Pozostałe kryształy"
+	quest.79620C6E0E347C73.quest_desc: [
+		"&6Mekanistic Routers&r dodaje moduły do gazów i chemikaliów Mekanism. Router przeniesie wodór, tlen czy kwas siarkowy między zbiornikami chemicznymi bez rur ciśnieniowych."
+	]
+	quest.79620C6E0E347C73.title: "Moduł chemiczny"
+	quest.798575933646972F.quest_desc: [
+		"&6Create: Garnished&r dodaje drzewa orzechowe: nerkowce, orzechy włoskie, migdały, pekany i inne. Zbierz z liści surowe orzechy, a pęknięty orzech posadź jak sadzonkę, żeby mieć własne drzewo."
+		""
+		"Orzechy możesz rozkruszyć kołami kruszącymi albo młynkiem na mąkę orzechową i dodatki do ciast."
+	]
+	quest.798575933646972F.title: "Orzechy z Create: Garnished"
 	quest.7993358456D07355.quest_desc: [
 		"Osiem książek wokół kowadła. Połóż w kowadle zaklęty przedmiot i księgę złomowania: dostaniesz zaklętą księgę z losową częścią jego zaklęć, a przedmiot przepadnie."
 		""
@@ -5894,6 +6389,12 @@
 		"Małe koło połączone z dużym po przekątnej podwaja albo dzieli prędkość. To najprostszy sposób na zmianę prędkości."
 	]
 	quest.7A6D2E020FA28E71.title: "Koło zębate"
+	quest.7A8061AB7F55C37E.quest_desc: [
+		"Surowy orzech zamienisz w przyprawiony kranikiem z &6płynną przyprawą&r albo aplikatorem z &6proszkiem przyprawy&r. Takie orzechy to szybka przekąska i składnik dalszych dań."
+		""
+		"To dobra okazja, żeby zautomatyzować kranik i aplikator z poprzednich epok."
+	]
+	quest.7A8061AB7F55C37E.title: "Przyprawione orzechy"
 	quest.7B0AD756DAE5F009.quest_desc: [
 		"Create Train Parts pozwala zelektryfikować linię. &6Generator sieci trakcyjnej&r zasila przewody rozwieszone nad torem, a &6pantograf&r na dachu wagonu zbiera z nich prąd."
 		""
@@ -6077,4 +6578,26 @@
 	]
 	quest.7F7FE4BACD9D7FDE.quest_subtitle: "Flux Networks"
 	quest.7F7FE4BACD9D7FDE.title: "Rdzeń strumienia"
+	quest.7FE3DD407E744B02.quest_desc: [
+		"Kuźnia tworzy zwoje z zaklęciami, których nie znalazłeś. Zrobisz ją z trzech bloków polerowanego łupka, &6mechanizmu precyzyjnego&r i czterech płaczących obsydianów."
+		""
+		"Włóż &6atrament&r, &6papier&r i &6fokus szkoły&r, a potem wybierz zaklęcie z listy. Fokus decyduje o szkole, a rzadkość atramentu o poziomie zaklęcia."
+		""
+		"Pospolity Atrament znajdziesz w skrzyniach i u magów, a czasem kupisz go od wędrownego handlarza. Lepsze atramenty uwarzysz w Kotle Alchemicznym."
+	]
+	quest.7FE3DD407E744B02.quest_subtitle: "Wymaga mechanizmu precyzyjnego"
+	quest.7FE3DD407E744B02.title: "Kuźnia Zwojów"
+	task.15616852620F6EBB.title: "Miedziany drut (dowolny mod)"
+	task.159F24B5C976AA0F.title: "Sztabka uranu (dowolny mod)"
+	task.207A8C6CA1F7E5A7.title: "Steel Plate (dowolny mod)"
+	task.20940912D84820E6.title: "Steel Rod (dowolny mod)"
+	task.216E6E1F5B72B17D.title: "Block of Steel (dowolny mod)"
+	task.284E1FFAE276A1EB.title: "Blutonium Ingot (dowolny mod)"
+	task.2AF3EADB4549B972.title: "Arkusz żelaza (dowolny mod)"
+	task.2C135880BF613929.title: "Sztabka stali (dowolny mod)"
+	task.4272CD75B98BEB3B.title: "Steel Ingot (dowolny mod)"
+	task.5C15BAF886F4CAF1.title: "Block of Steel (dowolny mod)"
+	task.5EB5D59A9F3F0C03.title: "Yellorium Ingot (dowolny mod)"
+	task.651904F3C58B89F5.title: "Sztabka Niklu (dowolny mod)"
+	task.7B2FA0BD250EE7EB.title: "Bronze Ingot (dowolny mod)"
 }

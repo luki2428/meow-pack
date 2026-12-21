@@ -19,9 +19,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "immersiveengineering:hammer" }
 			dependencies: ["5F3AFED03C554644"]
 			tasks: [{ id: "11B98DD0FD628184", type: "item", item: { count: 1, id: "immersiveengineering:hammer" }, count: 1L }, { id: "1A5F746971C7F338", type: "item", item: { count: 1, id: "immersiveengineering:manual" }, count: 1L }]
+			icon: { id: "immersiveengineering:hammer" }
 			rewards: [{ id: "1739E37C8AF3DF31", type: "item", item: { count: 1, id: "minecraft:brick" }, count: 32 }, { id: "59A7F416046D3929", type: "xp", xp: 25 }]
 		}
 		{
@@ -72,7 +72,8 @@
 			shape: "hexagon"
 			size: 1.50d
 			dependencies: ["28E9E1B9A3740F43", "7517CDB0A0B8C337"]
-			tasks: [{ id: "4272CD75B98BEB3B", type: "item", item: { count: 1, id: "immersiveengineering:ingot_steel" }, count: 16L }]
+			tasks: [{ id: "4272CD75B98BEB3B", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:ingots/steel)" } }, count: 16L }]
+			icon: { id: "immersiveengineering:ingot_steel" }
 			rewards: [{ id: "1791D86878FDDCC3", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 16 }, { id: "24412F68D6F93946", type: "xp", xp: 100 }]
 		}
 		{
@@ -104,9 +105,9 @@
 			id: "6E977B39F99491D2"
 			x: 0.00d
 			y: 4.00d
-			icon: { id: "immersiveengineering:wirecoil_copper" }
 			dependencies: ["481CC55EF745E1AC", "4D19A9ECF1A7B1F4"]
 			tasks: [{ id: "646359FA9F5BF79A", type: "item", item: { count: 1, id: "immersiveengineering:wirecoil_copper" }, count: 16L }, { id: "19BBFC869E66FC7C", type: "item", item: { count: 1, id: "immersiveengineering:connector_lv" }, count: 4L }]
+			icon: { id: "immersiveengineering:wirecoil_copper" }
 			rewards: [{ id: "1F96813107C99982", type: "item", item: { count: 1, id: "immersiveengineering:wirecoil_copper" }, count: 8 }, { id: "1CCD5A7AF4823282", type: "xp", xp: 50 }]
 		}
 		{
@@ -140,27 +141,27 @@
 			y: 4.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "immersiveengineering:light_engineering" }
 			dependencies: ["5153067E15A24D4D", "4D19A9ECF1A7B1F4"]
 			tasks: [{ id: "4EE63397C54F8B3F", type: "item", item: { count: 1, id: "immersiveengineering:light_engineering" }, count: 8L }, { id: "2B475A8F81405B9B", type: "item", item: { count: 1, id: "immersiveengineering:rs_engineering" }, count: 2L }]
+			icon: { id: "immersiveengineering:light_engineering" }
 			rewards: [{ id: "7AFE395CEE83A604", type: "item", item: { count: 1, id: "immersiveengineering:component_iron" }, count: 4 }, { id: "1ACED6E62CFB94F5", type: "xp", xp: 50 }]
 		}
 		{
 			id: "266E4913F47D2700"
 			x: 8.00d
 			y: 3.30d
-			icon: { id: "immersiveengineering:steel_scaffolding_standard" }
 			dependencies: ["70EC07073F44BA1E", "3ADBE8B2A7B7ADE9"]
 			tasks: [{ id: "3FBAF9E5297EED35", type: "item", item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }, count: 10L }, { id: "3C117BAE7FE01A18", type: "item", item: { count: 1, id: "immersiveengineering:steel_fence" }, count: 8L }]
+			icon: { id: "immersiveengineering:steel_scaffolding_standard" }
 			rewards: [{ id: "4D72BF67DE77D405", type: "xp", xp: 75 }]
 		}
 		{
 			id: "1706DF81A399A516"
 			x: 8.00d
 			y: 4.70d
-			icon: { id: "immersiveengineering:plantoil_bucket" }
 			dependencies: ["70EC07073F44BA1E"]
 			tasks: [{ id: "1C33E157562856C6", type: "item", item: { count: 1, id: "immersiveengineering:plantoil_bucket" }, count: 1L }, { id: "5B028DEEA13080B4", type: "item", item: { count: 1, id: "immersiveengineering:ethanol_bucket" }, count: 1L }]
+			icon: { id: "immersiveengineering:plantoil_bucket" }
 			rewards: [{ id: "677833B037060CC5", type: "item", item: { count: 1, id: "immersiveengineering:seed" }, count: 16 }, { id: "5E7A2E3AE7AD8D02", type: "xp", xp: 50 }]
 		}
 		{
@@ -195,27 +196,27 @@
 			id: "1E18AB76D5D0E8B9"
 			x: 12.50d
 			y: -2.10d
-			icon: { id: "immersiveengineering:mold_plate" }
 			dependencies: ["5250A458103DBA51", "6359B472841C4B3C"]
 			tasks: [{ id: "6517150D8A2D2A97", type: "item", item: { count: 1, id: "immersiveengineering:mold_plate" }, count: 1L }, { id: "2A0CCB638B5F65D9", type: "item", item: { count: 1, id: "immersiveengineering:mold_rod" }, count: 1L }]
+			icon: { id: "immersiveengineering:mold_plate" }
 			rewards: [{ id: "7CEBF0E39258DDDB", type: "xp", xp: 75 }]
 		}
 		{
 			id: "508F7B7E7C52C9B5"
 			x: 12.50d
 			y: -0.70d
-			icon: { id: "immersiveengineering:graphite_electrode" }
 			dependencies: ["5250A458103DBA51"]
-			tasks: [{ id: "216E6E1F5B72B17D", type: "item", item: { count: 1, id: "immersiveengineering:storage_steel" }, count: 6L }, { id: "567DBE54651308D3", type: "item", item: { count: 1, id: "immersiveengineering:blastbrick_reinforced" }, count: 27L }]
+			tasks: [{ id: "216E6E1F5B72B17D", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:storage_blocks/steel)" } }, count: 6L }, { id: "567DBE54651308D3", type: "item", item: { count: 1, id: "immersiveengineering:blastbrick_reinforced" }, count: 27L }]
+			icon: { id: "immersiveengineering:graphite_electrode" }
 			rewards: [{ id: "5E678435E7EF3B04", type: "xp", xp: 100 }]
 		}
 		{
 			id: "5E4F362272D3D70D"
 			x: 12.50d
 			y: 0.70d
-			icon: { id: "immersiveengineering:drillhead_steel" }
 			dependencies: ["5250A458103DBA51"]
-			tasks: [{ id: "5C15BAF886F4CAF1", type: "item", item: { count: 1, id: "immersiveengineering:storage_steel" }, count: 9L }, { id: "5FB3C5CA7E12710E", type: "item", item: { count: 1, id: "immersiveengineering:sheetmetal_steel" }, count: 16L }]
+			tasks: [{ id: "5C15BAF886F4CAF1", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:storage_blocks/steel)" } }, count: 9L }, { id: "5FB3C5CA7E12710E", type: "item", item: { count: 1, id: "immersiveengineering:sheetmetal_steel" }, count: 16L }]
+			icon: { id: "immersiveengineering:drillhead_steel" }
 			rewards: [{ id: "201315A7210410D8", type: "xp", xp: 100 }]
 		}
 		{

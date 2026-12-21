@@ -1,7 +1,7 @@
 {
 	id: "10F8FEFAF304962D"
 	group: "38885BDA2FBCB3BE"
-	order_index: 14
+	order_index: 15
 	filename: "enderio"
 	icon: { id: "enderio:alloy_smelter" }
 	default_hide_dependency_lines: false
@@ -145,9 +145,9 @@
 			id: "1FF0C57B05DFBEED"
 			x: 6.00d
 			y: 1.60d
-			icon: { id: "enderio:soularium_ingot" }
 			dependencies: ["19F96D131F4508F4", "4DA1AF9240254D70"]
 			tasks: [{ id: "4CD73D7CF3F43D34", type: "item", item: { count: 1, id: "enderio:soularium_ingot" }, count: 8L }, { id: "46B5F4A2A1395849", type: "item", item: { count: 1, id: "enderio:soul_chain" }, count: 4L }]
+			icon: { id: "enderio:soularium_ingot" }
 			rewards: [{ id: "71E4FE4D6F10C025", type: "item", item: { count: 1, id: "minecraft:soul_sand" }, count: 16 }, { id: "442A63B74B474AE9", type: "xp", xp: 25 }]
 		}
 		{
@@ -164,9 +164,9 @@
 			id: "257D6905C62BE23A"
 			x: 10.00d
 			y: 1.60d
-			icon: { id: "enderio:slice_and_splice" }
 			dependencies: ["551AA1AA042CB5E6", "32FE40146D2C21D1"]
 			tasks: [{ id: "13355E2858ADCC18", type: "item", item: { count: 1, id: "enderio:slice_and_splice" }, count: 1L }, { id: "23398ACA2961773F", type: "item", item: { count: 1, id: "enderio:z_logic_controller" }, count: 2L }]
+			icon: { id: "enderio:slice_and_splice" }
 			rewards: [{ id: "3050F6BDD1D61D62", type: "item", item: { count: 1, id: "minecraft:zombie_head" }, count: 1 }, { id: "2DBDAACD56F097B2", type: "xp", xp: 50 }]
 		}
 		{
@@ -202,9 +202,9 @@
 			x: 12.00d
 			y: 4.00d
 			optional: true
-			icon: { id: "enderio:staff_of_travelling" }
 			dependencies: ["12AA351052826569"]
 			tasks: [{ id: "2D99407673E741B8", type: "item", item: { count: 1, id: "enderio:travel_anchor" }, count: 2L }, { id: "177439C94CDD4354", type: "item", item: { count: 1, id: "enderio:staff_of_travelling" }, count: 1L }]
+			icon: { id: "enderio:staff_of_travelling" }
 			rewards: [{ id: "18DF41223C79FCB1", type: "item", item: { count: 1, id: "enderio:conduit_binder" }, count: 8 }, { id: "169092B7A813E3F4", type: "xp", xp: 50 }]
 		}
 	]

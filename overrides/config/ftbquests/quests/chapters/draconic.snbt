@@ -1,7 +1,7 @@
 {
 	id: "5691A5588D2BE8CB"
 	group: "5EB5D9AB5BA7941E"
-	order_index: 31
+	order_index: 32
 	filename: "draconic"
 	icon: { id: "draconicevolution:awakened_core" }
 	default_hide_dependency_lines: false
@@ -29,9 +29,9 @@
 			x: 2.00d
 			y: 1.80d
 			optional: true
-			icon: { id: "draconicevolution:dislocator" }
 			dependencies: ["7DCA59EA8C82FB7A"]
 			tasks: [{ id: "2485A933A11349D3", type: "item", item: { count: 1, id: "draconicevolution:dislocator" }, count: 1L }, { id: "2024606A5A647A3B", type: "item", item: { count: 1, id: "draconicevolution:magnet" }, count: 1L }]
+			icon: { id: "draconicevolution:dislocator" }
 			rewards: [{ id: "58CE3AD85919672F", type: "xp", xp: 25 }]
 		}
 		{
@@ -48,9 +48,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "draconicevolution:crafting_core" }
 			dependencies: ["640B95F3F91A2A9D"]
 			tasks: [{ id: "31212C70CA3CD873", type: "item", item: { count: 1, id: "draconicevolution:crafting_core" }, count: 1L }, { id: "187218B70707FF7F", type: "item", item: { count: 1, id: "draconicevolution:basic_crafting_injector" }, count: 9L }]
+			icon: { id: "draconicevolution:crafting_core" }
 			rewards: [{ id: "5B9E7D4AC6925299", type: "xp", xp: 100 }]
 		}
 		{
@@ -83,9 +83,9 @@
 			id: "73779F97BC8F73CA"
 			x: 6.00d
 			y: -1.80d
-			icon: { id: "draconicevolution:energy_core" }
 			dependencies: ["2759EF8BE5752273"]
 			tasks: [{ id: "147C74C21930DD5D", type: "item", item: { count: 1, id: "draconicevolution:energy_core" }, count: 1L }, { id: "757FC193452C5F3B", type: "item", item: { count: 1, id: "draconicevolution:energy_core_stabilizer" }, count: 4L }, { id: "61C803FB3BB60BD6", type: "item", item: { count: 1, id: "draconicevolution:energy_pylon" }, count: 1L }]
+			icon: { id: "draconicevolution:energy_core" }
 			rewards: [{ id: "56A4887125355C97", type: "xp", xp: 100 }]
 		}
 		{
@@ -100,9 +100,9 @@
 			id: "29C1CBA3B8BEA9A4"
 			x: 8.00d
 			y: 1.80d
-			icon: { id: "draconicevolution:wyvern_chestpiece" }
 			dependencies: ["20DB10E3AB250887"]
 			tasks: [{ id: "7EDC4295538EC421", type: "item", item: { count: 1, id: "draconicevolution:wyvern_pickaxe" }, count: 1L }, { id: "24F6DAA272898FCF", type: "item", item: { count: 1, id: "draconicevolution:wyvern_chestpiece" }, count: 1L }]
+			icon: { id: "draconicevolution:wyvern_chestpiece" }
 			rewards: [{ id: "6B6561E63DFFCA9A", type: "xp", xp: 100 }]
 		}
 		{
@@ -110,9 +110,9 @@
 			x: 10.00d
 			y: 1.80d
 			optional: true
-			icon: { id: "draconicevolution:module_core" }
 			dependencies: ["29C1CBA3B8BEA9A4"]
 			tasks: [{ id: "2FC70E4ECF7DD842", type: "item", item: { count: 1, id: "draconicevolution:module_core" }, count: 1L }, { id: "1FD80343A49C104F", type: "item", item: { count: 1, id: "draconicevolution:item_wyvern_shield_capacity" }, count: 1L }]
+			icon: { id: "draconicevolution:module_core" }
 			rewards: [{ id: "2AB535FFE0A4306D", type: "xp", xp: 50 }]
 		}
 		{
@@ -197,9 +197,9 @@
 			x: 20.00d
 			y: -1.80d
 			optional: true
-			icon: { id: "draconicevolution:reactor_core" }
 			dependencies: ["163EF71DDE26D2C2"]
 			tasks: [{ id: "39A46AF4C0A80A92", type: "item", item: { count: 1, id: "draconicevolution:reactor_core" }, count: 1L }, { id: "13E2E1CEC3225C6D", type: "item", item: { count: 1, id: "draconicevolution:reactor_stabilizer" }, count: 4L }, { id: "7E024FB175CC0125", type: "item", item: { count: 1, id: "draconicevolution:reactor_injector" }, count: 1L }]
+			icon: { id: "draconicevolution:reactor_core" }
 			rewards: [{ id: "7D525B088B48031F", type: "xp", xp: 100 }]
 		}
 	]

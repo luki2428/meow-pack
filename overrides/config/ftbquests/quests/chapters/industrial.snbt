@@ -1,7 +1,7 @@
 {
 	id: "37EB7CF65238EE92"
 	group: "38885BDA2FBCB3BE"
-	order_index: 12
+	order_index: 13
 	filename: "industrial"
 	icon: { id: "kubejs:industrial_mechanism" }
 	default_hide_dependency_lines: false
@@ -18,7 +18,8 @@
 			x: -3.50d
 			y: 0.00d
 			dependencies: ["3ADBE8B2A7B7ADE9"]
-			tasks: [{ id: "207A8C6CA1F7E5A7", type: "item", item: { count: 1, id: "immersiveengineering:plate_steel" }, count: 8L }]
+			tasks: [{ id: "207A8C6CA1F7E5A7", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:plates/steel)" } }, count: 8L }]
+			icon: { id: "immersiveengineering:plate_steel" }
 			rewards: [{ id: "38792EC1BB6BEB6C", type: "item", item: { count: 1, id: "immersiveengineering:ingot_steel" }, count: 4 }, { id: "7836CBE3B4203C85", type: "xp", xp: 25 }]
 		}
 		{
@@ -92,9 +93,9 @@
 			id: "2B471F44B61E4BC6"
 			x: 4.76d
 			y: 2.75d
-			icon: { id: "rftoolsbase:machine_frame" }
 			dependencies: ["23D99A1B7599ED32"]
 			tasks: [{ id: "2DC092F197B214E8", type: "item", item: { count: 1, id: "rftoolsbase:machine_frame" }, count: 1L }, { id: "1A52314456779153", type: "item", item: { count: 1, id: "integrateddynamics:logic_programmer" }, count: 1L }]
+			icon: { id: "rftoolsbase:machine_frame" }
 			rewards: [{ id: "61613168150E3551", type: "xp", xp: 50 }]
 		}
 		{

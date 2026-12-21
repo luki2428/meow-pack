@@ -75,9 +75,9 @@
 			x: 2.00d
 			y: -2.00d
 			optional: true
-			icon: { id: "minecraft:red_bed" }
 			dependencies: ["5019B8EACE11C417"]
 			tasks: [{ id: "44DD48E3551B0EA1", type: "checkmark" }]
+			icon: { id: "minecraft:red_bed" }
 			rewards: [{ id: "3DA89F72084F3FFF", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 3 }, { id: "7A656BE6E8AB6D9A", type: "xp", xp: 10 }]
 		}
 		{
@@ -135,9 +135,9 @@
 			y: 1.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "create:andesite_alloy" }
 			dependencies: ["2B7008D5D604CE8F"]
 			tasks: [{ id: "2FFCA8991DFD3B31", type: "checkmark" }]
+			icon: { id: "create:andesite_alloy" }
 			rewards: [{ id: "1DF59AD4CCAAD5E2", type: "item", item: { count: 1, id: "minecraft:andesite" }, count: 32 }, { id: "688D694FE402D20F", type: "xp", xp: 25 }]
 		}
 	]

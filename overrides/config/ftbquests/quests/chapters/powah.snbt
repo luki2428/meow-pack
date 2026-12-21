@@ -35,9 +35,9 @@
 			id: "3205F4D5E20FBEA1"
 			x: 2.00d
 			y: 1.20d
-			icon: { id: "powah:capacitor_basic" }
 			dependencies: ["2D2B30DAE9C0E84E"]
 			tasks: [{ id: "74AD972EC9276975", type: "item", item: { count: 1, id: "powah:capacitor_basic" }, count: 2L }, { id: "104AF0D2715E8566", type: "item", item: { count: 1, id: "powah:capacitor_basic_tiny" }, count: 2L }]
+			icon: { id: "powah:capacitor_basic" }
 			rewards: [{ id: "151FCEE9116CF548", type: "item", item: { count: 1, id: "minecraft:redstone_block" }, count: 2 }, { id: "1F0499532DF6D1E9", type: "xp", xp: 25 }]
 		}
 		{
@@ -79,9 +79,9 @@
 			x: 10.00d
 			y: -1.60d
 			optional: true
-			icon: { id: "powah:energizing_rod_hardened" }
 			dependencies: ["2614F154E0255B1F"]
 			tasks: [{ id: "61587D69AEE39643", type: "item", item: { count: 1, id: "powah:capacitor_hardened" }, count: 2L }, { id: "785C165B2837E66E", type: "item", item: { count: 1, id: "powah:energizing_rod_hardened" }, count: 1L }]
+			icon: { id: "powah:energizing_rod_hardened" }
 			rewards: [{ id: "44B8A8DB1623B183", type: "xp", xp: 50 }]
 		}
 		{

@@ -45,9 +45,9 @@
 			id: "4052DE378D3412E8"
 			x: 2.50d
 			y: 2.40d
-			icon: { id: "minecraft:redstone" }
 			dependencies: ["36F9272373F738C0"]
 			tasks: [{ id: "18347A883F0FCEE3", type: "checkmark" }]
+			icon: { id: "minecraft:redstone" }
 			rewards: [{ id: "46AA1710E1AC5131", type: "xp", xp: 25 }]
 		}
 		{
@@ -55,7 +55,8 @@
 			x: 5.00d
 			y: -2.40d
 			dependencies: ["36F9272373F738C0"]
-			tasks: [{ id: "2C135880BF613929", type: "item", item: { count: 1, id: "mekanism:ingot_steel" }, count: 16L }]
+			tasks: [{ id: "2C135880BF613929", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:ingots/steel)" } }, count: 16L }]
+			icon: { id: "mekanism:ingot_steel" }
 			rewards: [{ id: "4EB868CE7875C0BC", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 16 }, { id: "35B2579D367BD71F", type: "xp", xp: 50 }]
 		}
 		{
@@ -159,9 +160,9 @@
 			y: 0.40d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "mekanism:steel_casing" }
 			dependencies: ["2799D18CDD87E32A"]
 			tasks: [{ id: "431B97141AECE639", type: "checkmark" }]
+			icon: { id: "mekanism:steel_casing" }
 			rewards: [{ id: "6C74DE49A5DE8ECA", type: "item", item: { count: 1, id: "mekanism:ingot_steel" }, count: 8 }, { id: "27EA389DA5BAAC99", type: "xp", xp: 50 }]
 		}
 	]

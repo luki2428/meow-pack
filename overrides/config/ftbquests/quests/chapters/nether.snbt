@@ -17,9 +17,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "minecraft:obsidian" }
 			dependencies: ["6F8744274BD7B570", "1F8CC393994330B7"]
 			tasks: [{ id: "180F1EB15D77BCB3", type: "dimension", dimension: "minecraft:the_nether" }]
+			icon: { id: "minecraft:obsidian" }
 			rewards: [{ id: "674BFB4FF148EFB9", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 8 }, { id: "190DE41D007777C0", type: "xp", xp: 50 }]
 		}
 		{
@@ -43,18 +43,18 @@
 			id: "51C31800877CA844"
 			x: 2.00d
 			y: 0.00d
-			icon: { id: "minecraft:nether_bricks" }
 			dependencies: ["3EB2523BC2404AAD"]
 			tasks: [{ id: "24ACF7195A479D69", type: "structure", structure: "minecraft:fortress" }]
+			icon: { id: "minecraft:nether_bricks" }
 			rewards: [{ id: "3A38F70F979D0BA6", type: "item", item: { count: 1, id: "minecraft:arrow" }, count: 32 }, { id: "72D76F0C3E9ADF1B", type: "xp", xp: 50 }]
 		}
 		{
 			id: "472ACEDC91960162"
 			x: 4.00d
 			y: 0.00d
-			icon: { id: "minecraft:blaze_powder" }
 			dependencies: ["51C31800877CA844"]
 			tasks: [{ id: "35788D753DE1680F", type: "kill", entity: "minecraft:blaze", value: 5L }]
+			icon: { id: "minecraft:blaze_powder" }
 			rewards: [{ id: "2AC4D80BF2463351", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "44806C82B3620E8D", type: "xp", xp: 50 }]
 		}
 		{
@@ -107,9 +107,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "create:brass_ingot" }
 			dependencies: ["783379A759249E6B", "1E76369FBCB2BD70"]
 			tasks: [{ id: "349BEB2841D71DCF", type: "checkmark" }]
+			icon: { id: "create:brass_ingot" }
 			rewards: [{ id: "20A3A6158998D225", type: "xp", xp: 25 }]
 		}
 	]

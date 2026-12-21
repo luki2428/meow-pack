@@ -1,7 +1,7 @@
 {
 	id: "277FDEE637F9AD8B"
 	group: "2CD8268861E0B958"
-	order_index: 35
+	order_index: 36
 	filename: "occultism"
 	icon: { id: "occultism:golden_sacrificial_bowl" }
 	default_hide_dependency_lines: false
@@ -27,9 +27,9 @@
 			id: "78F56E4310EEDCF7"
 			x: 2.00d
 			y: 0.00d
-			icon: { id: "occultism:spirit_campfire" }
 			dependencies: ["5468511271EAB65A"]
 			tasks: [{ id: "489747FC5CDF1F24", type: "item", item: { count: 1, id: "occultism:spirit_campfire" }, count: 1L }, { id: "2591681F1F485528", type: "item", item: { count: 1, id: "occultism:otherstone" }, count: 16L }]
+			icon: { id: "occultism:spirit_campfire" }
 			rewards: [{ id: "5A011E3CF7FC73C9", type: "item", item: { count: 1, id: "minecraft:andesite" }, count: 32 }, { id: "7E9F5920DBD8852D", type: "xp", xp: 25 }]
 		}
 		{
@@ -100,18 +100,18 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "occultism:book_of_binding_bound_foliot" }
 			dependencies: ["266342FE83397330", "6330E5473468746E", "5498262AF4C5AC97"]
 			tasks: [{ id: "240865B9E5EF5B2D", type: "advancement", advancement: "occultism:occultism/summon_foliot_crusher", criterion: "" }]
+			icon: { id: "occultism:book_of_binding_bound_foliot" }
 			rewards: [{ id: "2E36436CE1C9621D", type: "item", item: { count: 1, id: "occultism:silver_ingot" }, count: 4 }, { id: "2A0C5555281D4D5E", type: "xp", xp: 50 }]
 		}
 		{
 			id: "3916D71A34B52224"
 			x: 10.00d
 			y: 0.00d
-			icon: { id: "occultism:chalk_purple" }
 			dependencies: ["54BD1BEFAD99A0C2"]
 			tasks: [{ id: "6626BD457BE30766", type: "item", item: { count: 1, id: "occultism:chalk_purple" }, count: 1L }, { id: "5A36565BEBD12390", type: "item", item: { count: 1, id: "occultism:chalk_light_gray" }, count: 1L }, { id: "4342534F3220BA2A", type: "item", item: { count: 1, id: "occultism:chalk_lime" }, count: 1L }]
+			icon: { id: "occultism:chalk_purple" }
 			rewards: [{ id: "4E95DB3483666171", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 2 }, { id: "27F33E17785DE83E", type: "xp", xp: 50 }]
 		}
 		{
@@ -162,9 +162,9 @@
 			id: "28809AD2E0E94D29"
 			x: 20.00d
 			y: -1.60d
-			icon: { id: "occultism:dimensional_mineshaft" }
 			dependencies: ["747647C21C0C1A5F"]
 			tasks: [{ id: "11C84557DB4A992E", type: "item", item: { count: 1, id: "occultism:dimensional_mineshaft" }, count: 1L }, { id: "1CE22D3B8BED6794", type: "item", item: { count: 1, id: "occultism:miner_foliot_unspecialized" }, count: 1L }]
+			icon: { id: "occultism:dimensional_mineshaft" }
 			rewards: [{ id: "2BEBF263E92796BC", type: "item", item: { count: 1, id: "minecraft:gravel" }, count: 16 }, { id: "26E8D689E266E648", type: "xp", xp: 100 }]
 		}
 		{

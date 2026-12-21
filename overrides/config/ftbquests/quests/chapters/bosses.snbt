@@ -1,7 +1,7 @@
 {
 	id: "4A377D6E8AC0DF74"
 	group: "6F8DDA68FC978434"
-	order_index: 42
+	order_index: 44
 	filename: "bosses"
 	icon: { id: "cataclysm:ignitium_ingot" }
 	default_hide_dependency_lines: false
@@ -19,9 +19,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "minecraft:golden_apple" }
 			dependencies: ["51C31800877CA844"]
 			tasks: [{ id: "42EA9C5A32E0EF80", type: "checkmark" }]
+			icon: { id: "minecraft:golden_apple" }
 			rewards: [{ id: "34B9037FE27DE0D0", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }, { id: "7EB3BD29C1F76E61", type: "xp", xp: 25 }]
 		}
 		{
@@ -63,18 +63,18 @@
 			y: -2.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "minecraft:nether_star" }
 			dependencies: ["14C10524FCBF1D7F"]
 			tasks: [{ id: "29BC4F9D2CC39413", type: "kill", entity: "minecraft:wither", value: 1L }]
+			icon: { id: "minecraft:nether_star" }
 			rewards: [{ id: "776336D9E41C349C", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }, { id: "772AEF4C0F3DBDAC", type: "xp", xp: 100 }]
 		}
 		{
 			id: "55AF4A55B035C0A4"
 			x: 4.00d
 			y: -3.60d
-			icon: { id: "minecraft:sculk_shrieker" }
 			dependencies: ["793D274A18C62270"]
 			tasks: [{ id: "3B2F080AC304EAC5", type: "kill", entity: "minecraft:warden", value: 1L }]
+			icon: { id: "minecraft:sculk_shrieker" }
 			rewards: [{ id: "3C8BBA852611A205", type: "xp", xp: 100 }]
 		}
 		{
@@ -83,27 +83,27 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "cataclysm:flame_eye" }
 			dependencies: ["6AD61918F3A84284"]
 			tasks: [{ id: "22105FD79B225CB4", type: "checkmark" }]
+			icon: { id: "cataclysm:flame_eye" }
 			rewards: [{ id: "6EEBD5F9778A9BF6", type: "item", item: { count: 1, id: "minecraft:ender_eye" }, count: 2 }, { id: "71F1F9B178C4EFBC", type: "xp", xp: 25 }]
 		}
 		{
 			id: "4E1BF016F42D4D49"
 			x: 6.00d
 			y: 0.00d
-			icon: { id: "cataclysm:monstrous_eye" }
 			dependencies: ["334165B12B36E86B"]
 			tasks: [{ id: "653A4540A1C34C58", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }]
+			icon: { id: "cataclysm:monstrous_eye" }
 			rewards: [{ id: "4A08DCB3ECA4452E", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 2 }, { id: "58BBB786052106F3", type: "xp", xp: 100 }]
 		}
 		{
 			id: "18D3CD2F5EB262D8"
 			x: 8.00d
 			y: 0.00d
-			icon: { id: "cataclysm:burning_ashes" }
 			dependencies: ["4E1BF016F42D4D49"]
 			tasks: [{ id: "1FB106BA0B72967A", type: "kill", entity: "cataclysm:ignis", value: 1L }]
+			icon: { id: "cataclysm:burning_ashes" }
 			rewards: [{ id: "1D7C4E810FB0E402", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }, { id: "1326CCC44005FEAC", type: "xp", xp: 100 }]
 		}
 		{
@@ -120,45 +120,45 @@
 			id: "7360132DD2DAC735"
 			x: 8.00d
 			y: -2.00d
-			icon: { id: "cataclysm:mech_eye" }
 			dependencies: ["2ACE9475D7105FED", "334165B12B36E86B"]
 			tasks: [{ id: "34094AE2B7270D7D", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
+			icon: { id: "cataclysm:mech_eye" }
 			rewards: [{ id: "2FAD616649495F5A", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 2 }, { id: "5A1B5466E1128DFE", type: "xp", xp: 100 }]
 		}
 		{
 			id: "1C0A6CA87F9AA8D7"
 			x: 6.00d
 			y: 1.60d
-			icon: { id: "cataclysm:desert_eye" }
 			dependencies: ["334165B12B36E86B"]
 			tasks: [{ id: "561EC1C2187601FA", type: "kill", entity: "cataclysm:ancient_remnant", value: 1L }]
+			icon: { id: "cataclysm:desert_eye" }
 			rewards: [{ id: "565C8DE40EEEADAF", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "6919D5A63A265C79", type: "xp", xp: 100 }]
 		}
 		{
 			id: "7B386E4220F73CE8"
 			x: 8.00d
 			y: 1.60d
-			icon: { id: "cataclysm:abyss_eye" }
 			dependencies: ["1C0A6CA87F9AA8D7"]
 			tasks: [{ id: "25868070D88E2CB3", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }]
+			icon: { id: "cataclysm:abyss_eye" }
 			rewards: [{ id: "3541E07DEBF45E75", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 3 }, { id: "4AC015053AAB9BAF", type: "xp", xp: 100 }]
 		}
 		{
 			id: "2A81EB3A5FA0096F"
 			x: 10.00d
 			y: 1.60d
-			icon: { id: "cataclysm:cursed_eye" }
 			dependencies: ["7B386E4220F73CE8"]
 			tasks: [{ id: "42F1D1034A849363", type: "kill", entity: "cataclysm:maledictus", value: 1L }]
+			icon: { id: "cataclysm:cursed_eye" }
 			rewards: [{ id: "5505818A515FD8FB", type: "xp", xp: 100 }]
 		}
 		{
 			id: "22CAC632AEFB519C"
 			x: 12.00d
 			y: 0.00d
-			icon: { id: "cataclysm:void_eye" }
 			dependencies: ["591CFCCB4735F882"]
 			tasks: [{ id: "3FE3A45EAEF24613", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }]
+			icon: { id: "cataclysm:void_eye" }
 			rewards: [{ id: "21CA5901F290E960", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 4 }, { id: "5BA8AC3B4296A720", type: "xp", xp: 100 }]
 		}
 		{
@@ -167,27 +167,27 @@
 			y: 0.80d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "cataclysm:storm_eye" }
 			dependencies: ["22CAC632AEFB519C", "2A81EB3A5FA0096F"]
 			tasks: [{ id: "4D310F65FEB003FE", type: "kill", entity: "cataclysm:scylla", value: 1L }]
+			icon: { id: "cataclysm:storm_eye" }
 			rewards: [{ id: "1D56A30789ADEE66", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, count: 1 }, { id: "72A44045F6F3BCEC", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
 			id: "1B092FBE264B61FA"
 			x: 2.00d
 			y: 3.40d
-			icon: { id: "minecraft:iron_sword" }
 			dependencies: ["7132C0C5ACE4C808"]
 			tasks: [{ id: "49EB39AB01B4C3E7", type: "advancement", advancement: "apotheosis:progression/haven", criterion: "" }]
+			icon: { id: "minecraft:iron_sword" }
 			rewards: [{ id: "136009BEACD8A930", type: "xp", xp: 25 }]
 		}
 		{
 			id: "3C6D7FC5E063EEB6"
 			x: 4.00d
 			y: 3.40d
-			icon: { id: "minecraft:iron_chestplate" }
 			dependencies: ["1B092FBE264B61FA"]
 			tasks: [{ id: "6F14859050E16D92", type: "advancement", advancement: "apotheosis:progression/frontier", criterion: "" }]
+			icon: { id: "minecraft:iron_chestplate" }
 			rewards: [{ id: "140C5A49FADED7B1", type: "xp", xp: 50 }]
 		}
 		{
@@ -202,9 +202,9 @@
 			id: "68593A1B19CC2B12"
 			x: 8.00d
 			y: 3.40d
-			icon: { id: "minecraft:diamond_sword" }
 			dependencies: ["1BDC35DD7C564186"]
 			tasks: [{ id: "2541ED5E4FFBE2C6", type: "advancement", advancement: "apotheosis:progression/ascent", criterion: "" }]
+			icon: { id: "minecraft:diamond_sword" }
 			rewards: [{ id: "2F7E7B45F44BAC71", type: "xp", xp: 100 }]
 		}
 	]

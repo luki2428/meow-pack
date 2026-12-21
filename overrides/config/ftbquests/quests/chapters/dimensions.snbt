@@ -1,7 +1,7 @@
 {
 	id: "28C25C8D2E587602"
 	group: "6F8DDA68FC978434"
-	order_index: 43
+	order_index: 45
 	filename: "dimensions"
 	icon: { id: "deeperdarker:heart_of_the_deep" }
 	default_hide_dependency_lines: false
@@ -19,18 +19,18 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "minecraft:crying_obsidian" }
 			dependencies: ["3A66186A2D7E551C"]
 			tasks: [{ id: "302AF98CF8FE5DBE", type: "checkmark" }]
+			icon: { id: "minecraft:crying_obsidian" }
 			rewards: [{ id: "276F75C8E2C42E42", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 32 }, { id: "3212259A07DB85A5", type: "xp", xp: 25 }]
 		}
 		{
 			id: "33B7E6DC293E8082"
 			x: 2.00d
 			y: -1.70d
-			icon: { id: "minecraft:sculk_catalyst" }
 			dependencies: ["636E6D36399A028F"]
 			tasks: [{ id: "4EAE4F55B10F6C0A", type: "biome", biome: "minecraft:deep_dark" }]
+			icon: { id: "minecraft:sculk_catalyst" }
 			rewards: [{ id: "666C12FB472D1D1B", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 8 }, { id: "517025717CF996EF", type: "xp", xp: 25 }]
 		}
 		{
@@ -49,18 +49,18 @@
 			y: -1.70d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "deeperdarker:sculk_bone" }
 			dependencies: ["35E78AB6578C58CC"]
 			tasks: [{ id: "3DA0CED19B40546A", type: "dimension", dimension: "deeperdarker:otherside" }]
+			icon: { id: "deeperdarker:sculk_bone" }
 			rewards: [{ id: "407F2BAE35513B59", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 32 }, { id: "18AE197FD09EBA8D", type: "xp", xp: 50 }]
 		}
 		{
 			id: "1AC3FA985197F504"
 			x: 8.00d
 			y: -1.70d
-			icon: { id: "deeperdarker:sculk_transmitter" }
 			dependencies: ["6E65142F6DA59CF0"]
 			tasks: [{ id: "7ACAD312BBAD136A", type: "structure", structure: "deeperdarker:ancient_temple" }]
+			icon: { id: "deeperdarker:sculk_transmitter" }
 			rewards: [{ id: "50E8366F26C8A64A", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "1B29C1ED7EEA23C1", type: "xp", xp: 75 }]
 		}
 		{
@@ -110,9 +110,9 @@
 			y: 1.70d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "eternal_starlight:starlight_flower" }
 			dependencies: ["16467CAA1B120A06"]
 			tasks: [{ id: "13B280006E4E1780", type: "dimension", dimension: "eternal_starlight:starlight" }]
+			icon: { id: "eternal_starlight:starlight_flower" }
 			rewards: [{ id: "14C84560D76A78EA", type: "xp", xp: 75 }]
 		}
 		{
@@ -127,9 +127,9 @@
 			id: "7696393BEFB36D89"
 			x: 8.00d
 			y: 1.70d
-			icon: { id: "eternal_starlight:energy_sword" }
 			dependencies: ["5241396D12DDDE04"]
 			tasks: [{ id: "3426E8AA5DE2B70B", type: "kill", entity: "eternal_starlight:starlight_golem", value: 1L }]
+			icon: { id: "eternal_starlight:energy_sword" }
 			rewards: [{ id: "19DA4D60D6CCA770", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "15FD41E033D0A19C", type: "xp", xp: 100 }]
 		}
 		{
@@ -156,9 +156,9 @@
 			x: 8.00d
 			y: 3.40d
 			optional: true
-			icon: { id: "eternal_starlight:crescent_spear" }
 			dependencies: ["5241396D12DDDE04"]
 			tasks: [{ id: "5591777F45A5DBD6", type: "kill", entity: "eternal_starlight:lunar_monstrosity", value: 1L }]
+			icon: { id: "eternal_starlight:crescent_spear" }
 			rewards: [{ id: "1FA745075EFAA710", type: "xp", xp: 100 }]
 		}
 		{
@@ -176,10 +176,10 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "ad_astra:tier_1_rocket" }
 			dependencies: ["64CC80726AA07649", "2AC08300BF47DBE2"]
 			dependency_requirement: "one_completed"
 			tasks: [{ id: "2EE1FAF27F52E46D", type: "checkmark" }]
+			icon: { id: "ad_astra:tier_1_rocket" }
 			rewards: [{ id: "2DDF89AFF6117851", type: "xp", xp: 25 }]
 		}
 	]

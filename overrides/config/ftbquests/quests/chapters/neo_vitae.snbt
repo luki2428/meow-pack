@@ -1,7 +1,7 @@
 {
 	id: "2CC7A02C273830A0"
 	group: "2CD8268861E0B958"
-	order_index: 36
+	order_index: 37
 	filename: "neo_vitae"
 	icon: { id: "neovitae:ara_vitae" }
 	default_hide_dependency_lines: false
@@ -63,18 +63,18 @@
 			id: "7A6217C65ACBA75E"
 			x: 10.00d
 			y: -1.60d
-			icon: { id: "neovitae:rune_speed" }
 			dependencies: ["20AF852D34858CA8"]
 			tasks: [{ id: "1B5B858EAFE38FFD", type: "item", item: { count: 1, id: "neovitae:rune_speed" }, count: 1L }, { id: "636E90E846101D37", type: "item", item: { count: 1, id: "neovitae:rune_sacrifice" }, count: 1L }]
+			icon: { id: "neovitae:rune_speed" }
 			rewards: [{ id: "2246610487DCDAB7", type: "item", item: { count: 1, id: "minecraft:sugar" }, count: 8 }, { id: "452395C9C462797A", type: "xp", xp: 50 }]
 		}
 		{
 			id: "598986031F43A483"
 			x: 12.00d
 			y: -1.60d
-			icon: { id: "neovitae:blood_stained_glass" }
 			dependencies: ["7A6217C65ACBA75E"]
 			tasks: [{ id: "688928FDE001A83E", type: "item", item: { count: 1, id: "neovitae:rune_blank" }, count: 16L }, { id: "58B7A9BEE4D662CF", type: "item", item: { count: 1, id: "neovitae:blood_stained_glass" }, count: 4L }]
+			icon: { id: "neovitae:blood_stained_glass" }
 			rewards: [{ id: "19ADDDB3706E1D74", type: "item", item: { count: 1, id: "minecraft:soul_sand" }, count: 8 }, { id: "6E4BD52498F4557C", type: "xp", xp: 75 }]
 		}
 		{
@@ -91,9 +91,9 @@
 			id: "606F0B2F316F8DB9"
 			x: 16.00d
 			y: -1.60d
-			icon: { id: "neovitae:master_ritual_stone" }
 			dependencies: ["3E04A6A51D7B97C8"]
 			tasks: [{ id: "2D6AF922558A8A28", type: "item", item: { count: 1, id: "neovitae:master_ritual_stone" }, count: 1L }, { id: "1A216B8AB5E96EDB", type: "item", item: { count: 1, id: "neovitae:activation_crystal_weak" }, count: 1L }]
+			icon: { id: "neovitae:master_ritual_stone" }
 			rewards: [{ id: "6E1FEFBC7E94081B", type: "item", item: { count: 1, id: "minecraft:obsidian" }, count: 8 }, { id: "532D11FF09C770D3", type: "xp", xp: 75 }]
 		}
 		{
@@ -218,9 +218,9 @@
 			x: 16.00d
 			y: 3.00d
 			optional: true
-			icon: { id: "neovitae:sigil_water" }
 			dependencies: ["1B78A27B546EDD97"]
 			tasks: [{ id: "69706808F51570F1", type: "item", item: { count: 1, id: "neovitae:sigil_water" }, count: 1L }, { id: "6CACD3C9A82604D1", type: "item", item: { count: 1, id: "neovitae:sigil_lava" }, count: 1L }]
+			icon: { id: "neovitae:sigil_water" }
 			rewards: [{ id: "7194511F8C5EAE29", type: "xp", xp: 50 }]
 		}
 	]

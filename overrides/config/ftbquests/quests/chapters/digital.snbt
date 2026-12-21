@@ -1,7 +1,7 @@
 {
 	id: "2061AB0D256FA464"
 	group: "1BA6F5E98B7D5A75"
-	order_index: 20
+	order_index: 21
 	filename: "digital"
 	icon: { id: "kubejs:logic_mechanism" }
 	default_hide_dependency_lines: false
@@ -19,9 +19,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "ae2:calculation_processor" }
 			dependencies: ["23D99A1B7599ED32"]
 			tasks: [{ id: "2382A896E5B10FD8", type: "checkmark" }]
+			icon: { id: "ae2:calculation_processor" }
 			rewards: [{ id: "128598E1392DDF0D", type: "xp", xp: 50 }]
 		}
 		{
@@ -113,9 +113,9 @@
 			y: 3.40d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "kubejs:fusion_mechanism" }
 			dependencies: ["4E59EBEBF833162D"]
 			tasks: [{ id: "6D8CC936E7B788D3", type: "checkmark" }]
+			icon: { id: "kubejs:fusion_mechanism" }
 			rewards: [{ id: "2C69B6B9315F2C88", type: "xp", xp: 50 }]
 		}
 	]

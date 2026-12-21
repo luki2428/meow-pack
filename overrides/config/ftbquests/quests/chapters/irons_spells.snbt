@@ -1,0 +1,208 @@
+{
+	id: "29543B91B61DE78F"
+	group: "2CD8268861E0B958"
+	order_index: 42
+	filename: "irons_spells"
+	icon: { id: "irons_spellbooks:gold_spell_book" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "15833046E2EA3609", image: "meowsmp:textures/quests/banner_magic.png", x: 7.50d, y: -3.40d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "1DC79E50E8C575AA", image: "irons_spellbooks:item/scroll_fire", x: 0.00d, y: -2.00d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "37EDBB4371212A12", image: "irons_spellbooks:item/necronomicon_spell_book", x: 12.60d, y: -1.90d, width: 1.10d, height: 1.10d, rotation: 0.0d }
+		{ id: "3F32CE68D3657B22", image: "irons_spellbooks:item/netherite_spell_book", x: 15.00d, y: -2.00d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "538B2528B61F7830"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "4DAFFF836838FFB2", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, count: 8L }]
+			rewards: [{ id: "6EF132A24933E2A3", type: "item", item: { count: 1, id: "minecraft:paper" }, count: 8 }, { id: "2BE5AF3357AB7CC4", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4C9FC2A62A1F055C"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["538B2528B61F7830"]
+			tasks: [{ id: "71BD2415BF3C86AB", type: "item", item: { count: 1, id: "irons_spellbooks:inscription_table" }, count: 1L }]
+			rewards: [{ id: "78FEAF9CFCCC0DDC", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 4 }, { id: "16C448CDE188AE1A", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4D2720E1C5A614A3"
+			x: 4.00d
+			y: 0.00d
+			dependencies: ["4C9FC2A62A1F055C"]
+			tasks: [{ id: "1191BE2CAEBBD306", type: "item", item: { count: 1, id: "irons_spellbooks:copper_spell_book" }, count: 1L }]
+			rewards: [{ id: "26968B218A96734E", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, count: 4 }, { id: "45E52FA4E3364C19", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5C5CB98FE059C769"
+			x: 6.00d
+			y: 0.00d
+			dependencies: ["4D2720E1C5A614A3"]
+			tasks: [{ id: "3FAB474619C546CD", type: "item", item: { count: 1, id: "irons_spellbooks:iron_spell_book" }, count: 1L }]
+			rewards: [{ id: "2C356B1878FB0F84", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 3 }, { id: "3A4BD15A91113512", type: "xp", xp: 25 }]
+		}
+		{
+			id: "59D0D4D2C000E6C5"
+			x: 8.00d
+			y: 0.00d
+			dependencies: ["5C5CB98FE059C769"]
+			tasks: [{ id: "4A511C03FA90BD26", type: "item", item: { count: 1, id: "irons_spellbooks:gold_spell_book" }, count: 1L }]
+			rewards: [{ id: "1E9E676F619A1030", type: "item", item: { count: 1, id: "minecraft:amethyst_block" }, count: 3 }, { id: "2CC0450CE75B51E1", type: "xp", xp: 50 }]
+		}
+		{
+			id: "70F1F0A8902A0DF0"
+			x: 10.50d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["59D0D4D2C000E6C5", "1671340A5ACA245D"]
+			tasks: [{ id: "39A56181503570C0", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_anvil" }, count: 1L }]
+			rewards: [{ id: "6CE2AFF62084D6F8", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 2 }, { id: "431B57E6C26638F1", type: "xp", xp: 75 }]
+		}
+		{
+			id: "58E114E7112EB13C"
+			x: 12.50d
+			y: 0.00d
+			dependencies: ["70F1F0A8902A0DF0", "1671340A5ACA245D"]
+			tasks: [{ id: "373DC4DA5A5F74BA", type: "item", item: { count: 1, id: "irons_spellbooks:diamond_spell_book" }, count: 1L }]
+			rewards: [{ id: "600DDFFF899E77FD", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, count: 8 }, { id: "36BBE60B65B6F222", type: "xp", xp: 75 }]
+		}
+		{
+			id: "2196762F50200499"
+			x: 15.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.70d
+			dependencies: ["58E114E7112EB13C", "4E59EBEBF833162D"]
+			tasks: [{ id: "58E7C086803DDE6B", type: "item", item: { count: 1, id: "irons_spellbooks:netherite_spell_book" }, count: 1L }]
+			rewards: [{ id: "55BFA63EE14F4C7E", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, count: 16 }, { id: "39C413AD5F8EEF00", type: "xp", xp: 100 }]
+		}
+		{
+			id: "359329CF26892F03"
+			x: 2.00d
+			y: -1.60d
+			dependencies: ["538B2528B61F7830"]
+			tasks: [{ id: "17A3D426EECF0549", type: "item", item: { count: 1, id: "irons_spellbooks:scroll" }, count: 1L }]
+			rewards: [{ id: "7E6E19FF196B91E5", type: "item", item: { count: 1, id: "minecraft:paper" }, count: 8 }, { id: "4E43C1610B17B066", type: "xp", xp: 25 }]
+		}
+		{
+			id: "7FE3DD407E744B02"
+			x: 4.50d
+			y: -1.60d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["4D2720E1C5A614A3", "359329CF26892F03"]
+			tasks: [{ id: "26FCD17F67EF5143", type: "item", item: { count: 1, id: "irons_spellbooks:scroll_forge" }, count: 1L }]
+			rewards: [{ id: "29D52D8AFE40BC49", type: "item", item: { count: 1, id: "irons_spellbooks:common_ink" }, count: 2 }, { id: "2C1E97ED4393E00D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "10ADCCAA001EEF0F"
+			x: 6.50d
+			y: -1.60d
+			dependencies: ["7FE3DD407E744B02"]
+			tasks: [{ id: "5093933B08A1A81E", type: "item", item: { count: 1, id: "irons_spellbooks:frozen_bone" }, count: 1L }, { id: "626F7F3E7A90E3D9", type: "item", item: { count: 1, id: "irons_spellbooks:divine_pearl" }, count: 1L }]
+			icon: { id: "irons_spellbooks:frozen_bone" }
+			rewards: [{ id: "356D2A5E8264CCFF", type: "item", item: { count: 1, id: "minecraft:glass_bottle" }, count: 4 }, { id: "556003CC9A1840D1", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6E64FF9C8355A528"
+			x: 8.50d
+			y: -1.60d
+			optional: true
+			dependencies: ["10ADCCAA001EEF0F"]
+			tasks: [{ id: "624236E96620D01A", type: "kill", entity: "irons_spellbooks:archevoker", value: 1L }]
+			icon: { id: "irons_spellbooks:evoker_spell_book" }
+			rewards: [{ id: "12340C12D37D6ADB", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 8 }, { id: "4B2554D2DD83FA3E", type: "xp", xp: 100 }]
+		}
+		{
+			id: "494E857E1DC8E517"
+			x: 10.50d
+			y: -1.60d
+			optional: true
+			dependencies: ["6E64FF9C8355A528"]
+			tasks: [{ id: "10DF65BF65E76085", type: "kill", entity: "irons_spellbooks:dead_king", value: 1L }]
+			icon: { id: "irons_spellbooks:necronomicon_spell_book" }
+			rewards: [{ id: "57AC9810B21F0F65", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, count: 8 }, { id: "6C5F34DA53CEB16B", type: "xp", xp: 100 }]
+		}
+		{
+			id: "29C2222BF1555FBB"
+			x: 2.00d
+			y: 1.60d
+			dependencies: ["538B2528B61F7830"]
+			tasks: [{ id: "72A3EF7430FD49F9", type: "item", item: { count: 1, id: "irons_spellbooks:wandering_magician_chestplate" }, count: 1L }]
+			rewards: [{ id: "2CB1E20D78F4E0FE", type: "item", item: { count: 1, id: "minecraft:leather" }, count: 8 }, { id: "5D7DE2F2F8C7D4DE", type: "xp", xp: 25 }]
+		}
+		{
+			id: "47596F42C0BCF309"
+			x: 3.00d
+			y: 3.20d
+			optional: true
+			dependencies: ["29C2222BF1555FBB"]
+			tasks: [{ id: "323F1C716A5BC442", type: "item", item: { count: 1, id: "irons_spellbooks:graybeard_staff" }, count: 1L }]
+			rewards: [{ id: "63213CBE000E813A", type: "xp", xp: 25 }]
+		}
+		{
+			id: "26B39D14DAF64BBC"
+			x: 4.00d
+			y: 1.60d
+			dependencies: ["29C2222BF1555FBB"]
+			tasks: [{ id: "72C9426F7355C119", type: "item", item: { count: 1, id: "irons_spellbooks:wizard_chestplate" }, count: 1L }]
+			rewards: [{ id: "6264AEA70A71B84F", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 4 }, { id: "21454227DEF3AD1E", type: "xp", xp: 50 }]
+		}
+		{
+			id: "61ABA5A30060FE7B"
+			x: 6.00d
+			y: 1.60d
+			dependencies: ["26B39D14DAF64BBC"]
+			tasks: [{ id: "3A6DB52D58CD3424", type: "item", item: { count: 1, id: "irons_spellbooks:fire_rune" }, count: 1L }]
+			rewards: [{ id: "151FE77A937E8E01", type: "item", item: { count: 1, id: "minecraft:blaze_rod" }, count: 4 }, { id: "3B43A7DB9F64B7A3", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4467C9179041B21D"
+			x: 8.50d
+			y: 1.60d
+			dependencies: ["59D0D4D2C000E6C5"]
+			tasks: [{ id: "29269C4E37665582", type: "item", item: { count: 1, id: "irons_spellbooks:cinder_essence" }, count: 5L }]
+			rewards: [{ id: "22482472C103D4DD", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, count: 4 }, { id: "722E7ECCDB6F6A8D", type: "xp", xp: 75 }]
+		}
+		{
+			id: "21B2BB64FC331718"
+			x: 8.50d
+			y: 3.20d
+			dependencies: ["4467C9179041B21D"]
+			tasks: [{ id: "296D9B3A9BF5FE94", type: "item", item: { count: 1, id: "irons_spellbooks:alchemist_cauldron" }, count: 1L }]
+			rewards: [{ id: "108B81791DC24B30", type: "item", item: { count: 1, id: "minecraft:glass_bottle" }, count: 8 }, { id: "75EEAC3FD695EC43", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4885165F71E00E08"
+			x: 10.50d
+			y: 3.20d
+			dependencies: ["21B2BB64FC331718"]
+			tasks: [{ id: "61F626A33D59972D", type: "item", item: { count: 1, id: "irons_spellbooks:rare_ink" }, count: 1L }]
+			rewards: [{ id: "1B2D9CF02BB4C96F", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 8 }, { id: "427F47776FF0B218", type: "xp", xp: 75 }]
+		}
+		{
+			id: "432F37BC78E2EBEE"
+			x: 10.50d
+			y: 1.60d
+			dependencies: ["4467C9179041B21D"]
+			tasks: [{ id: "1558136C20D102CA", type: "item", item: { count: 1, id: "irons_spellbooks:mithril_ingot" }, count: 1L }]
+			rewards: [{ id: "2EB431202B51F6C8", type: "xp", xp: 75 }]
+		}
+		{
+			id: "68D56813F3BBBBDD"
+			x: 12.50d
+			y: 1.60d
+			dependencies: ["432F37BC78E2EBEE", "70F1F0A8902A0DF0"]
+			tasks: [{ id: "52835752B043E807", type: "item", item: { count: 1, id: "irons_spellbooks:upgrade_orb" }, count: 1L }]
+			rewards: [{ id: "2117D13C8A2DF733", type: "item", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, count: 8 }, { id: "189951F3E4F40445", type: "xp", xp: 100 }]
+		}
+	]
+}

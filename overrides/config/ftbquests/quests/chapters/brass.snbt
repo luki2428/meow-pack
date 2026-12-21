@@ -95,9 +95,9 @@
 			x: 4.00d
 			y: -2.40d
 			optional: true
-			icon: { id: "create:brass_funnel" }
 			dependencies: ["6A413FB90FADB749"]
 			tasks: [{ id: "2FA44C71B19062FB", type: "item", item: { count: 1, id: "create:brass_funnel" }, count: 2L }, { id: "7DE4CA02393A5760", type: "item", item: { count: 1, id: "create:smart_chute" }, count: 1L }]
+			icon: { id: "create:brass_funnel" }
 			rewards: [{ id: "281A28903DCB40AB", type: "xp", xp: 25 }]
 		}
 		{
@@ -106,9 +106,9 @@
 			y: 3.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "create:steam_engine" }
 			dependencies: ["23BFF64D88E5A953", "12F873EDBC1F6303"]
 			tasks: [{ id: "5C0033C77B27F079", type: "item", item: { count: 1, id: "create:steam_engine" }, count: 2L }, { id: "7F74FC75BAA34378", type: "item", item: { count: 1, id: "create:fluid_tank" }, count: 4L }]
+			icon: { id: "create:steam_engine" }
 			rewards: [{ id: "3BA679083021FEAC", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 8 }, { id: "6056580513661DEE", type: "xp", xp: 50 }]
 		}
 		{
@@ -125,9 +125,9 @@
 			x: 4.00d
 			y: 3.00d
 			optional: true
-			icon: { id: "create:spout" }
 			dependencies: ["23BFF64D88E5A953", "12F873EDBC1F6303"]
 			tasks: [{ id: "222C4B02EA3AAE7E", type: "item", item: { count: 1, id: "create:spout" }, count: 1L }, { id: "3068A09F868EE9C6", type: "item", item: { count: 1, id: "create:item_drain" }, count: 1L }]
+			icon: { id: "create:spout" }
 			rewards: [{ id: "5DCB83047F70304D", type: "xp", xp: 25 }]
 		}
 		{
@@ -145,10 +145,28 @@
 			y: 3.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "createaddition:alternator" }
 			dependencies: ["27DFAA1C45847DAB", "3C67A8EBA7B0CC58"]
 			tasks: [{ id: "36DB0480540B0935", type: "checkmark" }]
+			icon: { id: "createaddition:alternator" }
 			rewards: [{ id: "1E9C4832E8DBE2E2", type: "xp", xp: 50 }]
+		}
+		{
+			id: "184FD1A8AC1F1282"
+			x: 8.00d
+			y: -2.60d
+			optional: true
+			dependencies: ["23BFF64D88E5A953"]
+			tasks: [{ id: "27163A8B3A8B1D7F", type: "item", item: { count: 1, id: "create_power_loader:andesite_chunk_loader" }, count: 1L }]
+			rewards: [{ id: "23A3F849100C5C70", type: "item", item: { count: 1, id: "minecraft:ghast_tear" }, count: 1 }, { id: "5CCDBB4F01F6E066", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6BAA08348167A427"
+			x: 13.00d
+			y: 0.40d
+			optional: true
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "16FEB87842F94CA2", type: "item", item: { count: 1, id: "create_power_loader:brass_chunk_loader" }, count: 1L }]
+			rewards: [{ id: "36A8121BA1433243", type: "xp", xp: 100 }]
 		}
 	]
 }

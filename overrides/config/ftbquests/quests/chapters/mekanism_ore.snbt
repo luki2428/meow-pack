@@ -1,7 +1,7 @@
 {
 	id: "717E53DB9DD78ACF"
 	group: "38885BDA2FBCB3BE"
-	order_index: 13
+	order_index: 14
 	filename: "mekanism_ore"
 	icon: { id: "mekanism:enrichment_chamber" }
 	default_hide_dependency_lines: false
@@ -95,9 +95,9 @@
 			id: "54939A07CC6DA10C"
 			x: 5.00d
 			y: -1.60d
-			icon: { id: "mekanism:upgrade_speed" }
 			dependencies: ["2556ABAC90C4046F"]
 			tasks: [{ id: "502C297DC3BB1DE2", type: "item", item: { count: 1, id: "mekanism:upgrade_speed" }, count: 2L }, { id: "6890FF52E7A492FC", type: "item", item: { count: 1, id: "mekanism:upgrade_energy" }, count: 2L }]
+			icon: { id: "mekanism:upgrade_speed" }
 			rewards: [{ id: "4859FD6FEB6F37F4", type: "xp", xp: 50 }]
 		}
 		{
@@ -136,9 +136,9 @@
 			id: "7932E57E3777F7E1"
 			x: 7.50d
 			y: 1.80d
-			icon: { id: "mekanism:thermal_evaporation_controller" }
 			dependencies: ["254FBF2331797DC3"]
 			tasks: [{ id: "3ECB062A00B4D1B1", type: "item", item: { count: 1, id: "mekanism:thermal_evaporation_controller" }, count: 1L }, { id: "4AFB116B0B9F787C", type: "item", item: { count: 1, id: "mekanism:thermal_evaporation_valve" }, count: 2L }]
+			icon: { id: "mekanism:thermal_evaporation_controller" }
 			rewards: [{ id: "3407A759574D6AA7", type: "xp", xp: 50 }]
 		}
 		{
@@ -173,9 +173,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "mekanism:chemical_crystallizer" }
 			dependencies: ["1D3AB20BEB6E2FE5", "37C0E6EEA35A3DDA", "117CA5F85DFFFD0F"]
 			tasks: [{ id: "63FE04333BB443A9", type: "item", item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }, count: 1L }, { id: "70D912AC5F9DFAC7", type: "item", item: { count: 1, id: "mekanism:chemical_washer" }, count: 1L }, { id: "629909D05D4BF369", type: "item", item: { count: 1, id: "mekanism:chemical_crystallizer" }, count: 1L }]
+			icon: { id: "mekanism:chemical_crystallizer" }
 			rewards: [{ id: "473D580222E27274", type: "xp", xp: 100 }]
 		}
 	]

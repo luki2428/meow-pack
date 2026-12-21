@@ -1,7 +1,7 @@
 {
 	id: "4BDEF92DF13517F9"
 	group: "38885BDA2FBCB3BE"
-	order_index: 18
+	order_index: 19
 	filename: "modern_industrialization"
 	icon: { id: "modern_industrialization:basic_machine_hull" }
 	default_hide_dependency_lines: false
@@ -29,7 +29,8 @@
 			x: 2.00d
 			y: 0.00d
 			dependencies: ["3E4F1CE2935A9E73"]
-			tasks: [{ id: "7B2FA0BD250EE7EB", type: "item", item: { count: 1, id: "modern_industrialization:bronze_ingot" }, count: 16L }]
+			tasks: [{ id: "7B2FA0BD250EE7EB", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:ingots/bronze)" } }, count: 16L }]
+			icon: { id: "modern_industrialization:bronze_ingot" }
 			rewards: [{ id: "60C664F38EE4512A", type: "item", item: { count: 1, id: "modern_industrialization:tin_ingot" }, count: 8 }, { id: "7D0ED8860208BE9E", type: "xp", xp: 25 }]
 		}
 		{
@@ -63,9 +64,9 @@
 			id: "6DA33C022F8453FC"
 			x: 6.00d
 			y: 0.00d
-			icon: { id: "modern_industrialization:bronze_macerator" }
 			dependencies: ["13D04255EAD03FCF"]
 			tasks: [{ id: "25A689995FAE405A", type: "item", item: { count: 1, id: "modern_industrialization:bronze_macerator" }, count: 1L }, { id: "6294F1DB0EA1D532", type: "item", item: { count: 1, id: "modern_industrialization:bronze_mixer" }, count: 1L }]
+			icon: { id: "modern_industrialization:bronze_macerator" }
 			rewards: [{ id: "2C899391D996E79A", type: "item", item: { count: 1, id: "modern_industrialization:bronze_ingot" }, count: 8 }, { id: "39E3AE613F3D0F3D", type: "xp", xp: 50 }]
 		}
 		{

@@ -5,7 +5,7 @@
 	default_autoclaim_rewards: "disabled"
 	default_quest_shape: "circle"
 	default_quest_disable_jei: false
-	fallback_locale: "pl_pl"
+	fallback_locale: "en_us"
 	progression_mode: "flexible"
 	detection_delay: 20
 	show_lock_icons: true

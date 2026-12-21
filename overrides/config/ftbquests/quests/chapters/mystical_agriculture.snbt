@@ -1,7 +1,7 @@
 {
 	id: "3E8017DC57952021"
 	group: "2CD8268861E0B958"
-	order_index: 37
+	order_index: 38
 	filename: "mystical_agriculture"
 	icon: { id: "mysticalagriculture:prudentium_essence" }
 	default_hide_dependency_lines: false
@@ -95,9 +95,9 @@
 			id: "6DFBD0E7FAE0683E"
 			x: 8.00d
 			y: -1.80d
-			icon: { id: "mysticalagriculture:infusion_altar" }
 			dependencies: ["1D7B45B6F4801F92", "27DFAA1C45847DAB"]
 			tasks: [{ id: "46D5C963EF489C03", type: "item", item: { count: 1, id: "mysticalagriculture:infusion_altar" }, count: 1L }, { id: "77610D78C9077569", type: "item", item: { count: 1, id: "mysticalagriculture:infusion_pedestal" }, count: 8L }, { id: "7270F53D1CCF1871", type: "item", item: { count: 1, id: "mysticalagriculture:wand" }, count: 1L }]
+			icon: { id: "mysticalagriculture:infusion_altar" }
 			rewards: [{ id: "25369C58A155B6B9", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 4 }, { id: "188A4517E775BDB0", type: "xp", xp: 50 }]
 		}
 		{
@@ -114,9 +114,9 @@
 			y: -1.80d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "minecraft:iron_ingot" }
 			dependencies: ["21622018BB7FD3D6"]
 			tasks: [{ id: "1F8DE4CF9C47518D", type: "checkmark" }]
+			icon: { id: "minecraft:iron_ingot" }
 			rewards: [{ id: "14E5CCEDBED2BE60", type: "item", item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" }, count: 2 }, { id: "70D62F91B8290234", type: "xp", xp: 75 }]
 		}
 		{
@@ -124,9 +124,9 @@
 			x: 12.00d
 			y: -3.20d
 			optional: true
-			icon: { id: "mysticalagriculture:soulium_dagger" }
 			dependencies: ["1F5ACBF8167141A9"]
 			tasks: [{ id: "17210ED18C157B24", type: "item", item: { count: 1, id: "mysticalagriculture:soulium_dagger" }, count: 1L }, { id: "294852927E8FA668", type: "item", item: { count: 1, id: "mysticalagriculture:soul_jar" }, count: 1L }]
+			icon: { id: "mysticalagriculture:soulium_dagger" }
 			rewards: [{ id: "2D7779612A174545", type: "xp", xp: 50 }]
 		}
 		{

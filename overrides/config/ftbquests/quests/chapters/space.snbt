@@ -1,7 +1,7 @@
 {
 	id: "745D435B19BEC3A8"
 	group: "79124BE20F43D124"
-	order_index: 28
+	order_index: 29
 	filename: "space"
 	icon: { id: "ad_astra:tier_1_rocket" }
 	default_hide_dependency_lines: false
@@ -20,7 +20,8 @@
 			shape: "hexagon"
 			size: 1.50d
 			dependencies: ["4E59EBEBF833162D"]
-			tasks: [{ id: "20940912D84820E6", type: "item", item: { count: 1, id: "ad_astra:steel_rod" }, count: 8L }]
+			tasks: [{ id: "20940912D84820E6", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:rods/steel)" } }, count: 8L }]
+			icon: { id: "ad_astra:steel_rod" }
 			rewards: [{ id: "3BDC21ADC1C0AF68", type: "item", item: { count: 1, id: "ad_astra:iron_plate" }, count: 8 }, { id: "4AC83734C2D07FF2", type: "xp", xp: 50 }]
 		}
 		{
@@ -43,9 +44,9 @@
 			id: "18BF03B33C781135"
 			x: 6.00d
 			y: 0.00d
-			icon: { id: "ad_astra:rocket_nose_cone" }
 			dependencies: ["25E2E0DE931380F5"]
 			tasks: [{ id: "1F01F7425EF0A7A0", type: "item", item: { count: 1, id: "ad_astra:rocket_fin" }, count: 4L }, { id: "7BDDD6E5C2371FBD", type: "item", item: { count: 1, id: "ad_astra:rocket_nose_cone" }, count: 1L }, { id: "1A7297F68BDE8FEA", type: "item", item: { count: 1, id: "ad_astra:steel_tank" }, count: 2L }]
+			icon: { id: "ad_astra:rocket_nose_cone" }
 			rewards: [{ id: "21618EDACE03A6AC", type: "item", item: { count: 1, id: "ad_astra:steel_plate" }, count: 8 }, { id: "2D494400F395A93A", type: "xp", xp: 50 }]
 		}
 		{
@@ -54,9 +55,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "ad_astra:tier_1_rocket" }
 			dependencies: ["18BF03B33C781135"]
 			tasks: [{ id: "59AC4ECD9EFA467A", type: "item", item: { count: 1, id: "ad_astra:tier_1_rocket" }, count: 1L }, { id: "351EE1530CD59A6A", type: "item", item: { count: 1, id: "ad_astra:launch_pad" }, count: 1L }]
+			icon: { id: "ad_astra:tier_1_rocket" }
 			rewards: [{ id: "72E5BBFA5948DBF1", type: "item", item: { count: 1, id: "ad_astra:fuel_bucket" }, count: 3 }, { id: "51872D04B63915BF", type: "xp", xp: 100 }]
 		}
 		{
@@ -79,9 +80,9 @@
 			id: "275AEE41B867BB46"
 			x: 9.60d
 			y: 1.60d
-			icon: { id: "ad_astra:space_helmet" }
 			dependencies: ["5FA86DF1E91B058A"]
 			tasks: [{ id: "57AED4BCAE0691E1", type: "item", item: { count: 1, id: "ad_astra:space_helmet" }, count: 1L }, { id: "24C734F6B95768B8", type: "item", item: { count: 1, id: "ad_astra:space_suit" }, count: 1L }, { id: "11E7C7FE98B3DB0F", type: "item", item: { count: 1, id: "ad_astra:space_pants" }, count: 1L }, { id: "294F6C4B2F0BD6F0", type: "item", item: { count: 1, id: "ad_astra:space_boots" }, count: 1L }]
+			icon: { id: "ad_astra:space_helmet" }
 			rewards: [{ id: "733B75C6E2BADD38", type: "xp", xp: 50 }]
 		}
 		{
@@ -90,9 +91,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "ad_astra:moon_stone" }
 			dependencies: ["61995A653017795F", "275AEE41B867BB46"]
 			tasks: [{ id: "704F1F9962E67904", type: "dimension", dimension: "ad_astra:moon" }]
+			icon: { id: "ad_astra:moon_stone" }
 			rewards: [{ id: "60AAC019E3356816", type: "item", item: { count: 1, id: "ad_astra:cheese" }, count: 4 }, { id: "1A7EC773D20CF3C8", type: "xp", xp: 100 }]
 		}
 		{
@@ -100,9 +101,9 @@
 			x: 12.50d
 			y: 1.80d
 			optional: true
-			icon: { id: "ad_astra:moon_cobblestone" }
 			dependencies: ["202FF6DE372F29ED"]
 			tasks: [{ id: "56C67D0AE65BAEFF", type: "structure", structure: "ad_astra_more_structures:moon_tower_dungeon" }]
+			icon: { id: "ad_astra:moon_cobblestone" }
 			rewards: [{ id: "6C435310D79AA62E", type: "xp", xp: 50 }]
 		}
 		{
@@ -117,9 +118,9 @@
 			id: "786D871A08E13AB6"
 			x: 12.50d
 			y: -1.80d
-			icon: { id: "ad_astra:steel_plating" }
 			dependencies: ["76A6797B518052F0"]
 			tasks: [{ id: "70EDEA6B7AD02036", type: "dimension", dimension: "ad_astra:earth_orbit" }]
+			icon: { id: "ad_astra:steel_plating" }
 			rewards: [{ id: "251260372D7D5572", type: "xp", xp: 100 }]
 		}
 		{
@@ -137,9 +138,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "ad_astra:tier_2_rocket" }
 			dependencies: ["76A6797B518052F0"]
 			tasks: [{ id: "1E058E47BD69A54E", type: "item", item: { count: 1, id: "ad_astra:desh_engine" }, count: 1L }, { id: "4C41757652682A87", type: "item", item: { count: 1, id: "ad_astra:tier_2_rocket" }, count: 1L }]
+			icon: { id: "ad_astra:tier_2_rocket" }
 			rewards: [{ id: "166073317D665CF3", type: "item", item: { count: 1, id: "ad_astra:fuel_bucket" }, count: 3 }, { id: "16CA495351B5D91B", type: "xp", xp: 100 }]
 		}
 		{
@@ -147,9 +148,9 @@
 			x: 16.50d
 			y: -1.80d
 			optional: true
-			icon: { id: "minecraft:diamond_ore" }
 			dependencies: ["2ED5B96817604CA4"]
 			tasks: [{ id: "10BBEFCFA67282A5", type: "dimension", dimension: "pv_asteroid_belt:asteroid_belt" }]
+			icon: { id: "minecraft:diamond_ore" }
 			rewards: [{ id: "2FD8FED9EEB70F2B", type: "xp", xp: 50 }]
 		}
 		{
@@ -158,9 +159,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "ad_astra:mars_stone" }
 			dependencies: ["2ED5B96817604CA4"]
 			tasks: [{ id: "185244EED33D252F", type: "dimension", dimension: "ad_astra:mars" }]
+			icon: { id: "ad_astra:mars_stone" }
 			rewards: [{ id: "6AD62D5B3E970252", type: "xp", xp: 100 }]
 		}
 		{
@@ -175,9 +176,9 @@
 			id: "495C1DE537FEE680"
 			x: 20.50d
 			y: 1.80d
-			icon: { id: "ad_astra:netherite_space_suit" }
 			dependencies: ["5463E31477EB8CF4"]
 			tasks: [{ id: "7C6C2C111964F15E", type: "item", item: { count: 1, id: "ad_astra:netherite_space_helmet" }, count: 1L }, { id: "7E11C7C4EF471935", type: "item", item: { count: 1, id: "ad_astra:netherite_space_suit" }, count: 1L }, { id: "712E937C99B015B2", type: "item", item: { count: 1, id: "ad_astra:netherite_space_pants" }, count: 1L }, { id: "1C6A9E56C140A9F3", type: "item", item: { count: 1, id: "ad_astra:netherite_space_boots" }, count: 1L }]
+			icon: { id: "ad_astra:netherite_space_suit" }
 			rewards: [{ id: "14034F4563E82585", type: "xp", xp: 100 }]
 		}
 		{
@@ -186,9 +187,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "ad_astra:tier_3_rocket" }
 			dependencies: ["5463E31477EB8CF4", "6C770C56FC06607C"]
 			tasks: [{ id: "488AEF5B1BC89C55", type: "item", item: { count: 1, id: "ad_astra:ostrum_engine" }, count: 1L }, { id: "488CA344B5FAC06F", type: "item", item: { count: 1, id: "ad_astra:tier_3_rocket" }, count: 1L }]
+			icon: { id: "ad_astra:tier_3_rocket" }
 			rewards: [{ id: "12DA0DEEE73D20C7", type: "item", item: { count: 1, id: "ad_astra:fuel_bucket" }, count: 3 }, { id: "20C76DA592FC6B5A", type: "xp", xp: 100 }]
 		}
 		{
@@ -197,9 +198,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "ad_astra:venus_stone" }
 			dependencies: ["375CA08D9B37CD84", "495C1DE537FEE680"]
 			tasks: [{ id: "1DF8DAA6ABF9DE71", type: "dimension", dimension: "ad_astra:venus" }]
+			icon: { id: "ad_astra:venus_stone" }
 			rewards: [{ id: "2A69880214490F03", type: "xp", xp: 100 }]
 		}
 		{
@@ -207,9 +208,9 @@
 			x: 24.50d
 			y: -1.80d
 			optional: true
-			icon: { id: "ad_astra:mercury_stone" }
 			dependencies: ["497B9A4D7818B979"]
 			tasks: [{ id: "5A1B9E307C21CE01", type: "dimension", dimension: "ad_astra:mercury" }]
+			icon: { id: "ad_astra:mercury_stone" }
 			rewards: [{ id: "72361DF0A5C466C0", type: "xp", xp: 50 }]
 		}
 		{
@@ -226,9 +227,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "ad_astra:tier_4_rocket" }
 			dependencies: ["280024738A7659E1"]
 			tasks: [{ id: "647F520F73C9B80E", type: "item", item: { count: 1, id: "ad_astra:calorite_engine" }, count: 1L }, { id: "65AB71297B703B2A", type: "item", item: { count: 1, id: "ad_astra:tier_4_rocket" }, count: 1L }]
+			icon: { id: "ad_astra:tier_4_rocket" }
 			rewards: [{ id: "54C1BAF8BB0C7ACC", type: "item", item: { count: 1, id: "ad_astra:fuel_bucket" }, count: 3 }, { id: "2C5EC259D57B62F9", type: "xp", xp: 100 }]
 		}
 		{
@@ -246,9 +247,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "ad_astra:glacio_stone" }
 			dependencies: ["1044310F4EEDC234"]
 			tasks: [{ id: "50E1A7E9D5E59878", type: "dimension", dimension: "ad_astra:glacio" }]
+			icon: { id: "ad_astra:glacio_stone" }
 			rewards: [{ id: "3C658C28FA07B5F8", type: "xp_levels", xp_levels: 5 }, { id: "65627D8AC0C43820", type: "xp", xp: 100 }]
 		}
 	]

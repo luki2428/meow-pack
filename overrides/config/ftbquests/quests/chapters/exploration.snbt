@@ -1,7 +1,7 @@
 {
 	id: "5F84CCB7F8B9E5C4"
 	group: "6F8DDA68FC978434"
-	order_index: 41
+	order_index: 43
 	filename: "exploration"
 	icon: { id: "explorerscompass:explorerscompass" }
 	default_hide_dependency_lines: false
@@ -19,9 +19,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "minecraft:filled_map" }
 			dependencies: ["2B7008D5D604CE8F"]
 			tasks: [{ id: "226976FF12AAFEC0", type: "checkmark" }]
+			icon: { id: "minecraft:filled_map" }
 			rewards: [{ id: "77EE3BC415DF1762", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 32 }, { id: "4B926F26A9AB0433", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 8 }, { id: "17405F6157DA5D5D", type: "xp", xp: 25 }]
 		}
 		{
@@ -37,9 +37,9 @@
 			x: 4.00d
 			y: -3.00d
 			optional: true
-			icon: { id: "biomesoplenty:magic_log" }
 			dependencies: ["3FEDEB5A4245FA2A"]
 			tasks: [{ id: "7017CC24C5DC87A2", type: "biome", biome: "biomesoplenty:mystic_grove" }]
+			icon: { id: "biomesoplenty:magic_log" }
 			rewards: [{ id: "30E8FB571CD7EB85", type: "xp", xp: 50 }]
 		}
 		{
@@ -56,9 +56,9 @@
 			id: "55C057BFEDDBA6D3"
 			x: 2.00d
 			y: 1.50d
-			icon: { id: "minecraft:map" }
 			dependencies: ["41C703C3CA48413B"]
 			tasks: [{ id: "2DBDD13A3080B431", type: "checkmark" }]
+			icon: { id: "minecraft:map" }
 			rewards: [{ id: "3A24393FA5454FF4", type: "xp", xp: 25 }]
 		}
 		{
@@ -66,9 +66,9 @@
 			x: 2.00d
 			y: 3.00d
 			optional: true
-			icon: { id: "minecraft:skeleton_skull" }
 			dependencies: ["55C057BFEDDBA6D3"]
 			tasks: [{ id: "667A46CB9C1024EC", type: "checkmark" }]
+			icon: { id: "minecraft:skeleton_skull" }
 			rewards: [{ id: "3F5CD11EBE13DF3D", type: "xp", xp: 10 }]
 		}
 		{
@@ -92,18 +92,18 @@
 			id: "3F642850EBA852EE"
 			x: 4.00d
 			y: 0.00d
-			icon: { id: "minecraft:mossy_cobblestone" }
 			dependencies: ["6A7A1703E5236184"]
 			tasks: [{ id: "7DBFEA3C87397EEE", type: "structure", structure: "betterjungletemples:jungle_temple" }]
+			icon: { id: "minecraft:mossy_cobblestone" }
 			rewards: [{ id: "4A9370E3925E8250", type: "item", item: { count: 1, id: "minecraft:arrow" }, count: 16 }, { id: "3E8E169A1950E660", type: "xp", xp: 50 }]
 		}
 		{
 			id: "1007861B4197AF06"
 			x: 4.00d
 			y: 1.50d
-			icon: { id: "minecraft:emerald" }
 			dependencies: ["6A7A1703E5236184"]
 			tasks: [{ id: "66AD9CBFE3AB22A6", type: "structure", structure: "underground_villages:underground_village" }]
+			icon: { id: "minecraft:emerald" }
 			rewards: [{ id: "331C4E8FB1B5C543", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 4 }, { id: "5B82E90166D40F0E", type: "xp", xp: 50 }]
 		}
 		{
@@ -111,27 +111,27 @@
 			x: 6.00d
 			y: 1.50d
 			optional: true
-			icon: { id: "minecraft:mossy_stone_bricks" }
 			dependencies: ["1007861B4197AF06"]
 			tasks: [{ id: "1B6130A9FB057B2C", type: "checkmark" }]
+			icon: { id: "minecraft:mossy_stone_bricks" }
 			rewards: [{ id: "1072F75854BB0D0B", type: "item", item: { count: 1, id: "minecraft:cooked_porkchop" }, count: 4 }, { id: "4D9C66B6BC6A3FF0", type: "xp", xp: 25 }]
 		}
 		{
 			id: "17DC6F00689FF3E2"
 			x: 6.00d
 			y: 0.00d
-			icon: { id: "minecraft:spawner" }
 			dependencies: ["3F642850EBA852EE"]
 			tasks: [{ id: "549CFE7F6092908A", type: "structure", structure: "dungeoncrawl:dungeon" }]
+			icon: { id: "minecraft:spawner" }
 			rewards: [{ id: "26FBFD95E012868B", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "107D1AC755DB8DE8", type: "xp", xp: 75 }]
 		}
 		{
 			id: "192D2E400462677D"
 			x: 8.00d
 			y: 1.50d
-			icon: { id: "minecraft:crossbow" }
 			dependencies: ["17DC6F00689FF3E2"]
 			tasks: [{ id: "36F8AC85C65BFD4A", type: "structure", structure: "illagerwarship:warship" }]
+			icon: { id: "minecraft:crossbow" }
 			rewards: [{ id: "76D5F6EFCCF0A83B", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 6 }, { id: "167A576418EC3E74", type: "xp", xp: 75 }]
 		}
 		{
@@ -146,18 +146,18 @@
 			id: "291E437C0E7B9AE9"
 			x: 8.00d
 			y: 0.00d
-			icon: { id: "minecraft:trial_key" }
 			dependencies: ["17DC6F00689FF3E2"]
 			tasks: [{ id: "428B7BB09D92BDD4", type: "structure", structure: "minecraft:trial_chambers" }]
+			icon: { id: "minecraft:trial_key" }
 			rewards: [{ id: "493D35C9C1C3B453", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 8 }, { id: "403F939CD669FF72", type: "xp", xp: 75 }]
 		}
 		{
 			id: "275EA34CC871BA9B"
 			x: 10.00d
 			y: -1.50d
-			icon: { id: "minecraft:ender_eye" }
 			dependencies: ["291E437C0E7B9AE9"]
 			tasks: [{ id: "647249DFD255E07C", type: "structure", structure: "betterstrongholds:stronghold" }]
+			icon: { id: "minecraft:ender_eye" }
 			rewards: [{ id: "6E4B7A99BA2CB6FF", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 4 }, { id: "368C5D09D5C8A19A", type: "xp", xp: 75 }]
 		}
 		{
@@ -166,9 +166,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "minecraft:echo_shard" }
 			dependencies: ["291E437C0E7B9AE9"]
 			tasks: [{ id: "43F2D1D52657BD19", type: "structure", structure: "minecraft:ancient_city" }]
+			icon: { id: "minecraft:echo_shard" }
 			rewards: [{ id: "3794EC42589B41D2", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "29640206934A322E", type: "xp", xp: 100 }]
 		}
 		{
@@ -177,9 +177,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "cataclysm:flame_eye" }
 			dependencies: ["62B6A984FD5C8D1F"]
 			tasks: [{ id: "12A575696DDD5983", type: "checkmark" }]
+			icon: { id: "cataclysm:flame_eye" }
 			rewards: [{ id: "2D949635E807EE92", type: "xp", xp: 25 }]
 		}
 	]

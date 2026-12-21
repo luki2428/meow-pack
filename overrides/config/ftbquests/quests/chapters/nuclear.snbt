@@ -1,7 +1,7 @@
 {
 	id: "27E034A55B11E324"
 	group: "79124BE20F43D124"
-	order_index: 26
+	order_index: 27
 	filename: "nuclear"
 	icon: { id: "mekanismgenerators:fission_reactor_casing" }
 	default_hide_dependency_lines: false
@@ -20,7 +20,8 @@
 			shape: "hexagon"
 			size: 1.30d
 			dependencies: ["4E59EBEBF833162D"]
-			tasks: [{ id: "159F24B5C976AA0F", type: "item", item: { count: 1, id: "mekanism:ingot_uranium" }, count: 16L }]
+			tasks: [{ id: "159F24B5C976AA0F", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:ingots/uranium)" } }, count: 16L }]
+			icon: { id: "mekanism:ingot_uranium" }
 			rewards: [{ id: "6FE3B08574619345", type: "xp", xp: 50 }]
 		}
 		{
@@ -43,9 +44,9 @@
 			id: "366E16DE9B2A6E54"
 			x: 5.00d
 			y: -3.20d
-			icon: { id: "mekanism:uranium_hexafluoride_bucket" }
 			dependencies: ["28B8196F6FB46303", "2C527DDE5CD80909", "24003E89E45F3546"]
 			tasks: [{ id: "312C01558B3E6B9B", type: "checkmark" }]
+			icon: { id: "mekanism:uranium_hexafluoride_bucket" }
 			rewards: [{ id: "505D6A00DD272A9D", type: "xp", xp: 50 }]
 		}
 		{
@@ -68,9 +69,9 @@
 			id: "26C754FA31C5A847"
 			x: 5.00d
 			y: 0.80d
-			icon: { id: "mekanism:hazmat_mask" }
 			dependencies: ["4E59EBEBF833162D"]
 			tasks: [{ id: "79BFCD6D86FD70FF", type: "item", item: { count: 1, id: "mekanism:hazmat_mask" }, count: 1L }, { id: "250DCD5D1791F511", type: "item", item: { count: 1, id: "mekanism:hazmat_gown" }, count: 1L }, { id: "4FB4CE910118BF0B", type: "item", item: { count: 1, id: "mekanism:hazmat_pants" }, count: 1L }, { id: "725BA6CA9BC27F00", type: "item", item: { count: 1, id: "mekanism:hazmat_boots" }, count: 1L }, { id: "4419C7DB53D56F3B", type: "item", item: { count: 1, id: "mekanism:geiger_counter" }, count: 1L }]
+			icon: { id: "mekanism:hazmat_mask" }
 			rewards: [{ id: "5D414AFD6CB5CAE4", type: "xp", xp: 50 }]
 		}
 		{
@@ -79,18 +80,18 @@
 			y: -1.60d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "mekanismgenerators:fission_fuel_assembly" }
 			dependencies: ["692CA5E875554128", "49E6220334881724", "26C754FA31C5A847"]
 			tasks: [{ id: "3D67E6AF50054FD0", type: "item", item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }, count: 1L }, { id: "75C679DAE0EC7C7A", type: "item", item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }, count: 1L }, { id: "7B2913B8482C9DC1", type: "item", item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }, count: 3L }]
+			icon: { id: "mekanismgenerators:fission_fuel_assembly" }
 			rewards: [{ id: "24DCCF86D04F0383", type: "xp", xp: 100 }]
 		}
 		{
 			id: "2EBFFFBEE0C330A2"
 			x: 12.50d
 			y: -0.20d
-			icon: { id: "mekanismgenerators:turbine_rotor" }
 			dependencies: ["30712C0BF99C8929"]
 			tasks: [{ id: "4F0904F1A69C0D6A", type: "item", item: { count: 1, id: "mekanismgenerators:turbine_rotor" }, count: 2L }, { id: "6323A122FA23F692", type: "item", item: { count: 1, id: "mekanismgenerators:turbine_blade" }, count: 4L }, { id: "6954CC041A8F5D4C", type: "item", item: { count: 1, id: "mekanismgenerators:rotational_complex" }, count: 1L }, { id: "2E46F12133139EBD", type: "item", item: { count: 1, id: "mekanismgenerators:electromagnetic_coil" }, count: 2L }]
+			icon: { id: "mekanismgenerators:turbine_rotor" }
 			rewards: [{ id: "30CD46DB4FEE8ACD", type: "xp", xp: 100 }]
 		}
 		{
@@ -135,7 +136,8 @@
 			shape: "hexagon"
 			size: 1.30d
 			dependencies: ["4E59EBEBF833162D"]
-			tasks: [{ id: "5EB5D59A9F3F0C03", type: "item", item: { count: 1, id: "bigreactors:yellorium_ingot" }, count: 16L }]
+			tasks: [{ id: "5EB5D59A9F3F0C03", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:ingots/uranium)" } }, count: 16L }]
+			icon: { id: "bigreactors:yellorium_ingot" }
 			rewards: [{ id: "1BB3B36B517608B4", type: "xp", xp: 50 }]
 		}
 		{
@@ -152,9 +154,9 @@
 			y: 3.40d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "bigreactors:basic_reactorcontroller" }
 			dependencies: ["20A5AB26782A30FB", "1232F713F1AF31D7"]
 			tasks: [{ id: "415A76BB84865845", type: "item", item: { count: 1, id: "bigreactors:basic_reactorcontroller" }, count: 1L }, { id: "3DF0BD224759A4BF", type: "item", item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }, count: 3L }, { id: "11BB06D0BEBC031B", type: "item", item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }, count: 1L }, { id: "79806807B7F4315A", type: "item", item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_passive" }, count: 1L }, { id: "57ECDAD32B846D22", type: "item", item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }, count: 1L }]
+			icon: { id: "bigreactors:basic_reactorcontroller" }
 			rewards: [{ id: "57F77332CB0A72D8", type: "xp", xp: 100 }]
 		}
 		{
@@ -169,9 +171,9 @@
 			id: "1249E5FB391B2DC6"
 			x: 7.50d
 			y: 3.40d
-			icon: { id: "bigreactors:reprocessorcontroller" }
 			dependencies: ["11010E98B3C09C51"]
 			tasks: [{ id: "64F430930C028B98", type: "item", item: { count: 1, id: "bigreactors:reprocessorcontroller" }, count: 1L }, { id: "316796C80E9425A5", type: "item", item: { count: 1, id: "bigreactors:reprocessorwasteinjector" }, count: 1L }, { id: "2B8F3008505C88DD", type: "item", item: { count: 1, id: "bigreactors:reprocessorfluidinjector" }, count: 1L }, { id: "1C1AF8312F1B581B", type: "item", item: { count: 1, id: "bigreactors:reprocessoroutputport" }, count: 1L }, { id: "2A92358A3046E2AF", type: "item", item: { count: 1, id: "bigreactors:reprocessorpowerport" }, count: 1L }, { id: "25220F6F3612F1D2", type: "item", item: { count: 1, id: "bigreactors:reprocessorcollector" }, count: 1L }]
+			icon: { id: "bigreactors:reprocessorcontroller" }
 			rewards: [{ id: "455C993B05746E2B", type: "xp", xp: 50 }]
 		}
 		{
@@ -181,7 +183,8 @@
 			shape: "hexagon"
 			size: 1.50d
 			dependencies: ["1249E5FB391B2DC6"]
-			tasks: [{ id: "284E1FFAE276A1EB", type: "item", item: { count: 1, id: "bigreactors:blutonium_ingot" }, count: 4L }]
+			tasks: [{ id: "284E1FFAE276A1EB", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:ingots/plutonium)" } }, count: 4L }]
+			icon: { id: "bigreactors:blutonium_ingot" }
 			rewards: [{ id: "2AE49C20DCBE2F56", type: "xp", xp: 100 }]
 		}
 		{
@@ -198,9 +201,9 @@
 			x: 7.50d
 			y: 5.00d
 			optional: true
-			icon: { id: "bigreactors:basic_turbinecontroller" }
 			dependencies: ["11010E98B3C09C51"]
 			tasks: [{ id: "5AA13BBEB284A04E", type: "item", item: { count: 1, id: "bigreactors:basic_turbinecontroller" }, count: 1L }, { id: "5D02A418FE020E43", type: "item", item: { count: 1, id: "bigreactors:basic_turbinerotorbearing" }, count: 1L }, { id: "471AB6E3E2EF8987", type: "item", item: { count: 1, id: "bigreactors:basic_turbinerotorshaft" }, count: 4L }, { id: "7FDFB2FC6039CFDD", type: "item", item: { count: 1, id: "bigreactors:basic_turbinerotorblade" }, count: 8L }]
+			icon: { id: "bigreactors:basic_turbinecontroller" }
 			rewards: [{ id: "2F3AACBEE19D3A11", type: "xp", xp: 50 }]
 		}
 		{
@@ -208,9 +211,9 @@
 			x: 12.50d
 			y: 5.00d
 			optional: true
-			icon: { id: "powah:reactor_starter" }
 			dependencies: ["79E0867958B727FE"]
 			tasks: [{ id: "7725B20EC61B052A", type: "item", item: { count: 1, id: "powah:uraninite" }, count: 16L }, { id: "295C080DBD89BC6B", type: "item", item: { count: 1, id: "powah:reactor_starter" }, count: 36L }]
+			icon: { id: "powah:reactor_starter" }
 			rewards: [{ id: "2D001AFD44B5C90F", type: "xp", xp: 50 }]
 		}
 	]

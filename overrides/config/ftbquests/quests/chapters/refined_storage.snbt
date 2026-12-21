@@ -1,7 +1,7 @@
 {
 	id: "4C6E436D832CC943"
 	group: "1BA6F5E98B7D5A75"
-	order_index: 22
+	order_index: 23
 	filename: "refined_storage"
 	icon: { id: "refinedstorage:controller" }
 	default_hide_dependency_lines: false
@@ -35,9 +35,9 @@
 			id: "2D2370DC5548BDA7"
 			x: 2.00d
 			y: 1.30d
-			icon: { id: "refinedstorage:advanced_processor" }
 			dependencies: ["13605C1D5CA7D264"]
 			tasks: [{ id: "6A9B3D7E489146EA", type: "item", item: { count: 1, id: "refinedstorage:basic_processor" }, count: 4L }, { id: "7394CD175AE619F5", type: "item", item: { count: 1, id: "refinedstorage:improved_processor" }, count: 4L }, { id: "574C86F67ED86AEE", type: "item", item: { count: 1, id: "refinedstorage:advanced_processor" }, count: 4L }]
+			icon: { id: "refinedstorage:advanced_processor" }
 			rewards: [{ id: "502E6CE4769D69F1", type: "item", item: { count: 1, id: "minecraft:slime_ball" }, count: 8 }, { id: "5B563B434FEC3D07", type: "xp", xp: 50 }]
 		}
 		{
@@ -55,9 +55,9 @@
 			x: 4.50d
 			y: 2.40d
 			optional: true
-			icon: { id: "refinedstorage:security_manager" }
 			dependencies: ["45437A1753A85AB4"]
 			tasks: [{ id: "59B400A82FB39B55", type: "item", item: { count: 1, id: "refinedstorage:security_manager" }, count: 1L }, { id: "652C75BFE4C8B4D6", type: "item", item: { count: 1, id: "refinedstorage:security_card" }, count: 1L }]
+			icon: { id: "refinedstorage:security_manager" }
 			rewards: [{ id: "3BC76D2B80A65297", type: "xp", xp: 25 }]
 		}
 		{
@@ -98,27 +98,27 @@
 			x: 12.50d
 			y: -1.30d
 			optional: true
-			icon: { id: "refinedtypes:64k_energy_storage_disk" }
 			dependencies: ["245157C85ECE285B"]
 			tasks: [{ id: "4844D0B700F5B289", type: "item", item: { count: 1, id: "refinedtypes:64k_energy_storage_disk" }, count: 1L }, { id: "1E876CCFA65B6865", type: "item", item: { count: 1, id: "refinedtypes:network_energizer" }, count: 1L }]
+			icon: { id: "refinedtypes:64k_energy_storage_disk" }
 			rewards: [{ id: "459147E0B08770E0", type: "xp", xp: 50 }]
 		}
 		{
 			id: "3072E9974DC32AC6"
 			x: 8.50d
 			y: 1.30d
-			icon: { id: "refinedstorage:crafting_grid" }
 			dependencies: ["771A9497147EDBD9"]
 			tasks: [{ id: "782D5F3E5BACD887", type: "item", item: { count: 1, id: "refinedstorage:grid" }, count: 1L }, { id: "5104DD39C85F1E69", type: "item", item: { count: 1, id: "refinedstorage:crafting_grid" }, count: 1L }]
+			icon: { id: "refinedstorage:crafting_grid" }
 			rewards: [{ id: "6D428889D99C40C5", type: "xp", xp: 50 }]
 		}
 		{
 			id: "525D382C6DD3B9F4"
 			x: 8.50d
 			y: 2.80d
-			icon: { id: "refinedstorage:external_storage" }
 			dependencies: ["3072E9974DC32AC6"]
 			tasks: [{ id: "3471C95AB335D3F9", type: "item", item: { count: 1, id: "refinedstorage:importer" }, count: 1L }, { id: "486A9ACB1CE560F5", type: "item", item: { count: 1, id: "refinedstorage:exporter" }, count: 1L }, { id: "29128B623179CEA5", type: "item", item: { count: 1, id: "refinedstorage:external_storage" }, count: 1L }]
+			icon: { id: "refinedstorage:external_storage" }
 			rewards: [{ id: "468DCBE432C2C870", type: "item", item: { count: 1, id: "refinedstorage:speed_upgrade" }, count: 1 }, { id: "21A938B4F7FBE741", type: "xp", xp: 50 }]
 		}
 		{
@@ -126,18 +126,18 @@
 			x: 10.50d
 			y: 4.20d
 			optional: true
-			icon: { id: "refinedstorage:constructor" }
 			dependencies: ["525D382C6DD3B9F4"]
 			tasks: [{ id: "46E54E463C4EBCFC", type: "item", item: { count: 1, id: "refinedstorage:constructor" }, count: 1L }, { id: "36AC881ADCC1E33C", type: "item", item: { count: 1, id: "refinedstorage:destructor" }, count: 1L }]
+			icon: { id: "refinedstorage:constructor" }
 			rewards: [{ id: "1BF36847EC366A5B", type: "xp", xp: 25 }]
 		}
 		{
 			id: "264D8F020D7E3FF8"
 			x: 10.50d
 			y: 1.30d
-			icon: { id: "refinedstorage:pattern_grid" }
 			dependencies: ["3072E9974DC32AC6"]
 			tasks: [{ id: "1F982C3FE760A2B4", type: "item", item: { count: 1, id: "refinedstorage:pattern_grid" }, count: 1L }, { id: "34154A5D52A9DC6F", type: "item", item: { count: 1, id: "refinedstorage:pattern" }, count: 8L }]
+			icon: { id: "refinedstorage:pattern_grid" }
 			rewards: [{ id: "718B62376AA4C98C", type: "item", item: { count: 1, id: "refinedstorage:pattern" }, count: 8 }, { id: "3416E348B20AF4A3", type: "xp", xp: 50 }]
 		}
 		{
@@ -153,18 +153,18 @@
 			x: 14.50d
 			y: 1.30d
 			optional: true
-			icon: { id: "refinedstorage:autocrafting_monitor" }
 			dependencies: ["516F24E6F69FD31A"]
 			tasks: [{ id: "668CF779EA8F442E", type: "item", item: { count: 1, id: "refinedstorage:autocrafter_manager" }, count: 1L }, { id: "53DA7EEF264CC92F", type: "item", item: { count: 1, id: "refinedstorage:autocrafting_monitor" }, count: 1L }]
+			icon: { id: "refinedstorage:autocrafting_monitor" }
 			rewards: [{ id: "1707164F9100F898", type: "xp", xp: 25 }]
 		}
 		{
 			id: "1FFD728C7AE192A5"
 			x: 10.50d
 			y: 2.80d
-			icon: { id: "refinedstorage:wireless_grid" }
 			dependencies: ["3072E9974DC32AC6"]
 			tasks: [{ id: "1AD21133DBB9D6FD", type: "item", item: { count: 1, id: "refinedstorage:wireless_transmitter" }, count: 1L }, { id: "22D3325DB45C0919", type: "item", item: { count: 1, id: "refinedstorage:wireless_grid" }, count: 1L }]
+			icon: { id: "refinedstorage:wireless_grid" }
 			rewards: [{ id: "74E8DE902D5F98AD", type: "xp", xp: 50 }]
 		}
 		{

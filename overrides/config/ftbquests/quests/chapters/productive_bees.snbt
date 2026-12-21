@@ -1,7 +1,7 @@
 {
 	id: "6E7D1F8CBA13181E"
 	group: "2CD8268861E0B958"
-	order_index: 38
+	order_index: 39
 	filename: "productive_bees"
 	icon: { id: "productivebees:centrifuge" }
 	default_hide_dependency_lines: false
@@ -80,9 +80,9 @@
 			id: "79A80A85AD31108F"
 			x: 6.00d
 			y: -1.60d
-			icon: { id: "minecraft:dandelion" }
 			dependencies: ["47F2EBB772538C85", "6B1D8498A5D4080C"]
 			tasks: [{ id: "56723CE4DD580581", type: "checkmark" }]
+			icon: { id: "minecraft:dandelion" }
 			rewards: [{ id: "5A7867C7FECEC348", type: "item", item: { count: 1, id: "minecraft:honey_bottle" }, count: 4 }, { id: "50F8C22D77FD6983", type: "xp", xp: 50 }]
 		}
 		{
@@ -134,9 +134,9 @@
 			x: 10.00d
 			y: -1.60d
 			optional: true
-			icon: { id: "mysticalagriculture:inferium_essence" }
 			dependencies: ["711BB781724C7FA7"]
 			tasks: [{ id: "6F0D0ADFB114A93B", type: "checkmark" }]
+			icon: { id: "mysticalagriculture:inferium_essence" }
 			rewards: [{ id: "12AD55D6D3EA9CDE", type: "xp", xp: 50 }]
 		}
 		{

@@ -1,7 +1,7 @@
 {
 	id: "288AA7F7B19FBA27"
 	group: "2CD8268861E0B958"
-	order_index: 33
+	order_index: 34
 	filename: "arcane"
 	icon: { id: "kubejs:arcane_mechanism" }
 	default_hide_dependency_lines: false
@@ -19,9 +19,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "ars_nouveau:source_gem" }
 			dependencies: ["27DFAA1C45847DAB"]
 			tasks: [{ id: "46151A8EFC372A56", type: "checkmark" }]
+			icon: { id: "ars_nouveau:source_gem" }
 			rewards: [{ id: "18CCC49CB09A4C25", type: "xp", xp: 25 }]
 		}
 		{
@@ -38,9 +38,9 @@
 			id: "4C95EC8E7318BBEA"
 			x: 4.80d
 			y: -3.10d
-			icon: { id: "enderstorage:ender_chest" }
 			dependencies: ["1671340A5ACA245D"]
 			tasks: [{ id: "5039C37E886C686E", type: "item", item: { count: 1, id: "enderstorage:ender_chest" }, count: 1L }, { id: "724D8C6EC2034FB6", type: "item", item: { count: 1, id: "enderstorage:ender_tank" }, count: 1L }]
+			icon: { id: "enderstorage:ender_chest" }
 			rewards: [{ id: "36A04A771BC7C0AD", type: "item", item: { count: 1, id: "minecraft:blaze_rod" }, count: 4 }, { id: "2A2F95415F22018B", type: "xp", xp: 50 }]
 		}
 		{
@@ -89,9 +89,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "kubejs:meow_star" }
 			dependencies: ["1671340A5ACA245D"]
 			tasks: [{ id: "23D19947F79DD9E8", type: "checkmark" }]
+			icon: { id: "kubejs:meow_star" }
 			rewards: [{ id: "2311D1008D19CF6F", type: "xp", xp: 50 }]
 		}
 	]

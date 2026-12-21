@@ -1,7 +1,7 @@
 {
 	id: "6040B4B0632254C0"
 	group: "5EB5D9AB5BA7941E"
-	order_index: 32
+	order_index: 33
 	filename: "finale"
 	icon: { id: "kubejs:meow_star" }
 	default_hide_dependency_lines: false
@@ -18,18 +18,18 @@
 			y: -3.40d
 			shape: "hexagon"
 			size: 1.60d
-			icon: { id: "kubejs:meow_star" }
 			dependencies: ["6C770C56FC06607C"]
 			tasks: [{ id: "42331779AE11F0ED", type: "checkmark" }]
+			icon: { id: "kubejs:meow_star" }
 			rewards: [{ id: "6903E844FDF8055B", type: "xp", xp: 100 }]
 		}
 		{
 			id: "34D64B15C343D54B"
 			x: 4.40d
 			y: 0.94d
-			icon: { id: "kubejs:fusion_mechanism" }
 			dependencies: ["6C770C56FC06607C", "1671340A5ACA245D"]
 			tasks: [{ id: "669DEDD58C791D86", type: "item", item: { count: 1, id: "kubejs:fusion_mechanism" }, count: 2L }, { id: "6E4EB618D8015925", type: "item", item: { count: 1, id: "kubejs:arcane_mechanism" }, count: 2L }]
+			icon: { id: "kubejs:fusion_mechanism" }
 			rewards: [{ id: "7BBC8D1A5874ACD0", type: "xp", xp: 100 }]
 		}
 		{
@@ -140,9 +140,9 @@
 			id: "214469CBDCA0639C"
 			x: 4.40d
 			y: -0.94d
-			icon: { id: "draconicevolution:wyvern_crafting_injector" }
 			dependencies: ["20DB10E3AB250887"]
 			tasks: [{ id: "3FA642386C3CD905", type: "item", item: { count: 1, id: "draconicevolution:crafting_core" }, count: 1L }, { id: "7CA5B0D70280AD6F", type: "item", item: { count: 1, id: "draconicevolution:wyvern_crafting_injector" }, count: 16L }]
+			icon: { id: "draconicevolution:wyvern_crafting_injector" }
 			rewards: [{ id: "104B652962B8E205", type: "xp", xp: 100 }]
 		}
 		{
@@ -161,9 +161,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.80d
-			icon: { id: "minecraft:firework_rocket" }
 			dependencies: ["4003263F360851EF"]
 			tasks: [{ id: "69B348BD54D9E8B6", type: "checkmark" }]
+			icon: { id: "minecraft:firework_rocket" }
 			rewards: [{ id: "1665E80108B38374", type: "xp_levels", xp_levels: 10 }, { id: "4B689D4AC654A091", type: "item", item: { count: 1, id: "minecraft:firework_rocket" }, count: 64 }]
 		}
 	]

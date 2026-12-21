@@ -1,7 +1,7 @@
 {
 	id: "2855226966217282"
 	group: "1BA6F5E98B7D5A75"
-	order_index: 23
+	order_index: 24
 	filename: "mekanism_advanced"
 	icon: { id: "mekanism:ultimate_control_circuit" }
 	default_hide_dependency_lines: false
@@ -27,9 +27,9 @@
 			id: "316446981B3696E6"
 			x: 2.50d
 			y: 0.00d
-			icon: { id: "mekanism:ingot_refined_obsidian" }
 			dependencies: ["2B2678C9D65D1984"]
 			tasks: [{ id: "3D899D48C8B79F25", type: "item", item: { count: 1, id: "mekanism:osmium_compressor" }, count: 1L }, { id: "70014DEBCB2E22A0", type: "item", item: { count: 1, id: "mekanism:ingot_refined_obsidian" }, count: 8L }]
+			icon: { id: "mekanism:ingot_refined_obsidian" }
 			rewards: [{ id: "7E2027A933E2E339", type: "item", item: { count: 1, id: "mekanism:ingot_osmium" }, count: 8 }, { id: "2069849C881E5573", type: "xp", xp: 50 }]
 		}
 		{
@@ -92,9 +92,9 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "mekanism:qio_drive_array" }
 			dependencies: ["117CA5F85DFFFD0F", "48F19E2274831A0B"]
 			tasks: [{ id: "2FBFC69F27D66474", type: "item", item: { count: 1, id: "mekanism:qio_drive_array" }, count: 1L }, { id: "647F5F16E7B9C18E", type: "item", item: { count: 1, id: "mekanism:qio_drive_base" }, count: 1L }, { id: "63718F59546D8573", type: "item", item: { count: 1, id: "mekanism:qio_dashboard" }, count: 1L }]
+			icon: { id: "mekanism:qio_drive_array" }
 			rewards: [{ id: "121FAF1C19000FF9", type: "xp", xp: 100 }]
 		}
 		{
@@ -102,18 +102,18 @@
 			x: 12.50d
 			y: 0.00d
 			optional: true
-			icon: { id: "mekanism:qio_importer" }
 			dependencies: ["119B92B0FE32ADCF"]
 			tasks: [{ id: "1E2F4A3F8C5F5770", type: "item", item: { count: 1, id: "mekanism:qio_importer" }, count: 1L }, { id: "3A77CD4AF8E678B4", type: "item", item: { count: 1, id: "mekanism:qio_exporter" }, count: 1L }]
+			icon: { id: "mekanism:qio_importer" }
 			rewards: [{ id: "1B715A1C132B13CD", type: "xp", xp: 50 }]
 		}
 		{
 			id: "49FBD803A08377ED"
 			x: 10.00d
 			y: 1.80d
-			icon: { id: "mekanism:teleporter" }
 			dependencies: ["48F19E2274831A0B"]
 			tasks: [{ id: "2DA44B678B72EA56", type: "item", item: { count: 1, id: "mekanism:teleporter" }, count: 1L }, { id: "68EA650D6D0EE2EF", type: "item", item: { count: 1, id: "mekanism:teleporter_frame" }, count: 9L }]
+			icon: { id: "mekanism:teleporter" }
 			rewards: [{ id: "6E024A363DE03DD8", type: "xp", xp: 100 }]
 		}
 		{

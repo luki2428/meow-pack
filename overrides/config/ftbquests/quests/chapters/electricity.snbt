@@ -25,7 +25,8 @@
 			x: 2.00d
 			y: -1.20d
 			dependencies: ["629D9A06BD679930"]
-			tasks: [{ id: "15616852620F6EBB", type: "item", item: { count: 1, id: "createaddition:copper_wire" }, count: 16L }]
+			tasks: [{ id: "15616852620F6EBB", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(c:wires/copper)" } }, count: 16L }]
+			icon: { id: "createaddition:copper_wire" }
 			rewards: [{ id: "4DCD24CC9866966F", type: "xp", xp: 25 }]
 		}
 		{
@@ -76,9 +77,9 @@
 			id: "1F0739ED39BB4472"
 			x: 9.50d
 			y: -1.00d
-			icon: { id: "createaddition:large_connector" }
 			dependencies: ["76C2828BC9D10AEC"]
 			tasks: [{ id: "5866B9A98AABF992", type: "item", item: { count: 1, id: "createaddition:connector" }, count: 4L }, { id: "51229C7F50856B52", type: "item", item: { count: 1, id: "createaddition:large_connector" }, count: 2L }]
+			icon: { id: "createaddition:large_connector" }
 			rewards: [{ id: "67579B19A5391916", type: "item", item: { count: 1, id: "createaddition:copper_spool" }, count: 2 }, { id: "6537C679BC65B7D2", type: "xp", xp: 25 }]
 		}
 		{
@@ -139,9 +140,9 @@
 			y: 2.80d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "mekanism:metallurgic_infuser" }
 			dependencies: ["4D19A9ECF1A7B1F4"]
 			tasks: [{ id: "2D5456A5A68E4FF6", type: "checkmark" }]
+			icon: { id: "mekanism:metallurgic_infuser" }
 			rewards: [{ id: "18B65376FEE7C32B", type: "xp", xp: 50 }]
 		}
 	]

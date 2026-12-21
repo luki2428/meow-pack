@@ -1,7 +1,7 @@
 {
 	id: "1DCA4F66A9C2A042"
 	group: "1BA6F5E98B7D5A75"
-	order_index: 24
+	order_index: 25
 	filename: "automation"
 	icon: { id: "hostilenetworks:sim_chamber" }
 	default_hide_dependency_lines: false
@@ -20,18 +20,18 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			icon: { id: "mob_grinding_utils:saw" }
 			dependencies: ["4E59EBEBF833162D"]
 			tasks: [{ id: "247E61F4CD9F8B42", type: "checkmark" }]
+			icon: { id: "mob_grinding_utils:saw" }
 			rewards: [{ id: "4F34169560408EE2", type: "xp", xp: 25 }]
 		}
 		{
 			id: "14A2A816CBCC508F"
 			x: 2.00d
 			y: -1.60d
-			icon: { id: "hostilenetworks:deep_learner" }
 			dependencies: ["1292C324857CB37B"]
 			tasks: [{ id: "2D9A74D8E146B7BA", type: "item", item: { count: 1, id: "hostilenetworks:deep_learner" }, count: 1L }, { id: "5F2303479616D13B", type: "item", item: { count: 1, id: "hostilenetworks:blank_data_model" }, count: 4L }]
+			icon: { id: "hostilenetworks:deep_learner" }
 			rewards: [{ id: "43E4B83F091D2FA1", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 16 }, { id: "2D1920E7DA200E1D", type: "xp", xp: 50 }]
 		}
 		{
@@ -40,9 +40,9 @@
 			y: -1.60d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "hostilenetworks:sim_chamber" }
 			dependencies: ["14A2A816CBCC508F"]
 			tasks: [{ id: "229C5636FC23A7B7", type: "item", item: { count: 1, id: "hostilenetworks:sim_chamber" }, count: 1L }, { id: "4A471C8D15A6F1E2", type: "item", item: { count: 1, id: "hostilenetworks:prediction_matrix" }, count: 16L }]
+			icon: { id: "hostilenetworks:sim_chamber" }
 			rewards: [{ id: "44D0E64296C5935A", type: "item", item: { count: 1, id: "hostilenetworks:prediction_matrix" }, count: 8 }, { id: "163B28836FA602BD", type: "xp", xp: 75 }]
 		}
 		{
@@ -82,9 +82,9 @@
 			id: "44015F100666BBF2"
 			x: 6.00d
 			y: 0.00d
-			icon: { id: "mob_grinding_utils:absorption_hopper" }
 			dependencies: ["70DF57F84051ED27"]
 			tasks: [{ id: "65A03645351F66EC", type: "item", item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }, count: 1L }, { id: "79AAC7FE44AB3161", type: "item", item: { count: 1, id: "mob_grinding_utils:tank" }, count: 1L }]
+			icon: { id: "mob_grinding_utils:absorption_hopper" }
 			rewards: [{ id: "62B9F41EC6D5F5B6", type: "xp", xp: 50 }]
 		}
 		{
@@ -92,9 +92,9 @@
 			x: 8.00d
 			y: 0.00d
 			optional: true
-			icon: { id: "mob_grinding_utils:entity_spawner" }
 			dependencies: ["44015F100666BBF2"]
 			tasks: [{ id: "21ADF935EEF6D746", type: "item", item: { count: 1, id: "mob_grinding_utils:entity_spawner" }, count: 1L }, { id: "46E1AE476ED40DAD", type: "item", item: { count: 1, id: "mob_grinding_utils:gm_chicken_feed" }, count: 1L }]
+			icon: { id: "mob_grinding_utils:entity_spawner" }
 			rewards: [{ id: "393AF2ABB9C72D98", type: "xp", xp: 50 }]
 		}
 		{
@@ -118,9 +118,9 @@
 			x: 6.00d
 			y: 1.60d
 			optional: true
-			icon: { id: "pylons:infusion_pylon" }
 			dependencies: ["1B1BDD0BC5C93ED8"]
 			tasks: [{ id: "685BF0E012FA209E", type: "item", item: { count: 1, id: "pylons:harvester_pylon" }, count: 1L }, { id: "11B08AE7E68B3B1D", type: "item", item: { count: 1, id: "pylons:infusion_pylon" }, count: 1L }]
+			icon: { id: "pylons:infusion_pylon" }
 			rewards: [{ id: "278742E838458F56", type: "xp", xp: 25 }]
 		}
 		{
@@ -135,18 +135,18 @@
 			id: "1D3D6777A5BD61D3"
 			x: 4.00d
 			y: 3.20d
-			icon: { id: "easy_villagers:breeder" }
 			dependencies: ["6A129B62603C9F46"]
 			tasks: [{ id: "1ED2ADDB5FF64C2E", type: "item", item: { count: 1, id: "easy_villagers:breeder" }, count: 1L }, { id: "13037BC799E5E6CB", type: "item", item: { count: 1, id: "easy_villagers:farmer" }, count: 1L }]
+			icon: { id: "easy_villagers:breeder" }
 			rewards: [{ id: "2CD02DECBAAF1B49", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 16 }, { id: "469B0A080D5663AE", type: "xp", xp: 25 }]
 		}
 		{
 			id: "4526E143157F1F2D"
 			x: 6.00d
 			y: 3.20d
-			icon: { id: "easy_villagers:iron_farm" }
 			dependencies: ["1D3D6777A5BD61D3"]
 			tasks: [{ id: "4F8F2AA2782C5CDB", type: "item", item: { count: 1, id: "easy_villagers:iron_farm" }, count: 1L }, { id: "2E2CDBE1C8F06EFF", type: "item", item: { count: 1, id: "easy_villagers:auto_trader" }, count: 1L }]
+			icon: { id: "easy_villagers:iron_farm" }
 			rewards: [{ id: "4DBC7E77DA5721A6", type: "xp", xp: 50 }]
 		}
 		{
@@ -155,18 +155,18 @@
 			y: 4.80d
 			shape: "hexagon"
 			size: 1.30d
-			icon: { id: "fluxnetworks:flux_core" }
 			dependencies: ["1671340A5ACA245D"]
 			tasks: [{ id: "4D20048878D5008C", type: "item", item: { count: 1, id: "fluxnetworks:flux_dust" }, count: 16L }, { id: "28FB1B45FCEB931C", type: "item", item: { count: 1, id: "fluxnetworks:flux_core" }, count: 4L }]
+			icon: { id: "fluxnetworks:flux_core" }
 			rewards: [{ id: "6DEE4DC504CC331E", type: "item", item: { count: 1, id: "minecraft:obsidian" }, count: 8 }, { id: "35984CDFDDAAD686", type: "xp", xp: 75 }]
 		}
 		{
 			id: "79C5DC20739B4CA7"
 			x: 2.00d
 			y: 4.80d
-			icon: { id: "fluxnetworks:flux_plug" }
 			dependencies: ["7F7FE4BACD9D7FDE"]
 			tasks: [{ id: "2DA8C6FEA221A81F", type: "item", item: { count: 1, id: "fluxnetworks:flux_plug" }, count: 1L }, { id: "6DADAB5CE97E972C", type: "item", item: { count: 1, id: "fluxnetworks:flux_point" }, count: 2L }]
+			icon: { id: "fluxnetworks:flux_plug" }
 			rewards: [{ id: "3AE605540F6F16E7", type: "xp", xp: 50 }]
 		}
 		{
