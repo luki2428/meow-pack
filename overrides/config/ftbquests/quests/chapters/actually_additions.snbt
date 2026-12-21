@@ -1,0 +1,203 @@
+{
+	id: "26B7B934629FB04B"
+	group: "3EC4F57E1C5A360B"
+	order_index: 11
+	filename: "actually_additions"
+	icon: { id: "actuallyadditions:atomic_reconstructor" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "7399AAA0BC5D3282", image: "meowsmp:textures/quests/banner_age3.png", x: 8.00d, y: -4.40d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "1BCA27FDA7FB6F73", image: "actuallyadditions:item/restonia_crystal", x: 4.00d, y: -2.80d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "44CA555D1449CB6D", image: "actuallyadditions:item/empowered_restonia_crystal", x: 16.60d, y: -2.90d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "72038E77B0EED66E"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "1923DCA6BAE646A3", type: "item", item: { count: 1, id: "actuallyadditions:black_quartz" }, count: 16L }]
+			rewards: [{ id: "17D63E2F19EDB5D2", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }, { id: "221D7BBB3C674A6F", type: "xp", xp: 25 }]
+		}
+		{
+			id: "42B9DF9137C216AF"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["72038E77B0EED66E"]
+			tasks: [{ id: "37B6312F9796CFB1", type: "item", item: { count: 1, id: "actuallyadditions:iron_casing" }, count: 4L }]
+			rewards: [{ id: "51B6A47870177A40", type: "item", item: { count: 1, id: "actuallyadditions:black_quartz" }, count: 8 }, { id: "2321DD34BBC60204", type: "xp", xp: 50 }]
+		}
+		{
+			id: "77CFCF887C077C6D"
+			x: 4.00d
+			y: 0.00d
+			dependencies: ["42B9DF9137C216AF"]
+			tasks: [{ id: "24A63A209145B140", type: "item", item: { count: 1, id: "actuallyadditions:coal_generator" }, count: 1L }]
+			rewards: [{ id: "232B1EC6655664CC", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 32 }, { id: "3243F064607D7746", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1BEAE3F9E6F8D935"
+			x: 6.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["77CFCF887C077C6D"]
+			tasks: [{ id: "388622BF114F2476", type: "item", item: { count: 1, id: "actuallyadditions:atomic_reconstructor" }, count: 1L }]
+			rewards: [{ id: "649C0D3D9068A86C", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 32 }, { id: "7E19F5B4CF89BE0F", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7B4A318B168C9C1B"
+			x: 8.00d
+			y: 0.00d
+			dependencies: ["1BEAE3F9E6F8D935"]
+			tasks: [{ id: "73DC5C7BC8F58D3B", type: "item", item: { count: 1, id: "actuallyadditions:restonia_crystal" }, count: 16L }]
+			rewards: [{ id: "17898FEBDB15D118", type: "item", item: { count: 1, id: "minecraft:redstone_block" }, count: 2 }, { id: "6D052B061738B48B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "7951388AFFA746EB"
+			x: 8.00d
+			y: -1.40d
+			icon: { id: "actuallyadditions:enori_crystal" }
+			dependencies: ["1BEAE3F9E6F8D935"]
+			tasks: [{ id: "5AED13145D529F85", type: "item", item: { count: 1, id: "actuallyadditions:enori_crystal" }, count: 8L }, { id: "64DFDBE0FA52F20C", type: "item", item: { count: 1, id: "actuallyadditions:void_crystal" }, count: 4L }, { id: "6B7977F177A47710", type: "item", item: { count: 1, id: "actuallyadditions:palis_crystal" }, count: 4L }, { id: "2B841397711EBDDF", type: "item", item: { count: 1, id: "actuallyadditions:diamatine_crystal" }, count: 2L }, { id: "12AE668F7A28E57A", type: "item", item: { count: 1, id: "actuallyadditions:emeradic_crystal" }, count: 2L }]
+			rewards: [{ id: "23E1CC03739ECF2D", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16 }, { id: "21429964C84A4D12", type: "xp", xp: 50 }]
+		}
+		{
+			id: "79F794E95E805B5B"
+			x: 8.00d
+			y: 1.40d
+			optional: true
+			icon: { id: "actuallyadditions:lens" }
+			dependencies: ["1BEAE3F9E6F8D935"]
+			tasks: [{ id: "24E36B568C5FDC2F", type: "item", item: { count: 1, id: "actuallyadditions:lens" }, count: 1L }, { id: "2B44482175C7B86A", type: "item", item: { count: 1, id: "actuallyadditions:lens_of_color" }, count: 1L }]
+			rewards: [{ id: "5D259D4C96E5B757", type: "xp", xp: 25 }]
+		}
+		{
+			id: "29562F2367E3E84A"
+			x: 6.00d
+			y: 1.40d
+			optional: true
+			dependencies: ["1BEAE3F9E6F8D935"]
+			tasks: [{ id: "195FB43BC3F68C0A", type: "item", item: { count: 1, id: "actuallyadditions:farmer" }, count: 1L }]
+			rewards: [{ id: "4D2A3543537CC6AA", type: "item", item: { count: 1, id: "minecraft:wheat_seeds" }, count: 16 }, { id: "11FD822C39CD35E3", type: "xp", xp: 25 }]
+		}
+		{
+			id: "192EA984925AA657"
+			x: 10.00d
+			y: 0.00d
+			icon: { id: "actuallyadditions:advanced_coil" }
+			dependencies: ["7B4A318B168C9C1B"]
+			tasks: [{ id: "1971AD9E1736F780", type: "item", item: { count: 1, id: "actuallyadditions:basic_coil" }, count: 4L }, { id: "5C62D08836DB6C0D", type: "item", item: { count: 1, id: "actuallyadditions:advanced_coil" }, count: 2L }]
+			rewards: [{ id: "4DCD205E3ECC1F24", type: "item", item: { count: 1, id: "minecraft:gold_nugget" }, count: 16 }, { id: "5FAB3852778C14DE", type: "xp", xp: 50 }]
+		}
+		{
+			id: "30B70105564FE8E6"
+			x: 12.00d
+			y: -1.40d
+			dependencies: ["192EA984925AA657"]
+			tasks: [{ id: "39B07A85C13C39DE", type: "item", item: { count: 1, id: "actuallyadditions:crusher" }, count: 1L }]
+			rewards: [{ id: "3AE1636779D8F0FA", type: "xp", xp: 50 }]
+		}
+		{
+			id: "561D33F1C9729032"
+			x: 10.00d
+			y: -2.80d
+			icon: { id: "actuallyadditions:laser_relay" }
+			dependencies: ["192EA984925AA657"]
+			tasks: [{ id: "1B385F6D8915467B", type: "item", item: { count: 1, id: "actuallyadditions:laser_relay" }, count: 4L }, { id: "4EB55707846D8DA2", type: "item", item: { count: 1, id: "actuallyadditions:laser_wrench" }, count: 1L }]
+			rewards: [{ id: "67589DB44E3B5894", type: "item", item: { count: 1, id: "minecraft:obsidian" }, count: 8 }, { id: "27EB85C147876ED4", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6D8DA845FA8A6179"
+			x: 12.00d
+			y: -2.80d
+			dependencies: ["561D33F1C9729032"]
+			tasks: [{ id: "18A25C8E6ABAE059", type: "item", item: { count: 1, id: "actuallyadditions:laser_relay_item" }, count: 2L }]
+			rewards: [{ id: "4BEF501966B23CC1", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7CB702F6ACF9B4CE"
+			x: 8.00d
+			y: -2.80d
+			optional: true
+			dependencies: ["7951388AFFA746EB"]
+			tasks: [{ id: "43C38C664A1CEFBC", type: "item", item: { count: 1, id: "actuallyadditions:ranged_collector" }, count: 1L }]
+			rewards: [{ id: "3666B1020090B093", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2D68FCB1D0138263"
+			x: 12.00d
+			y: 0.00d
+			icon: { id: "actuallyadditions:empowerer" }
+			dependencies: ["192EA984925AA657"]
+			tasks: [{ id: "22E3E677700B78D9", type: "item", item: { count: 1, id: "actuallyadditions:empowerer" }, count: 1L }, { id: "7DE6E9760A3A03FE", type: "item", item: { count: 1, id: "actuallyadditions:display_stand" }, count: 4L }]
+			rewards: [{ id: "6ECAC751F560CE13", type: "item", item: { count: 1, id: "minecraft:quartz_block" }, count: 8 }, { id: "19D83D3B63C383DA", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4E61B3BC940BBBAF"
+			x: 14.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "actuallyadditions:empowered_restonia_crystal" }
+			dependencies: ["2D68FCB1D0138263"]
+			tasks: [{ id: "71D98AE031201FE6", type: "item", item: { count: 1, id: "actuallyadditions:empowered_restonia_crystal" }, count: 4L }, { id: "5CD0DF7F49D36AFD", type: "item", item: { count: 1, id: "actuallyadditions:empowered_diamatine_crystal" }, count: 2L }]
+			rewards: [{ id: "1A5D802CAAF5CCAE", type: "xp", xp: 100 }]
+		}
+		{
+			id: "376F0C372E00D07E"
+			x: 14.00d
+			y: -1.40d
+			icon: { id: "actuallyadditions:phantom_itemface" }
+			dependencies: ["4E61B3BC940BBBAF"]
+			tasks: [{ id: "606E3DCB954F695F", type: "item", item: { count: 1, id: "actuallyadditions:phantom_itemface" }, count: 1L }, { id: "2F4BF0EC1652E741", type: "item", item: { count: 1, id: "actuallyadditions:phantom_connector" }, count: 1L }]
+			rewards: [{ id: "176742A77A7B19E7", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 4 }, { id: "2EE50E28090228F2", type: "xp", xp: 50 }]
+		}
+		{
+			id: "65FC99FB5797F89F"
+			x: 16.00d
+			y: -1.20d
+			optional: true
+			dependencies: ["4E61B3BC940BBBAF"]
+			tasks: [{ id: "5C89AB52AD15F63F", type: "item", item: { count: 1, id: "actuallyadditions:leaf_generator" }, count: 1L }]
+			rewards: [{ id: "2AAA19AC3223E3BD", type: "xp", xp: 50 }]
+		}
+		{
+			id: "15AA83CEC18EA747"
+			x: 10.00d
+			y: 2.80d
+			dependencies: ["192EA984925AA657"]
+			tasks: [{ id: "3B672D68B5A1B2FB", type: "item", item: { count: 1, id: "actuallyadditions:canola_press" }, count: 1L }]
+			rewards: [{ id: "622569C8E7D469EB", type: "item", item: { count: 1, id: "actuallyadditions:canola_seeds" }, count: 16 }, { id: "5F3047552B494D0D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4B034975CEAB4C0D"
+			x: 12.00d
+			y: 2.80d
+			dependencies: ["15AA83CEC18EA747"]
+			tasks: [{ id: "6547AE66E714D8DB", type: "item", item: { count: 1, id: "actuallyadditions:fermenting_barrel" }, count: 1L }]
+			rewards: [{ id: "2062C8A9A0A0BFC8", type: "xp", xp: 25 }]
+		}
+		{
+			id: "64B9178BA1E029D4"
+			x: 14.00d
+			y: 2.80d
+			dependencies: ["4B034975CEAB4C0D"]
+			tasks: [{ id: "6D9869B848A716FF", type: "item", item: { count: 1, id: "actuallyadditions:oil_generator" }, count: 1L }]
+			rewards: [{ id: "78929A31AA1FB1E7", type: "xp", xp: 75 }]
+		}
+		{
+			id: "241A9415776A090D"
+			x: 12.00d
+			y: 1.40d
+			optional: true
+			dependencies: ["192EA984925AA657"]
+			tasks: [{ id: "67FC90D0B3852934", type: "item", item: { count: 1, id: "actuallyadditions:drill_light_blue" }, count: 1L }]
+			rewards: [{ id: "3944437F977B1E29", type: "xp", xp: 50 }]
+		}
+	]
+}

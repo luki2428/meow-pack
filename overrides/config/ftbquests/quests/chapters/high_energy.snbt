@@ -1,0 +1,93 @@
+{
+	id: "299B0157079906C4"
+	group: "79124BE20F43D124"
+	order_index: 25
+	filename: "high_energy"
+	icon: { id: "kubejs:fusion_mechanism" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "7F1F40AA5757C142", image: "meowsmp:textures/quests/banner_age6.png", x: 1.50d, y: -5.20d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "1B619FF62BFC6D3D", image: "kubejs:item/fusion_mechanism", x: -3.50d, y: -2.60d, width: 2.00d, height: 2.00d, rotation: 0.0d }
+		{ id: "23BFD4A92244E4AF", image: "mekanism:item/pellet_polonium", x: -4.30d, y: 2.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "4F79204BB0831FA6", image: "bigreactors:item/blutonium_ingot", x: -2.70d, y: 2.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "70E590D7043BFB77"
+			x: -3.50d
+			y: 0.00d
+			dependencies: ["55BE015349A3C6B0"]
+			tasks: [{ id: "271E850667B586F8", type: "item", item: { count: 1, id: "powah:energizing_rod_niotic" }, count: 4L }]
+			rewards: [{ id: "3EB1CBC1AF09A14F", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6C770C56FC06607C"
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 2.00d
+			dependencies: ["4E59EBEBF833162D", "43690E47FF26A5F3", "5DD026897C3900D5", "55BE015349A3C6B0", "42C64E5E1A6C8D11", "62012A2EEA1B7D0B", "70E590D7043BFB77"]
+			tasks: [{ id: "1A24893CD5AC7674", type: "item", item: { count: 1, id: "kubejs:fusion_mechanism" }, count: 1L }]
+			rewards: [{ id: "211FADCCF6D6DB34", type: "xp_levels", xp_levels: 5 }, { id: "4D5ABDC7BA940ADE", type: "item", item: { count: 1, id: "mekanism:alloy_atomic" }, count: 4 }, { id: "7D1CB53532038C63", type: "item", item: { count: 1, id: "powah:crystal_niotic" }, count: 4 }]
+		}
+		{
+			id: "77CFD6031A153E78"
+			x: 0.00d
+			y: 3.20d
+			optional: true
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "43DA6A7A9D95C5C2", type: "item", item: { count: 1, id: "kubejs:fusion_mechanism" }, count: 8L }]
+			rewards: [{ id: "4C2A48E823A8E852", type: "xp", xp: 100 }]
+		}
+		{
+			id: "539AB8F877637378"
+			x: 3.45d
+			y: -2.89d
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "7E10918F9CEF6CE4", type: "item", item: { count: 1, id: "mekanism:supercharged_coil" }, count: 1L }]
+			rewards: [{ id: "2C66A7FBD6D72E02", type: "xp", xp: 100 }]
+		}
+		{
+			id: "64399B47F3C36F53"
+			x: 4.23d
+			y: -1.54d
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "60D1AC16BE00230C", type: "item", item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }, count: 1L }]
+			rewards: [{ id: "72C839536082AB4D", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5384E78CB7FD21F4"
+			x: 4.50d
+			y: 0.00d
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "4E430E520344FBEB", type: "item", item: { count: 1, id: "draconicevolution:crafting_core" }, count: 1L }]
+			rewards: [{ id: "7A0119C3F62FB95C", type: "xp", xp: 100 }]
+		}
+		{
+			id: "557DF13FF5EC9B5A"
+			x: 4.23d
+			y: 1.54d
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "6E8CA1B31742B8B0", type: "item", item: { count: 1, id: "modern_industrialization:highly_advanced_machine_hull" }, count: 1L }]
+			rewards: [{ id: "55734923B84C92B0", type: "xp", xp: 100 }]
+		}
+		{
+			id: "3A890D9F5BA2624F"
+			x: 3.45d
+			y: 2.89d
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "6F3314DD4128B4F6", type: "item", item: { count: 1, id: "ad_astra:ostrum_engine" }, count: 1L }]
+			rewards: [{ id: "1D8C92050C26370D", type: "xp", xp: 100 }]
+		}
+		{
+			id: "55688B0D4DA17CF8"
+			x: 6.20d
+			y: 3.60d
+			dependencies: ["3A890D9F5BA2624F"]
+			tasks: [{ id: "5F754597E4BADA22", type: "item", item: { count: 1, id: "ad_astra:calorite_engine" }, count: 1L }]
+			rewards: [{ id: "4E4963760708714A", type: "xp", xp: 100 }]
+		}
+	]
+}

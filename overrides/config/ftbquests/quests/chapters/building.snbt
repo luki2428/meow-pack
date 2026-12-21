@@ -1,0 +1,174 @@
+{
+	id: "2C665B879D3291B7"
+	group: "1F87C288DC34E475"
+	order_index: 46
+	filename: "building"
+	icon: { id: "mcwwindows:oak_window" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "1EEA940E6F6F243C", image: "meowsmp:textures/quests/banner_home.png", x: 4.00d, y: -4.80d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "3A014332C183DFE5", image: "framedblocks:item/framed_hammer", x: 10.00d, y: 0.00d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "46F7DAD55E9E62AE", image: "mcwlights:item/chain_lantern", x: 8.00d, y: 3.20d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "2B3157B5F4C7DD04"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "minecraft:oak_planks" }
+			dependencies: ["5019B8EACE11C417"]
+			tasks: [{ id: "729704A73CBD49E4", type: "checkmark" }]
+			rewards: [{ id: "199EB929EF8B86FA", type: "item", item: { count: 1, id: "minecraft:oak_log" }, count: 16 }, { id: "464E61D32891B677", type: "xp", xp: 10 }]
+		}
+		{
+			id: "6C24168D1F92DB00"
+			x: 2.00d
+			y: -1.60d
+			dependencies: ["2B3157B5F4C7DD04"]
+			tasks: [{ id: "3B6293B51371E071", type: "item", item: { count: 1, id: "mcwdoors:oak_barn_door" }, count: 1L }]
+			rewards: [{ id: "6B28B8FB9615AF9C", type: "xp", xp: 10 }]
+		}
+		{
+			id: "61DA1CC34034451D"
+			x: 4.00d
+			y: -1.60d
+			dependencies: ["6C24168D1F92DB00"]
+			tasks: [{ id: "3A7B35289796868E", type: "item", item: { count: 1, id: "mcwwindows:oak_window" }, count: 4L }]
+			rewards: [{ id: "19FC3CE505E83F00", type: "item", item: { count: 1, id: "minecraft:glass_pane" }, count: 8 }, { id: "7CFF60769C90E9D2", type: "xp", xp: 10 }]
+		}
+		{
+			id: "100D1A05F9C87C41"
+			x: 6.00d
+			y: -1.60d
+			dependencies: ["61DA1CC34034451D"]
+			tasks: [{ id: "4E4A42D3E80B939B", type: "item", item: { count: 1, id: "mcwroofs:oak_roof" }, count: 8L }]
+			rewards: [{ id: "3607ECF59E25D3A5", type: "xp", xp: 10 }]
+		}
+		{
+			id: "3250D201D0D89C59"
+			x: 8.00d
+			y: -1.60d
+			optional: true
+			dependencies: ["100D1A05F9C87C41"]
+			tasks: [{ id: "2483CF8618773C2E", type: "item", item: { count: 1, id: "mcwfurnitures:oak_chair" }, count: 1L }]
+			rewards: [{ id: "7264D649E9951BB6", type: "xp", xp: 10 }]
+		}
+		{
+			id: "3D8BF2C857154940"
+			x: 4.00d
+			y: -3.20d
+			optional: true
+			dependencies: ["6C24168D1F92DB00"]
+			tasks: [{ id: "6FFC9F1F3D67EE16", type: "item", item: { count: 1, id: "mcwbridges:oak_log_bridge_middle" }, count: 4L }]
+			rewards: [{ id: "16DB0820B5A3E593", type: "xp", xp: 10 }]
+		}
+		{
+			id: "36E2BD7B40317993"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["2B3157B5F4C7DD04"]
+			tasks: [{ id: "1D0F954709D49A47", type: "item", item: { count: 1, id: "chipped:mason_table" }, count: 1L }]
+			rewards: [{ id: "14F76AD32BAADEFF", type: "item", item: { count: 1, id: "minecraft:stone_bricks" }, count: 16 }, { id: "4A43C8F6F58F05D5", type: "xp", xp: 10 }]
+		}
+		{
+			id: "28BD13705B2232FD"
+			x: 4.00d
+			y: 0.00d
+			optional: true
+			dependencies: ["36E2BD7B40317993"]
+			tasks: [{ id: "2695119E4A047288", type: "item", item: { count: 1, id: "rechiseledcreate:mechanical_chisel" }, count: 1L }]
+			rewards: [{ id: "2532B9885DD1D03B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5D660B3D7C8A322F"
+			x: 6.00d
+			y: 0.00d
+			optional: true
+			dependencies: ["28BD13705B2232FD"]
+			tasks: [{ id: "4BCD96E915AA8CBD", type: "item", item: { count: 1, id: "framedblocks:framed_cube" }, count: 4L }]
+			rewards: [{ id: "491CC3A9E75EC60B", type: "item", item: { count: 1, id: "minecraft:stick" }, count: 16 }, { id: "1063893FCF4B14A3", type: "xp", xp: 10 }]
+		}
+		{
+			id: "47F5C33758DF81B1"
+			x: 8.00d
+			y: 0.00d
+			optional: true
+			dependencies: ["5D660B3D7C8A322F"]
+			tasks: [{ id: "3AF40289EE9ACA0F", type: "item", item: { count: 1, id: "copycats:copycat_slab" }, count: 4L }]
+			rewards: [{ id: "26EF448E866F2456", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6626851749A35C07"
+			x: 2.00d
+			y: 1.60d
+			dependencies: ["2B3157B5F4C7DD04"]
+			tasks: [{ id: "54A503E01086034A", type: "item", item: { count: 1, id: "supplementaries:jar" }, count: 1L }]
+			rewards: [{ id: "3D191D7E3B1D48F8", type: "item", item: { count: 1, id: "minecraft:glass" }, count: 8 }, { id: "625F7489EE7FD208", type: "xp", xp: 10 }]
+		}
+		{
+			id: "16054B2D38C88107"
+			x: 4.00d
+			y: 1.60d
+			optional: true
+			dependencies: ["6626851749A35C07"]
+			tasks: [{ id: "6CF30C7411808195", type: "item", item: { count: 1, id: "connectedglass:borderless_glass" }, count: 8L }]
+			rewards: [{ id: "3B19E4D117379899", type: "xp", xp: 10 }]
+		}
+		{
+			id: "6145333BE265EC4D"
+			x: 6.00d
+			y: 1.60d
+			optional: true
+			dependencies: ["16054B2D38C88107"]
+			tasks: [{ id: "708A095102B4ED22", type: "item", item: { count: 1, id: "dndecor:andesite_catwalk" }, count: 8L }]
+			rewards: [{ id: "2B8A410C8A164FDE", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 8 }, { id: "1A2D02C5FB594D2D", type: "xp", xp: 10 }]
+		}
+		{
+			id: "1961DE661AA5C7FF"
+			x: 8.00d
+			y: 1.60d
+			optional: true
+			dependencies: ["6145333BE265EC4D"]
+			tasks: [{ id: "50B653BC158706BF", type: "item", item: { count: 1, id: "bellsandwhistles:station_platform" }, count: 8L }]
+			rewards: [{ id: "37CE95FDD56A5479", type: "xp", xp: 10 }]
+		}
+		{
+			id: "4F569961BBD4D269"
+			x: 2.00d
+			y: 3.20d
+			dependencies: ["2B3157B5F4C7DD04"]
+			tasks: [{ id: "59C2EE9B2D8DA33A", type: "item", item: { count: 1, id: "additional_lights:al_lamp_oak_planks" }, count: 4L }]
+			rewards: [{ id: "7D8E19AE1F71D011", type: "item", item: { count: 1, id: "minecraft:glowstone_dust" }, count: 8 }, { id: "2076A45E2A57FD7E", type: "xp", xp: 10 }]
+		}
+		{
+			id: "68A0A95869EAFD2B"
+			x: 4.00d
+			y: 3.20d
+			dependencies: ["4F569961BBD4D269"]
+			tasks: [{ id: "6BED1CC478582CA7", type: "item", item: { count: 1, id: "torchmaster:megatorch" }, count: 1L }]
+			rewards: [{ id: "21ECD180EB64D768", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 16 }, { id: "1590AAB8900B5898", type: "xp", xp: 50 }]
+		}
+		{
+			id: "37C1AAE274A9A6A8"
+			x: 6.00d
+			y: 3.20d
+			optional: true
+			dependencies: ["68A0A95869EAFD2B"]
+			tasks: [{ id: "2245F9F9C12E871C", type: "item", item: { count: 1, id: "elevatorid:elevator_white" }, count: 2L }]
+			rewards: [{ id: "381F8F303D73C051", type: "xp", xp: 25 }]
+		}
+		{
+			id: "16630BE7EEBF92FB"
+			x: 4.00d
+			y: 4.80d
+			optional: true
+			dependencies: ["4F569961BBD4D269"]
+			tasks: [{ id: "4BD012C740571556", type: "item", item: { count: 1, id: "luminax:white_luminax_block" }, count: 4L }]
+			rewards: [{ id: "5AD22F5C3560AAE7", type: "xp", xp: 10 }]
+		}
+	]
+}

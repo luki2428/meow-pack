@@ -1,0 +1,116 @@
+{
+	id: "629A2309BB30BE3D"
+	group: "2F7F4D0A9F965278"
+	order_index: 4
+	filename: "nether"
+	icon: { id: "create:blaze_burner" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "7B5C2142E2D1D811", image: "meowsmp:textures/quests/banner_age2.png", x: 5.00d, y: -4.60d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "3EB2523BC2404AAD"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "minecraft:obsidian" }
+			dependencies: ["6F8744274BD7B570", "1F8CC393994330B7"]
+			tasks: [{ id: "180F1EB15D77BCB3", type: "dimension", dimension: "minecraft:the_nether" }]
+			rewards: [{ id: "674BFB4FF148EFB9", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 8 }, { id: "190DE41D007777C0", type: "xp", xp: 50 }]
+		}
+		{
+			id: "592B8731C2CE2352"
+			x: 2.00d
+			y: 1.60d
+			optional: true
+			dependencies: ["3EB2523BC2404AAD"]
+			tasks: [{ id: "3476B1344C8213AA", type: "item", item: { count: 1, id: "minecraft:golden_helmet" }, count: 1L }]
+			rewards: [{ id: "1C6B9D1048CEC67E", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1E76369FBCB2BD70"
+			x: 2.00d
+			y: -1.60d
+			dependencies: ["3EB2523BC2404AAD"]
+			tasks: [{ id: "79820D6A4CD783EE", type: "item", item: { count: 1, id: "minecraft:quartz" }, count: 32L }]
+			rewards: [{ id: "208618B9DAFF3770", type: "xp", xp: 25 }]
+		}
+		{
+			id: "51C31800877CA844"
+			x: 2.00d
+			y: 0.00d
+			icon: { id: "minecraft:nether_bricks" }
+			dependencies: ["3EB2523BC2404AAD"]
+			tasks: [{ id: "24ACF7195A479D69", type: "structure", structure: "minecraft:fortress" }]
+			rewards: [{ id: "3A38F70F979D0BA6", type: "item", item: { count: 1, id: "minecraft:arrow" }, count: 32 }, { id: "72D76F0C3E9ADF1B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "472ACEDC91960162"
+			x: 4.00d
+			y: 0.00d
+			icon: { id: "minecraft:blaze_powder" }
+			dependencies: ["51C31800877CA844"]
+			tasks: [{ id: "35788D753DE1680F", type: "kill", entity: "minecraft:blaze", value: 5L }]
+			rewards: [{ id: "2AC4D80BF2463351", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "44806C82B3620E8D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2C4EA3CA133B6487"
+			x: 6.00d
+			y: -1.00d
+			dependencies: ["472ACEDC91960162"]
+			tasks: [{ id: "6EF6DBD413C0F17A", type: "item", item: { count: 1, id: "minecraft:blaze_rod" }, count: 6L }]
+			rewards: [{ id: "7007A17B40D7A179", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6592F4DE51E59068"
+			x: 4.00d
+			y: 2.00d
+			dependencies: ["4865CAC0FEFE38FD", "3EB2523BC2404AAD"]
+			tasks: [{ id: "1A6BE12407B41166", type: "item", item: { count: 1, id: "create:empty_blaze_burner" }, count: 1L }]
+			rewards: [{ id: "2A77E448AE139AA1", type: "xp", xp: 25 }]
+		}
+		{
+			id: "783379A759249E6B"
+			x: 6.00d
+			y: 1.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["6592F4DE51E59068", "472ACEDC91960162"]
+			tasks: [{ id: "5BAD2FE554D8FBAF", type: "item", item: { count: 1, id: "create:blaze_burner" }, count: 2L }]
+			rewards: [{ id: "21EB65CC4DB16B06", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 4 }, { id: "23CF42871F921F9C", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "42E4BD0CC0C67CBB"
+			x: 4.00d
+			y: -2.20d
+			optional: true
+			dependencies: ["3EB2523BC2404AAD"]
+			tasks: [{ id: "2B90727894E37624", type: "item", item: { count: 1, id: "minecraft:soul_campfire" }, count: 1L }]
+			rewards: [{ id: "62EF1DBD4CF3FB42", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4C2A41EA1B828B07"
+			x: 6.00d
+			y: -2.40d
+			optional: true
+			dependencies: ["51C31800877CA844"]
+			tasks: [{ id: "75110D3A3FFCC15E", type: "item", item: { count: 1, id: "minecraft:nether_wart" }, count: 8L }]
+			rewards: [{ id: "742C2C20AB8D2828", type: "item", item: { count: 1, id: "minecraft:glass_bottle" }, count: 8 }, { id: "42ECB1019C1CBC08", type: "xp", xp: 25 }]
+		}
+		{
+			id: "47D494FE4FE867B1"
+			x: 8.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "create:brass_ingot" }
+			dependencies: ["783379A759249E6B", "1E76369FBCB2BD70"]
+			tasks: [{ id: "349BEB2841D71DCF", type: "checkmark" }]
+			rewards: [{ id: "20A3A6158998D225", type: "xp", xp: 25 }]
+		}
+	]
+}

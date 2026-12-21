@@ -1,0 +1,16 @@
+{
+	version: 13
+	default_consume_items: false
+	default_reward_team: false
+	default_autoclaim_rewards: "disabled"
+	default_quest_shape: "circle"
+	default_quest_disable_jei: false
+	fallback_locale: "pl_pl"
+	progression_mode: "flexible"
+	detection_delay: 20
+	show_lock_icons: true
+	grid_scale: 0.5d
+	pause_game: false
+	drop_loot_crates: false
+	icon: { id: "kubejs:meow_star" }
+}

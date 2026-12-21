@@ -1,0 +1,182 @@
+{
+	id: "717E53DB9DD78ACF"
+	group: "38885BDA2FBCB3BE"
+	order_index: 13
+	filename: "mekanism_ore"
+	icon: { id: "mekanism:enrichment_chamber" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "4C91EEF5FD1B6DD6", image: "meowsmp:textures/quests/banner_age4.png", x: 7.25d, y: -6.00d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "56A2DAB7DA719A1D", image: "mekanism:item/clump_iron", x: 10.00d, y: -3.40d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "52F377C863D3B8E5", image: "mekanism:item/shard_iron", x: 12.00d, y: -3.40d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "1BB56C6648BFD097", image: "mekanism:item/crystal_iron", x: 14.50d, y: -3.40d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "207AD1D7F7FB3C35"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.40d
+			dependencies: ["23D99A1B7599ED32"]
+			tasks: [{ id: "73D14AE2837D6198", type: "item", item: { count: 1, id: "mekanism:steel_casing" }, count: 4L }]
+			rewards: [{ id: "1C646BAA99E8E201", type: "item", item: { count: 1, id: "mekanism:ingot_steel" }, count: 8 }, { id: "47050DA191129A70", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6A45C32B649F8F82"
+			x: 0.00d
+			y: -2.40d
+			dependencies: ["207AD1D7F7FB3C35"]
+			tasks: [{ id: "4E2237CA70208219", type: "item", item: { count: 1, id: "mekanism:basic_energy_cube" }, count: 1L }]
+			rewards: [{ id: "7198D54F8B02A7B0", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 16 }, { id: "6F73450D710234BB", type: "xp", xp: 50 }]
+		}
+		{
+			id: "124E9234FD26BB5D"
+			x: 0.00d
+			y: -4.00d
+			dependencies: ["6A45C32B649F8F82"]
+			tasks: [{ id: "23EC4B18317AAE7B", type: "item", item: { count: 1, id: "mekanism:advanced_universal_cable" }, count: 8L }]
+			rewards: [{ id: "5E4C3312EB4FD3B1", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2556ABAC90C4046F"
+			x: 2.50d
+			y: 0.00d
+			dependencies: ["207AD1D7F7FB3C35"]
+			tasks: [{ id: "2826B0E0D44D32FA", type: "item", item: { count: 1, id: "mekanism:enrichment_chamber" }, count: 1L }]
+			rewards: [{ id: "3DAD6B887610D251", type: "item", item: { count: 1, id: "mekanism:basic_control_circuit" }, count: 2 }, { id: "2A5037FC15134DAC", type: "xp", xp: 50 }]
+		}
+		{
+			id: "322B72BEE08A9098"
+			x: 2.50d
+			y: -1.60d
+			dependencies: ["207AD1D7F7FB3C35"]
+			tasks: [{ id: "24AA7C0F4A74A7CF", type: "item", item: { count: 1, id: "mekanism:energized_smelter" }, count: 1L }]
+			rewards: [{ id: "27B27FD60EA4F165", type: "xp", xp: 25 }]
+		}
+		{
+			id: "42C9FE82CAF4355A"
+			x: 2.50d
+			y: -3.20d
+			dependencies: ["207AD1D7F7FB3C35"]
+			tasks: [{ id: "13AF1B6E7FFC0842", type: "item", item: { count: 1, id: "mekanism:crusher" }, count: 1L }]
+			rewards: [{ id: "288BA07B771EA3A6", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6735117B07F8AFAC"
+			x: 2.50d
+			y: 1.80d
+			dependencies: ["207AD1D7F7FB3C35"]
+			tasks: [{ id: "1F5CF70564E5EB6C", type: "item", item: { count: 1, id: "mekanism:electrolytic_separator" }, count: 1L }]
+			rewards: [{ id: "4C84B746CC3CFE48", type: "xp", xp: 50 }]
+		}
+		{
+			id: "12F63D9D3B4EB547"
+			x: 2.50d
+			y: 3.40d
+			optional: true
+			dependencies: ["6735117B07F8AFAC"]
+			tasks: [{ id: "190D79918468A844", type: "item", item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }, count: 1L }]
+			rewards: [{ id: "759796C1D2332664", type: "xp", xp: 25 }]
+		}
+		{
+			id: "67A2ECE791328805"
+			x: 5.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["2556ABAC90C4046F", "6735117B07F8AFAC", "2799D18CDD87E32A"]
+			tasks: [{ id: "53A1CBC8DDF26463", type: "item", item: { count: 1, id: "mekanism:purification_chamber" }, count: 1L }]
+			rewards: [{ id: "6DA55798E8C818FA", type: "item", item: { count: 1, id: "mekanism:alloy_infused" }, count: 4 }, { id: "4C7296B36C4A2BCA", type: "xp", xp: 50 }]
+		}
+		{
+			id: "54939A07CC6DA10C"
+			x: 5.00d
+			y: -1.60d
+			icon: { id: "mekanism:upgrade_speed" }
+			dependencies: ["2556ABAC90C4046F"]
+			tasks: [{ id: "502C297DC3BB1DE2", type: "item", item: { count: 1, id: "mekanism:upgrade_speed" }, count: 2L }, { id: "6890FF52E7A492FC", type: "item", item: { count: 1, id: "mekanism:upgrade_energy" }, count: 2L }]
+			rewards: [{ id: "4859FD6FEB6F37F4", type: "xp", xp: 50 }]
+		}
+		{
+			id: "786720D0E004FC07"
+			x: 7.50d
+			y: -1.60d
+			dependencies: ["54939A07CC6DA10C"]
+			tasks: [{ id: "717D16B93F116B77", type: "item", item: { count: 1, id: "mekanism:basic_enriching_factory" }, count: 1L }]
+			rewards: [{ id: "7C5B49DF6A17E89E", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7C35C8AD7F15C9B5"
+			x: 10.00d
+			y: -1.60d
+			dependencies: ["786720D0E004FC07"]
+			tasks: [{ id: "72BC17CA091F62D2", type: "item", item: { count: 1, id: "mekanism:advanced_tier_installer" }, count: 1L }]
+			rewards: [{ id: "1CA64D8EC5423D1E", type: "xp", xp: 50 }]
+		}
+		{
+			id: "254FBF2331797DC3"
+			x: 5.00d
+			y: 1.80d
+			dependencies: ["6735117B07F8AFAC"]
+			tasks: [{ id: "7A042B5D2E7D72B5", type: "item", item: { count: 1, id: "mekanism:basic_chemical_tank" }, count: 2L }]
+			rewards: [{ id: "45394AFABF37867E", type: "xp", xp: 25 }]
+		}
+		{
+			id: "165B6931F9FA68F5"
+			x: 5.00d
+			y: 3.40d
+			dependencies: ["254FBF2331797DC3"]
+			tasks: [{ id: "16BA3272BA016E1D", type: "item", item: { count: 1, id: "mekanism:jetpack" }, count: 1L }]
+			rewards: [{ id: "554592657743ACF6", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7932E57E3777F7E1"
+			x: 7.50d
+			y: 1.80d
+			icon: { id: "mekanism:thermal_evaporation_controller" }
+			dependencies: ["254FBF2331797DC3"]
+			tasks: [{ id: "3ECB062A00B4D1B1", type: "item", item: { count: 1, id: "mekanism:thermal_evaporation_controller" }, count: 1L }, { id: "4AFB116B0B9F787C", type: "item", item: { count: 1, id: "mekanism:thermal_evaporation_valve" }, count: 2L }]
+			rewards: [{ id: "3407A759574D6AA7", type: "xp", xp: 50 }]
+		}
+		{
+			id: "68BCB8ED270DDDC3"
+			x: 10.00d
+			y: 1.80d
+			dependencies: ["7932E57E3777F7E1"]
+			tasks: [{ id: "6A15B88612A4C79D", type: "item", item: { count: 1, id: "mekanism:chemical_infuser" }, count: 1L }]
+			rewards: [{ id: "5C8E850EE092B025", type: "xp", xp: 50 }]
+		}
+		{
+			id: "37C0E6EEA35A3DDA"
+			x: 12.00d
+			y: 1.80d
+			dependencies: ["68BCB8ED270DDDC3"]
+			tasks: [{ id: "31EC7CB7E0A4FB22", type: "item", item: { count: 1, id: "mekanism:chemical_oxidizer" }, count: 1L }]
+			rewards: [{ id: "2C12FA73F68F29C7", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1D3AB20BEB6E2FE5"
+			x: 12.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["67A2ECE791328805", "68BCB8ED270DDDC3", "26CAF82EC16C965B"]
+			tasks: [{ id: "24C501749F5AE398", type: "item", item: { count: 1, id: "mekanism:chemical_injection_chamber" }, count: 1L }]
+			rewards: [{ id: "338340677CC58786", type: "xp", xp: 100 }]
+		}
+		{
+			id: "24003E89E45F3546"
+			x: 14.50d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "mekanism:chemical_crystallizer" }
+			dependencies: ["1D3AB20BEB6E2FE5", "37C0E6EEA35A3DDA", "117CA5F85DFFFD0F"]
+			tasks: [{ id: "63FE04333BB443A9", type: "item", item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }, count: 1L }, { id: "70D912AC5F9DFAC7", type: "item", item: { count: 1, id: "mekanism:chemical_washer" }, count: 1L }, { id: "629909D05D4BF369", type: "item", item: { count: 1, id: "mekanism:chemical_crystallizer" }, count: 1L }]
+			rewards: [{ id: "473D580222E27274", type: "xp", xp: 100 }]
+		}
+	]
+}

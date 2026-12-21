@@ -1,0 +1,229 @@
+{
+	id: "6ED36C4126A42F3F"
+	group: "38885BDA2FBCB3BE"
+	order_index: 19
+	filename: "utility_tech"
+	icon: { id: "rftoolsbase:machine_frame" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "279B28A4E2A3D07E", image: "meowsmp:textures/quests/banner_age4.png", x: 5.00d, y: -5.00d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "7CA14E8B7C5827FA", image: "kubejs:item/industrial_mechanism", x: -1.80d, y: -1.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "794A1F74E6C0CD2F", image: "create:item/precision_mechanism", x: -1.80d, y: 4.80d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "3AF69A1007519DF1", image: "justdirethings:item/celestigem", x: 10.00d, y: 4.80d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "423B4F96AD8670D2"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "rftoolsbase:machine_frame" }
+			dependencies: ["23D99A1B7599ED32"]
+			tasks: [{ id: "402DEA79563C9346", type: "checkmark" }]
+			rewards: [{ id: "435F1F73BF4440FD", type: "xp", xp: 25 }]
+		}
+		{
+			id: "11F29F72D73BF89A"
+			x: 2.00d
+			y: -1.60d
+			dependencies: ["423B4F96AD8670D2"]
+			tasks: [{ id: "2B99F77AB1C0FAC9", type: "item", item: { count: 1, id: "rftoolsbase:machine_frame" }, count: 2L }]
+			rewards: [{ id: "4A7FA3A900477809", type: "item", item: { count: 1, id: "minecraft:gold_nugget" }, count: 9 }, { id: "5EF00FE8F2F8F74B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "28BF35F62411CED2"
+			x: 4.00d
+			y: -3.20d
+			optional: true
+			dependencies: ["11F29F72D73BF89A"]
+			tasks: [{ id: "1144F8FAA0CDCF2C", type: "item", item: { count: 1, id: "rftoolspower:cell1" }, count: 1L }]
+			rewards: [{ id: "2C16F4802E7062B0", type: "item", item: { count: 1, id: "minecraft:redstone_block" }, count: 2 }, { id: "50B7FF2487CF8621", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6E8F6F4A7B07B2AC"
+			x: 4.00d
+			y: -1.60d
+			dependencies: ["11F29F72D73BF89A"]
+			tasks: [{ id: "497943192F21E622", type: "item", item: { count: 1, id: "rftoolsutility:crafter1" }, count: 1L }]
+			rewards: [{ id: "150B3C7E40D0D439", type: "xp", xp: 50 }]
+		}
+		{
+			id: "25A31395F6C64165"
+			x: 6.00d
+			y: -1.60d
+			icon: { id: "rftoolsstorage:storage_scanner" }
+			dependencies: ["6E8F6F4A7B07B2AC"]
+			tasks: [{ id: "111AC2AEF1D9BD53", type: "item", item: { count: 1, id: "rftoolsstorage:storage_scanner" }, count: 1L }, { id: "28EF20CBC8C9C9EA", type: "item", item: { count: 1, id: "rftoolsstorage:modular_storage" }, count: 1L }]
+			rewards: [{ id: "6E9EEACB7F81D757", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }, { id: "183044C2EC26D988", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6EC47911CE07D1FA"
+			x: 8.00d
+			y: -1.60d
+			icon: { id: "rftoolsbuilder:builder" }
+			dependencies: ["25A31395F6C64165", "4E59EBEBF833162D"]
+			tasks: [{ id: "258930868809AFF7", type: "item", item: { count: 1, id: "rftoolsbuilder:builder" }, count: 1L }, { id: "150B9F58FFF0E42B", type: "item", item: { count: 1, id: "rftoolsbuilder:shape_card_quarry" }, count: 1L }]
+			rewards: [{ id: "254CE892D7EC2C53", type: "xp", xp: 75 }]
+		}
+		{
+			id: "236A5B712EE571C1"
+			x: 8.00d
+			y: -3.20d
+			icon: { id: "rftoolsutility:matter_transmitter" }
+			dependencies: ["25A31395F6C64165", "1671340A5ACA245D"]
+			tasks: [{ id: "467219F2BFADF9EC", type: "item", item: { count: 1, id: "rftoolsutility:matter_transmitter" }, count: 1L }, { id: "25D019E2A04FBC38", type: "item", item: { count: 1, id: "rftoolsutility:matter_receiver" }, count: 1L }, { id: "3C8F3DF597A629BF", type: "item", item: { count: 1, id: "rftoolsutility:dialing_device" }, count: 1L }]
+			rewards: [{ id: "72B02C0E39588A8F", type: "xp", xp: 75 }]
+		}
+		{
+			id: "1C1FC97386D78384"
+			x: 2.00d
+			y: 0.00d
+			icon: { id: "integrateddynamics:squeezer" }
+			dependencies: ["423B4F96AD8670D2"]
+			tasks: [{ id: "6D68BC1F2A14C5F5", type: "item", item: { count: 1, id: "integrateddynamics:squeezer" }, count: 1L }, { id: "3A9FFFC835D4DAB2", type: "item", item: { count: 1, id: "integrateddynamics:drying_basin" }, count: 1L }]
+			rewards: [{ id: "1B9C80C1FF44026C", type: "item", item: { count: 1, id: "minecraft:bucket" }, count: 1 }, { id: "29536A6A25F60FAB", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1000F337526D53E8"
+			x: 4.00d
+			y: 0.00d
+			dependencies: ["1C1FC97386D78384"]
+			tasks: [{ id: "1BC08FE12DD35A09", type: "item", item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }, count: 32L }]
+			rewards: [{ id: "1E7C20BF6123F8E3", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1D4263DEA4EE0A0C"
+			x: 6.00d
+			y: 1.60d
+			optional: true
+			dependencies: ["1000F337526D53E8", "4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "79879193417160B6", type: "item", item: { count: 1, id: "integrateddynamics:coal_generator" }, count: 1L }]
+			rewards: [{ id: "447F56579CBA2B4F", type: "xp", xp: 25 }]
+		}
+		{
+			id: "57654FC5E820885F"
+			x: 6.00d
+			y: 0.00d
+			dependencies: ["1000F337526D53E8"]
+			tasks: [{ id: "565C2B3A69D39416", type: "item", item: { count: 1, id: "integrateddynamics:cable" }, count: 16L }]
+			rewards: [{ id: "25B29EA051BDA00D", type: "xp", xp: 25 }]
+		}
+		{
+			id: "36B2AAF9A847A705"
+			x: 8.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "integrateddynamics:logic_programmer" }
+			dependencies: ["57654FC5E820885F"]
+			tasks: [{ id: "642A9C1196B164DB", type: "item", item: { count: 1, id: "integrateddynamics:logic_programmer" }, count: 1L }, { id: "7928BB92F6E3E37F", type: "item", item: { count: 1, id: "integrateddynamics:variable" }, count: 4L }]
+			rewards: [{ id: "47D39BC7FC325FBD", type: "item", item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }, count: 16 }, { id: "69A47BB4AADCC379", type: "xp", xp: 75 }]
+		}
+		{
+			id: "55A1B99BEF00D429"
+			x: 10.00d
+			y: 0.00d
+			optional: true
+			dependencies: ["36B2AAF9A847A705"]
+			tasks: [{ id: "6B2C6512D491CAD1", type: "item", item: { count: 1, id: "integrateddynamics:variablestore" }, count: 1L }]
+			rewards: [{ id: "50874C6F2812151A", type: "xp", xp: 25 }]
+		}
+		{
+			id: "432431D9AB387C6B"
+			x: 2.00d
+			y: 1.60d
+			icon: { id: "moderndynamics:item_pipe" }
+			dependencies: ["423B4F96AD8670D2"]
+			tasks: [{ id: "1ADFD35F06169A47", type: "item", item: { count: 1, id: "moderndynamics:item_pipe" }, count: 16L }, { id: "6E65ADBB0B4FD90C", type: "item", item: { count: 1, id: "moderndynamics:extractor" }, count: 2L }]
+			rewards: [{ id: "1682BA417FFD5FBE", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }, { id: "62CB4458382A772A", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5E3774C9B5FB6207"
+			x: 2.00d
+			y: 3.20d
+			optional: true
+			icon: { id: "compactmachines:personal_shrinking_device" }
+			dependencies: ["432431D9AB387C6B"]
+			tasks: [{ id: "2FE4881878B55E05", type: "item", item: { count: 1, id: "compactmachines:wall" }, count: 16L }, { id: "75EA42EAEE71588D", type: "item", item: { count: 1, id: "compactmachines:personal_shrinking_device" }, count: 1L }]
+			rewards: [{ id: "1634253A3AE77FB9", type: "item", item: { count: 1, id: "minecraft:polished_deepslate" }, count: 16 }, { id: "545984D658C0D870", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2A2C592FFB10C34A"
+			x: 4.00d
+			y: 3.20d
+			optional: true
+			icon: { id: "buildinggadgets2:gadget_building" }
+			dependencies: ["432431D9AB387C6B"]
+			tasks: [{ id: "157A3EDD344135FF", type: "item", item: { count: 1, id: "buildinggadgets2:gadget_building" }, count: 1L }, { id: "7E776019BF465138", type: "item", item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }, count: 1L }]
+			rewards: [{ id: "4ED04D24011F311F", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6E8CD22BE040899C"
+			x: 0.00d
+			y: 4.80d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "2D0062D474C9FAB8", type: "item", item: { count: 1, id: "justdirethings:gooblock_tier1" }, count: 1L }]
+			rewards: [{ id: "107F99781F6B59BF", type: "item", item: { count: 1, id: "minecraft:clay_ball" }, count: 8 }, { id: "15BF9CFBD52E0FC5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "40CB9BABDC90A958"
+			x: 2.00d
+			y: 4.80d
+			dependencies: ["6E8CD22BE040899C"]
+			tasks: [{ id: "4B67334C1D896DDF", type: "item", item: { count: 1, id: "justdirethings:ferricore_ingot" }, count: 16L }]
+			rewards: [{ id: "663CA6D312075A07", type: "item", item: { count: 1, id: "minecraft:iron_block" }, count: 2 }, { id: "6B0AD74553EF9A9B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "522162B481FC9438"
+			x: 2.00d
+			y: 6.40d
+			optional: true
+			icon: { id: "justdirethings:blockbreakert1" }
+			dependencies: ["40CB9BABDC90A958"]
+			tasks: [{ id: "407C270E659B0471", type: "item", item: { count: 1, id: "justdirethings:blockbreakert1" }, count: 1L }, { id: "37C2CEA8143CFA4A", type: "item", item: { count: 1, id: "justdirethings:clickert1" }, count: 1L }]
+			rewards: [{ id: "1952C1DB65FFE245", type: "xp", xp: 25 }]
+		}
+		{
+			id: "14DCE1757B754432"
+			x: 4.00d
+			y: 6.40d
+			dependencies: ["40CB9BABDC90A958", "4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "54DB909D0BEC96D7", type: "item", item: { count: 1, id: "justdirethings:generatort1" }, count: 1L }]
+			rewards: [{ id: "1DCBEE441AB6BBE4", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 4 }, { id: "3893681E5ECCA1ED", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2EB8C1350FF61EA9"
+			x: 4.00d
+			y: 4.80d
+			icon: { id: "justdirethings:blazegold_ingot" }
+			dependencies: ["40CB9BABDC90A958"]
+			tasks: [{ id: "10ED4D92C7BF91D4", type: "item", item: { count: 1, id: "justdirethings:gooblock_tier2" }, count: 1L }, { id: "27BB01BCD368B390", type: "item", item: { count: 1, id: "justdirethings:blazegold_ingot" }, count: 8L }]
+			rewards: [{ id: "578DA27CCBADA0CA", type: "item", item: { count: 1, id: "minecraft:gold_block" }, count: 1 }, { id: "2EDFB08CC07F721E", type: "xp", xp: 50 }]
+		}
+		{
+			id: "53C7742235E68231"
+			x: 6.00d
+			y: 4.80d
+			icon: { id: "justdirethings:celestigem" }
+			dependencies: ["2EB8C1350FF61EA9"]
+			tasks: [{ id: "2E4D60DDFCBBBD1A", type: "item", item: { count: 1, id: "justdirethings:gooblock_tier3" }, count: 1L }, { id: "6D7BB15AA386CCBE", type: "item", item: { count: 1, id: "justdirethings:celestigem" }, count: 8L }]
+			rewards: [{ id: "26E91CB19F5BD94E", type: "xp", xp: 75 }]
+		}
+		{
+			id: "2A6166FBD8096A95"
+			x: 8.00d
+			y: 4.80d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "justdirethings:eclipsealloy_ingot" }
+			dependencies: ["53C7742235E68231"]
+			tasks: [{ id: "72430DA12EBE7F26", type: "item", item: { count: 1, id: "justdirethings:gooblock_tier4" }, count: 1L }, { id: "70DB543D173BF8E5", type: "item", item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }, count: 4L }]
+			rewards: [{ id: "7938326C2DCDDB77", type: "xp", xp: 100 }]
+		}
+	]
+}

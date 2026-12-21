@@ -1,0 +1,211 @@
+{
+	id: "10F8FEFAF304962D"
+	group: "38885BDA2FBCB3BE"
+	order_index: 14
+	filename: "enderio"
+	icon: { id: "enderio:alloy_smelter" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "273A7A34155C9F79", image: "meowsmp:textures/quests/banner_age4.png", x: 7.00d, y: -4.20d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "778AB316CB44C2F7", image: "kubejs:item/industrial_mechanism", x: 0.00d, y: -1.80d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "2A5A7792641401D7", image: "enderio:item/octadic_capacitor", x: 12.00d, y: -1.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "442C06B666CD8E1E", image: "enderio:item/soul_vial_filled", x: 16.00d, y: 2.40d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "4B4A47D2F0146C8F"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["23D99A1B7599ED32"]
+			tasks: [{ id: "6DD36498BE318518", type: "item", item: { count: 1, id: "enderio:grains_of_infinity" }, count: 8L }]
+			rewards: [{ id: "196075C35C828E8E", type: "item", item: { count: 1, id: "enderio:grains_of_infinity" }, count: 4 }, { id: "26A15F8DEB7F8204", type: "xp", xp: 25 }]
+		}
+		{
+			id: "21E8E8BAF7E454A5"
+			x: 2.00d
+			y: -1.60d
+			dependencies: ["4B4A47D2F0146C8F"]
+			tasks: [{ id: "7D82C8B963B1D673", type: "item", item: { count: 1, id: "enderio:basic_capacitor" }, count: 2L }]
+			rewards: [{ id: "1B1C52FCBD5A3DDF", type: "item", item: { count: 1, id: "minecraft:gold_nugget" }, count: 9 }, { id: "2AA1B65CA56E1C88", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4BB4750B80220CAB"
+			x: 2.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["4B4A47D2F0146C8F"]
+			tasks: [{ id: "110973094E7414A7", type: "item", item: { count: 1, id: "enderio:void_chassis" }, count: 2L }]
+			rewards: [{ id: "4DE5DB8A7268D1A9", type: "item", item: { count: 1, id: "minecraft:obsidian" }, count: 4 }, { id: "21F50E9FD8655A10", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2E0AFADF20339A52"
+			x: 2.00d
+			y: 1.60d
+			optional: true
+			dependencies: ["4BB4750B80220CAB"]
+			tasks: [{ id: "6AAF1F8ACECBB6C1", type: "item", item: { count: 1, id: "enderio:stirling_generator" }, count: 1L }]
+			rewards: [{ id: "7CDEDA1C14F958C3", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 4 }, { id: "33B331C303A3E699", type: "xp", xp: 25 }]
+		}
+		{
+			id: "19F96D131F4508F4"
+			x: 4.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["4BB4750B80220CAB", "21E8E8BAF7E454A5"]
+			tasks: [{ id: "1F7A91A6C7B55C3B", type: "item", item: { count: 1, id: "enderio:alloy_smelter" }, count: 1L }]
+			rewards: [{ id: "4CD029972879D044", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 16 }, { id: "55A62950273D5F56", type: "xp", xp: 50 }]
+		}
+		{
+			id: "564EF73FDFE156FE"
+			x: 4.00d
+			y: -1.60d
+			dependencies: ["21E8E8BAF7E454A5"]
+			tasks: [{ id: "75AD3D410E227396", type: "item", item: { count: 1, id: "enderio:basic_capacitor_bank" }, count: 1L }]
+			rewards: [{ id: "1DCDDE4113DAA9D0", type: "item", item: { count: 1, id: "minecraft:redstone_block" }, count: 2 }, { id: "2252BBB172AA2FAC", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4DA1AF9240254D70"
+			x: 4.00d
+			y: 1.60d
+			dependencies: ["4BB4750B80220CAB"]
+			tasks: [{ id: "4CB4339ACA1E92AA", type: "item", item: { count: 1, id: "enderio:sag_mill" }, count: 1L }]
+			rewards: [{ id: "33CA8AEF8E07856D", type: "item", item: { count: 1, id: "minecraft:sand" }, count: 32 }, { id: "2306E9CE251D9EE8", type: "xp", xp: 50 }]
+		}
+		{
+			id: "395A8047FFE860C8"
+			x: 6.00d
+			y: 0.00d
+			dependencies: ["19F96D131F4508F4"]
+			tasks: [{ id: "5164F6F42DFB8167", type: "item", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, count: 16L }]
+			rewards: [{ id: "2FB4986935240BD5", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 8 }, { id: "3078456870C6F592", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6815927DEA2A0BE3"
+			x: 6.00d
+			y: -1.60d
+			dependencies: ["395A8047FFE860C8"]
+			tasks: [{ id: "1F87810B3FC78BB1", type: "item", item: { count: 1, id: "enderio:conduit_binder" }, count: 16L }]
+			rewards: [{ id: "19A7CF2BFE079E6C", type: "item", item: { count: 1, id: "enderio:conduit_binder" }, count: 8 }, { id: "78D25B265A455501", type: "xp", xp: 25 }]
+		}
+		{
+			id: "32FE40146D2C21D1"
+			x: 8.00d
+			y: 0.00d
+			dependencies: ["395A8047FFE860C8"]
+			tasks: [{ id: "24D2108F9FCA532A", type: "item", item: { count: 1, id: "enderio:energetic_alloy_ingot" }, count: 16L }]
+			rewards: [{ id: "6BA848552010F290", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 4 }, { id: "3DA01D614ED76E7B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "658DE99B9481B86A"
+			x: 8.00d
+			y: -1.60d
+			dependencies: ["32FE40146D2C21D1"]
+			tasks: [{ id: "7FA2419F80B19B58", type: "item", item: { count: 1, id: "enderio:double_layer_capacitor" }, count: 2L }]
+			rewards: [{ id: "5E61C168E91B45C7", type: "item", item: { count: 1, id: "minecraft:glowstone" }, count: 4 }, { id: "5917A4B08E626C9D", type: "xp", xp: 25 }]
+		}
+		{
+			id: "68796FA64B25720A"
+			x: 10.00d
+			y: 0.00d
+			dependencies: ["32FE40146D2C21D1"]
+			tasks: [{ id: "275A2DFFC8F12EED", type: "item", item: { count: 1, id: "enderio:vibrant_alloy_ingot" }, count: 16L }]
+			rewards: [{ id: "507CB0428EE87362", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 2 }, { id: "145C98BA23213FBD", type: "xp", xp: 50 }]
+		}
+		{
+			id: "79345428C6E15391"
+			x: 10.00d
+			y: -1.60d
+			dependencies: ["68796FA64B25720A", "658DE99B9481B86A"]
+			tasks: [{ id: "760D3BE39523DAC4", type: "item", item: { count: 1, id: "enderio:octadic_capacitor" }, count: 1L }]
+			rewards: [{ id: "39AD2B43F11C1AEC", type: "xp", xp: 75 }]
+		}
+		{
+			id: "265AF8C76E0898D1"
+			x: 4.00d
+			y: 3.20d
+			dependencies: ["4DA1AF9240254D70"]
+			tasks: [{ id: "492232BD9D677B6D", type: "item", item: { count: 1, id: "enderio:energetic_photovoltaic_module" }, count: 2L }]
+			rewards: [{ id: "1A51309F2E491065", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 8 }, { id: "2E7C94C3CA65D40D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4084D5B3D0F7647F"
+			x: 6.00d
+			y: 3.20d
+			dependencies: ["4DA1AF9240254D70"]
+			tasks: [{ id: "4B5D6E952E7400C2", type: "item", item: { count: 1, id: "enderio:dark_steel_ingot" }, count: 16L }]
+			rewards: [{ id: "30FF244863B4AFD8", type: "item", item: { count: 1, id: "minecraft:obsidian" }, count: 8 }, { id: "19A0394A3D0DFD66", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1FF0C57B05DFBEED"
+			x: 6.00d
+			y: 1.60d
+			icon: { id: "enderio:soularium_ingot" }
+			dependencies: ["19F96D131F4508F4", "4DA1AF9240254D70"]
+			tasks: [{ id: "4CD73D7CF3F43D34", type: "item", item: { count: 1, id: "enderio:soularium_ingot" }, count: 8L }, { id: "46B5F4A2A1395849", type: "item", item: { count: 1, id: "enderio:soul_chain" }, count: 4L }]
+			rewards: [{ id: "71E4FE4D6F10C025", type: "item", item: { count: 1, id: "minecraft:soul_sand" }, count: 16 }, { id: "442A63B74B474AE9", type: "xp", xp: 25 }]
+		}
+		{
+			id: "551AA1AA042CB5E6"
+			x: 8.00d
+			y: 1.60d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["1FF0C57B05DFBEED", "1671340A5ACA245D"]
+			tasks: [{ id: "68AE6E7C08DF7B04", type: "item", item: { count: 1, id: "enderio:ensouled_chassis" }, count: 1L }]
+			rewards: [{ id: "147A25BA89E5C71B", type: "item", item: { count: 1, id: "enderio:soularium_ingot" }, count: 4 }, { id: "731BE3B097EAC4E3", type: "xp", xp: 100 }]
+		}
+		{
+			id: "257D6905C62BE23A"
+			x: 10.00d
+			y: 1.60d
+			icon: { id: "enderio:slice_and_splice" }
+			dependencies: ["551AA1AA042CB5E6", "32FE40146D2C21D1"]
+			tasks: [{ id: "13355E2858ADCC18", type: "item", item: { count: 1, id: "enderio:slice_and_splice" }, count: 1L }, { id: "23398ACA2961773F", type: "item", item: { count: 1, id: "enderio:z_logic_controller" }, count: 2L }]
+			rewards: [{ id: "3050F6BDD1D61D62", type: "item", item: { count: 1, id: "minecraft:zombie_head" }, count: 1 }, { id: "2DBDAACD56F097B2", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1A45D73FF6DA0161"
+			x: 8.00d
+			y: 3.20d
+			dependencies: ["1FF0C57B05DFBEED"]
+			tasks: [{ id: "1F576F80B5624E6F", type: "item", item: { count: 1, id: "enderio:soul_vial" }, count: 2L }]
+			rewards: [{ id: "50E971B6BB2D73B6", type: "item", item: { count: 1, id: "enderio:fused_quartz" }, count: 3 }, { id: "5676CD122B7667FE", type: "xp", xp: 25 }]
+		}
+		{
+			id: "12AA351052826569"
+			x: 12.00d
+			y: 2.40d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["257D6905C62BE23A", "1A45D73FF6DA0161"]
+			tasks: [{ id: "5DED3DEE3B9811B2", type: "item", item: { count: 1, id: "enderio:soul_binder" }, count: 1L }]
+			rewards: [{ id: "415B5A375440F21A", type: "item", item: { count: 1, id: "enderio:soul_vial" }, count: 2 }, { id: "2A02F50E32F9F7A4", type: "xp", xp: 75 }]
+		}
+		{
+			id: "1CB4198F81B9F9FC"
+			x: 14.00d
+			y: 2.40d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["12AA351052826569"]
+			tasks: [{ id: "6E9A1B24CF294619", type: "item", item: { count: 1, id: "enderio:powered_spawner" }, count: 1L }]
+			rewards: [{ id: "2075306FDD4709C0", type: "item", item: { count: 1, id: "enderio:vibrant_crystal" }, count: 1 }, { id: "41185CEDB3AE1176", type: "xp", xp: 100 }]
+		}
+		{
+			id: "4EA06CEA620B13E9"
+			x: 12.00d
+			y: 4.00d
+			optional: true
+			icon: { id: "enderio:staff_of_travelling" }
+			dependencies: ["12AA351052826569"]
+			tasks: [{ id: "2D99407673E741B8", type: "item", item: { count: 1, id: "enderio:travel_anchor" }, count: 2L }, { id: "177439C94CDD4354", type: "item", item: { count: 1, id: "enderio:staff_of_travelling" }, count: 1L }]
+			rewards: [{ id: "18DF41223C79FCB1", type: "item", item: { count: 1, id: "enderio:conduit_binder" }, count: 8 }, { id: "169092B7A813E3F4", type: "xp", xp: 50 }]
+		}
+	]
+}

@@ -1,0 +1,185 @@
+{
+	id: "37018A73BD4C7842"
+	group: "1F87C288DC34E475"
+	order_index: 44
+	filename: "farming_food"
+	icon: { id: "farmersdelight:roast_chicken_block" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "1CD5C1C465A7B22A", image: "meowsmp:textures/quests/banner_home.png", x: 4.00d, y: -4.80d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "6A39A9D45524575E", image: "farmersdelight:item/roast_chicken", x: 8.20d, y: -1.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "5C5A7A6153A7A805", image: "croptopia:item/pizza", x: 10.20d, y: 1.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "5419EBB781FC3CE4"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["4892CB65CD461F4B"]
+			tasks: [{ id: "4B46855C62DF31D6", type: "item", item: { count: 1, id: "farmersdelight:stove" }, count: 1L }]
+			rewards: [{ id: "7E09506452CAB4BF", type: "item", item: { count: 1, id: "farmersdelight:onion" }, count: 4 }, { id: "1F48E46B819F9CB2", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1A907AFA37BD5C6A"
+			x: -2.00d
+			y: 0.00d
+			optional: true
+			icon: { id: "minecraft:apple" }
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "50FCF3CC68C5B883", type: "checkmark" }]
+			rewards: [{ id: "1B1697B26A66091E", type: "xp", xp: 10 }]
+		}
+		{
+			id: "30E421CDD1F3EAFB"
+			x: 2.00d
+			y: -3.20d
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "701DDF56E8FE2316", type: "item", item: { count: 1, id: "aquaculture:iron_fishing_rod" }, count: 1L }]
+			rewards: [{ id: "2054CAAE33E9E064", type: "item", item: { count: 1, id: "aquaculture:worm" }, count: 8 }, { id: "369C81E6E70BFE9D", type: "xp", xp: 25 }]
+		}
+		{
+			id: "127957F90B6FE9C5"
+			x: 4.00d
+			y: -3.20d
+			dependencies: ["30E421CDD1F3EAFB"]
+			tasks: [{ id: "72CAC7C60D019881", type: "item", item: { count: 1, id: "aquaculture:tackle_box" }, count: 1L }]
+			rewards: [{ id: "121C14CB2DC9CEAC", type: "item", item: { count: 1, id: "aquaculture:double_hook" }, count: 1 }, { id: "74DE261CF3294499", type: "xp", xp: 25 }]
+		}
+		{
+			id: "20C834AC8B6CCDDC"
+			x: 6.00d
+			y: -3.20d
+			dependencies: ["127957F90B6FE9C5"]
+			tasks: [{ id: "5DF722FDAC2CD924", type: "item", item: { count: 1, id: "aquaculture:fish_fillet_raw" }, count: 8L }]
+			rewards: [{ id: "48FDBDB4517D69AD", type: "item", item: { count: 1, id: "aquaculture:fish_fillet_cooked" }, count: 4 }, { id: "7C6149A34730AD0B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "728C509FA8D5DC2C"
+			x: 8.00d
+			y: -3.20d
+			optional: true
+			dependencies: ["20C834AC8B6CCDDC"]
+			tasks: [{ id: "75AF0EEF8AE55016", type: "item", item: { count: 1, id: "aquaculturedelight:fish_and_chips" }, count: 1L }]
+			rewards: [{ id: "36C9360B55463BE5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "18E626843B547684"
+			x: 2.00d
+			y: -1.60d
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "7F45FE0B602B78B9", type: "item", item: { count: 1, id: "farmersdelight:rich_soil" }, count: 4L }]
+			rewards: [{ id: "17A2A6364F2C2EDB", type: "item", item: { count: 1, id: "minecraft:bone_meal" }, count: 16 }, { id: "6DCA7BD9EF40FD6C", type: "xp", xp: 25 }]
+		}
+		{
+			id: "31A088F6A7F7880E"
+			x: 4.00d
+			y: -1.60d
+			dependencies: ["18E626843B547684"]
+			tasks: [{ id: "31698BE444A1B7CC", type: "item", item: { count: 1, id: "farmersdelight:rice_panicle" }, count: 16L }]
+			rewards: [{ id: "572FB10B0B2E6C6C", type: "item", item: { count: 1, id: "minecraft:bone_meal" }, count: 8 }, { id: "511499CBF55D971F", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2A98C41C31183A21"
+			x: 6.00d
+			y: -1.60d
+			dependencies: ["31A088F6A7F7880E"]
+			tasks: [{ id: "66A8CFEC5B7374DD", type: "item", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, count: 1L }]
+			rewards: [{ id: "29D1F71F0D829A63", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 4 }, { id: "27B79872BAEFF6E1", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1C5C2FB88599ECCE"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "79874630D0B838AF", type: "item", item: { count: 1, id: "farmersdelight:skillet" }, count: 1L }]
+			rewards: [{ id: "61B22F485C9718A0", type: "item", item: { count: 1, id: "minecraft:egg" }, count: 4 }, { id: "7475E93BFD536647", type: "xp", xp: 25 }]
+		}
+		{
+			id: "77ED7D4F538573A8"
+			x: 4.00d
+			y: 0.00d
+			icon: { id: "create:blaze_burner" }
+			dependencies: ["1C5C2FB88599ECCE", "783379A759249E6B"]
+			tasks: [{ id: "21BCCB17C0B49053", type: "checkmark" }]
+			rewards: [{ id: "387ABBBC93ECAACC", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1B8AFEAB694661B3"
+			x: 6.00d
+			y: 0.00d
+			dependencies: ["77ED7D4F538573A8", "27DFAA1C45847DAB"]
+			tasks: [{ id: "60795AD5CBB46799", type: "item", item: { count: 1, id: "create:mechanical_arm" }, count: 1L }]
+			rewards: [{ id: "53363531F6077BBD", type: "xp", xp: 75 }]
+		}
+		{
+			id: "703570A4FA438BFC"
+			x: 2.00d
+			y: 1.60d
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "316DA9B69580DE08", type: "item", item: { count: 1, id: "pamhc2foodcore:potitem" }, count: 1L }]
+			rewards: [{ id: "73783647628461A0", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 4 }, { id: "6D8C5E171C251240", type: "xp", xp: 25 }]
+		}
+		{
+			id: "444D0171D1AC5023"
+			x: 4.00d
+			y: 1.60d
+			icon: { id: "pamhc2crops:windygarden" }
+			dependencies: ["703570A4FA438BFC"]
+			tasks: [{ id: "26DD1621F96B4CB5", type: "checkmark" }]
+			rewards: [{ id: "40CE44691E8DCC42", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1084C9A16FEE96C8"
+			x: 6.00d
+			y: 1.60d
+			dependencies: ["444D0171D1AC5023"]
+			tasks: [{ id: "19B526D2EBAABD4D", type: "item", item: { count: 1, id: "pamhc2foodcore:cheeseitem" }, count: 1L }]
+			rewards: [{ id: "46726AEC94D652E6", type: "xp", xp: 25 }]
+		}
+		{
+			id: "16DDDB499B965CF3"
+			x: 8.00d
+			y: 1.60d
+			dependencies: ["1084C9A16FEE96C8"]
+			tasks: [{ id: "1C23231472A8B87C", type: "item", item: { count: 1, id: "croptopia:pizza" }, count: 1L }]
+			rewards: [{ id: "5A5DF3B41F6B78ED", type: "xp", xp: 50 }]
+		}
+		{
+			id: "43C37EF803C5CF22"
+			x: 2.00d
+			y: 3.20d
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "63AA5C8A1AB3CC4E", type: "item", item: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }, count: 1L }]
+			rewards: [{ id: "4ABCD72066BC12D3", type: "item", item: { count: 1, id: "minecraft:bone_meal" }, count: 8 }, { id: "550160950C2A719B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2197056F8E756350"
+			x: 4.00d
+			y: 3.20d
+			dependencies: ["43C37EF803C5CF22"]
+			tasks: [{ id: "78F2C35BCBB92464", type: "item", item: { count: 1, id: "farmingforblockheads:market" }, count: 1L }]
+			rewards: [{ id: "1FF546FBF3C9916F", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 4 }, { id: "10734187C97F3FE8", type: "xp", xp: 25 }]
+		}
+		{
+			id: "24AB98A54CED9601"
+			x: 2.00d
+			y: 4.80d
+			icon: { id: "minecraft:wheat" }
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "2F5186F94D88A4D9", type: "checkmark" }]
+			rewards: [{ id: "3F27134918080303", type: "item", item: { count: 1, id: "minecraft:wheat" }, count: 16 }, { id: "21C7A547567888F6", type: "xp", xp: 25 }]
+		}
+		{
+			id: "325073D142E2784B"
+			x: 4.00d
+			y: 4.80d
+			dependencies: ["24AB98A54CED9601"]
+			tasks: [{ id: "2A31B16A0163BA9F", type: "item", item: { count: 1, id: "farmingforblockheads:feeding_trough" }, count: 1L }]
+			rewards: [{ id: "287D724D3E4B09C1", type: "item", item: { count: 1, id: "minecraft:hay_block" }, count: 2 }, { id: "3134CB8C23787CF2", type: "xp", xp: 50 }]
+		}
+	]
+}

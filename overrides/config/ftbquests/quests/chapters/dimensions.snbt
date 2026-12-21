@@ -1,0 +1,186 @@
+{
+	id: "28C25C8D2E587602"
+	group: "6F8DDA68FC978434"
+	order_index: 43
+	filename: "dimensions"
+	icon: { id: "deeperdarker:heart_of_the_deep" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "3C4A7BD4C3C27258", image: "meowsmp:textures/quests/banner_adventure.png", x: 6.00d, y: -5.20d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "4153AE7DD9AB176A", image: "deeperdarker:item/heart_of_the_deep", x: 12.20d, y: -2.60d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+		{ id: "144619A0EF678328", image: "eternal_starlight:item/golem_steel_ingot", x: 12.20d, y: 2.60d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "636E6D36399A028F"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "minecraft:crying_obsidian" }
+			dependencies: ["3A66186A2D7E551C"]
+			tasks: [{ id: "302AF98CF8FE5DBE", type: "checkmark" }]
+			rewards: [{ id: "276F75C8E2C42E42", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 32 }, { id: "3212259A07DB85A5", type: "xp", xp: 25 }]
+		}
+		{
+			id: "33B7E6DC293E8082"
+			x: 2.00d
+			y: -1.70d
+			icon: { id: "minecraft:sculk_catalyst" }
+			dependencies: ["636E6D36399A028F"]
+			tasks: [{ id: "4EAE4F55B10F6C0A", type: "biome", biome: "minecraft:deep_dark" }]
+			rewards: [{ id: "666C12FB472D1D1B", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 8 }, { id: "517025717CF996EF", type: "xp", xp: 25 }]
+		}
+		{
+			id: "35E78AB6578C58CC"
+			x: 4.00d
+			y: -1.70d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["33B7E6DC293E8082"]
+			tasks: [{ id: "6CE0ED5A4D00E8C8", type: "item", item: { count: 1, id: "deeperdarker:heart_of_the_deep" }, count: 1L }]
+			rewards: [{ id: "3C931F6704BA7DF8", type: "xp_levels", xp_levels: 3 }, { id: "5F3CD99319C8FFAF", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6E65142F6DA59CF0"
+			x: 6.00d
+			y: -1.70d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "deeperdarker:sculk_bone" }
+			dependencies: ["35E78AB6578C58CC"]
+			tasks: [{ id: "3DA0CED19B40546A", type: "dimension", dimension: "deeperdarker:otherside" }]
+			rewards: [{ id: "407F2BAE35513B59", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 32 }, { id: "18AE197FD09EBA8D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1AC3FA985197F504"
+			x: 8.00d
+			y: -1.70d
+			icon: { id: "deeperdarker:sculk_transmitter" }
+			dependencies: ["6E65142F6DA59CF0"]
+			tasks: [{ id: "7ACAD312BBAD136A", type: "structure", structure: "deeperdarker:ancient_temple" }]
+			rewards: [{ id: "50E8366F26C8A64A", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "1B29C1ED7EEA23C1", type: "xp", xp: 75 }]
+		}
+		{
+			id: "64CC80726AA07649"
+			x: 10.00d
+			y: -1.70d
+			dependencies: ["1AC3FA985197F504"]
+			tasks: [{ id: "5CA5EE4BF88CC22A", type: "item", item: { count: 1, id: "deeperdarker:soul_elytra" }, count: 1L }]
+			rewards: [{ id: "50481156CC08D252", type: "xp", xp: 100 }]
+		}
+		{
+			id: "379B4D4E5CA166C4"
+			x: 8.00d
+			y: -0.40d
+			optional: true
+			dependencies: ["6E65142F6DA59CF0"]
+			tasks: [{ id: "311C08197489CE90", type: "item", item: { count: 1, id: "deeperdarker:resonarium_plate" }, count: 1L }]
+			rewards: [{ id: "352588AB441F8F9C", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7587F5A9BB15668F"
+			x: 6.00d
+			y: -3.40d
+			dependencies: ["35E78AB6578C58CC"]
+			tasks: [{ id: "790407FFF8612131", type: "item", item: { count: 1, id: "deeperdarker:reinforced_echo_shard" }, count: 1L }]
+			rewards: [{ id: "6361BC21F16FC52C", type: "item", item: { count: 1, id: "minecraft:phantom_membrane" }, count: 4 }, { id: "2E0902BFA4336D77", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1D6D3654BA7EB968"
+			x: 8.00d
+			y: -3.40d
+			dependencies: ["7587F5A9BB15668F"]
+			tasks: [{ id: "7BCF774D8BCE61F1", type: "item", item: { count: 1, id: "deeperdarker:warden_chestplate" }, count: 1L }]
+			rewards: [{ id: "199688417E090F6B", type: "xp", xp: 100 }]
+		}
+		{
+			id: "16467CAA1B120A06"
+			x: 2.00d
+			y: 1.70d
+			dependencies: ["636E6D36399A028F"]
+			tasks: [{ id: "7C2057A0E504514E", type: "item", item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }, count: 1L }]
+			rewards: [{ id: "20AF284138FFC19B", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "7DE2E369128365D0", type: "xp", xp: 50 }]
+		}
+		{
+			id: "38FEC141F9C0EE5C"
+			x: 4.00d
+			y: 1.70d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "eternal_starlight:starlight_flower" }
+			dependencies: ["16467CAA1B120A06"]
+			tasks: [{ id: "13B280006E4E1780", type: "dimension", dimension: "eternal_starlight:starlight" }]
+			rewards: [{ id: "14C84560D76A78EA", type: "xp", xp: 75 }]
+		}
+		{
+			id: "5241396D12DDDE04"
+			x: 6.00d
+			y: 1.70d
+			dependencies: ["38FEC141F9C0EE5C"]
+			tasks: [{ id: "20BE48CFFD03C461", type: "item", item: { count: 1, id: "eternal_starlight:seeking_eye" }, count: 1L }]
+			rewards: [{ id: "21CD962158E27020", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }, { id: "179D4277458D4DDB", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7696393BEFB36D89"
+			x: 8.00d
+			y: 1.70d
+			icon: { id: "eternal_starlight:energy_sword" }
+			dependencies: ["5241396D12DDDE04"]
+			tasks: [{ id: "3426E8AA5DE2B70B", type: "kill", entity: "eternal_starlight:starlight_golem", value: 1L }]
+			rewards: [{ id: "19DA4D60D6CCA770", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "15FD41E033D0A19C", type: "xp", xp: 100 }]
+		}
+		{
+			id: "2AC08300BF47DBE2"
+			x: 10.00d
+			y: 1.70d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["7696393BEFB36D89"]
+			tasks: [{ id: "75D8D8B5F000A619", type: "item", item: { count: 1, id: "eternal_starlight:golem_steel_ingot" }, count: 1L }]
+			rewards: [{ id: "7AD56F3D8630F8A1", type: "xp_levels", xp_levels: 3 }, { id: "6235339A4C65D16F", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3BD0A8B0910B394A"
+			x: 6.00d
+			y: 3.40d
+			optional: true
+			dependencies: ["38FEC141F9C0EE5C"]
+			tasks: [{ id: "5362BF18199BA030", type: "item", item: { count: 1, id: "eternal_starlight:aethersent_ingot" }, count: 1L }]
+			rewards: [{ id: "1B15A57DE1391B10", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1478E964E765B924"
+			x: 8.00d
+			y: 3.40d
+			optional: true
+			icon: { id: "eternal_starlight:crescent_spear" }
+			dependencies: ["5241396D12DDDE04"]
+			tasks: [{ id: "5591777F45A5DBD6", type: "kill", entity: "eternal_starlight:lunar_monstrosity", value: 1L }]
+			rewards: [{ id: "1FA745075EFAA710", type: "xp", xp: 100 }]
+		}
+		{
+			id: "46085FA673E785C2"
+			x: 10.00d
+			y: 3.40d
+			optional: true
+			dependencies: ["2AC08300BF47DBE2", "1478E964E765B924"]
+			tasks: [{ id: "1692568623A8B93C", type: "item", item: { count: 1, id: "eternal_starlight:unrealium_ingot" }, count: 1L }]
+			rewards: [{ id: "3C19ABE5E32C69B6", type: "xp", xp: 100 }]
+		}
+		{
+			id: "39AEBEC2083138E1"
+			x: 12.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "ad_astra:tier_1_rocket" }
+			dependencies: ["64CC80726AA07649", "2AC08300BF47DBE2"]
+			dependency_requirement: "one_completed"
+			tasks: [{ id: "2EE1FAF27F52E46D", type: "checkmark" }]
+			rewards: [{ id: "2DDF89AFF6117851", type: "xp", xp: 25 }]
+		}
+	]
+}

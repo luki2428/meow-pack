@@ -1,0 +1,148 @@
+{
+	id: "4D95FE2A1AD16444"
+	group: "3EC4F57E1C5A360B"
+	order_index: 7
+	filename: "electricity"
+	icon: { id: "createaddition:alternator" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "1AA41E8E57A973A9", image: "meowsmp:textures/quests/banner_age3.png", x: 7.00d, y: -5.00d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "1636648B581AC8DF", image: "kubejs:item/inductive_mechanism", x: 7.60d, y: 1.80d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "629D9A06BD679930"
+			x: 0.00d
+			y: -1.20d
+			dependencies: ["5F3AFED03C554644"]
+			tasks: [{ id: "12B5CBFDBCB4DD19", type: "item", item: { count: 1, id: "createaddition:rolling_mill" }, count: 1L }]
+			rewards: [{ id: "5A97260D5AE5A0A0", type: "item", item: { count: 1, id: "create:copper_sheet" }, count: 8 }, { id: "39A64D0C58EE0C74", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6ADB5A6A9A8D8221"
+			x: 2.00d
+			y: -1.20d
+			dependencies: ["629D9A06BD679930"]
+			tasks: [{ id: "15616852620F6EBB", type: "item", item: { count: 1, id: "createaddition:copper_wire" }, count: 16L }]
+			rewards: [{ id: "4DCD24CC9866966F", type: "xp", xp: 25 }]
+		}
+		{
+			id: "536F825C264565BC"
+			x: 2.00d
+			y: 1.20d
+			dependencies: ["5F3AFED03C554644"]
+			tasks: [{ id: "19103FDF228895A8", type: "item", item: { count: 1, id: "create_new_age:redstone_magnet" }, count: 2L }]
+			rewards: [{ id: "17D821326B8B069A", type: "item", item: { count: 1, id: "minecraft:redstone_block" }, count: 2 }, { id: "382C3B33D61BC156", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4D19A9ECF1A7B1F4"
+			x: 5.00d
+			y: 0.00d
+			shape: "gear"
+			size: 2.00d
+			dependencies: ["6ADB5A6A9A8D8221", "536F825C264565BC"]
+			tasks: [{ id: "2E4755C35C43529C", type: "item", item: { count: 1, id: "kubejs:inductive_mechanism" }, count: 4L }]
+			rewards: [{ id: "388F7C95A53082BE", type: "xp_levels", xp_levels: 5 }, { id: "10E942FEB17DB6DB", type: "item", item: { count: 1, id: "createaddition:copper_wire" }, count: 16 }, { id: "44814500C853B164", type: "item", item: { count: 1, id: "create:precision_mechanism" }, count: 2 }]
+		}
+		{
+			id: "6C3F605E1DE05F44"
+			x: 4.00d
+			y: -2.60d
+			dependencies: ["6ADB5A6A9A8D8221"]
+			tasks: [{ id: "2ABDDED8320D3D08", type: "item", item: { count: 1, id: "createaddition:copper_spool" }, count: 4L }]
+			rewards: [{ id: "61569BB01DFA6AD3", type: "xp", xp: 25 }]
+		}
+		{
+			id: "76C2828BC9D10AEC"
+			x: 7.50d
+			y: -1.20d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["4D19A9ECF1A7B1F4", "6C3F605E1DE05F44", "2CE9040FA0565F73"]
+			tasks: [{ id: "2F5CC05DBA476541", type: "item", item: { count: 1, id: "createaddition:alternator" }, count: 1L }]
+			rewards: [{ id: "29A9A6140F0456ED", type: "item", item: { count: 1, id: "createaddition:connector" }, count: 4 }, { id: "6058938E3DDC984C", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "6851449FE5DD2857"
+			x: 9.50d
+			y: -2.40d
+			dependencies: ["76C2828BC9D10AEC"]
+			tasks: [{ id: "56ACC1DFC34567D1", type: "item", item: { count: 1, id: "createaddition:modular_accumulator" }, count: 2L }]
+			rewards: [{ id: "4CBEC78DED7A8506", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1F0739ED39BB4472"
+			x: 9.50d
+			y: -1.00d
+			icon: { id: "createaddition:large_connector" }
+			dependencies: ["76C2828BC9D10AEC"]
+			tasks: [{ id: "5866B9A98AABF992", type: "item", item: { count: 1, id: "createaddition:connector" }, count: 4L }, { id: "51229C7F50856B52", type: "item", item: { count: 1, id: "createaddition:large_connector" }, count: 2L }]
+			rewards: [{ id: "67579B19A5391916", type: "item", item: { count: 1, id: "createaddition:copper_spool" }, count: 2 }, { id: "6537C679BC65B7D2", type: "xp", xp: 25 }]
+		}
+		{
+			id: "674AB4C2EC41F40C"
+			x: 9.50d
+			y: 0.40d
+			dependencies: ["76C2828BC9D10AEC"]
+			tasks: [{ id: "1C34969C5798C70D", type: "item", item: { count: 1, id: "createaddition:electric_motor" }, count: 1L }]
+			rewards: [{ id: "4E48BB05842B894F", type: "xp", xp: 50 }]
+		}
+		{
+			id: "320415C497B221C6"
+			x: 11.50d
+			y: -1.60d
+			optional: true
+			dependencies: ["76C2828BC9D10AEC"]
+			tasks: [{ id: "54A723A00E8B85E2", type: "item", item: { count: 1, id: "createaddition:tesla_coil" }, count: 1L }]
+			rewards: [{ id: "4B681088465A3AAD", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1ED2BAD037DEF9DE"
+			x: 7.50d
+			y: 1.60d
+			dependencies: ["4D19A9ECF1A7B1F4", "536F825C264565BC"]
+			tasks: [{ id: "2E5A48C0301EDEAC", type: "item", item: { count: 1, id: "create_new_age:generator_coil" }, count: 2L }]
+			rewards: [{ id: "1C91AE14E77C1F7A", type: "item", item: { count: 1, id: "create_new_age:redstone_magnet" }, count: 4 }, { id: "65A320626358C3EC", type: "xp", xp: 50 }]
+		}
+		{
+			id: "56996DEE8AA09D1D"
+			x: 9.50d
+			y: 2.00d
+			optional: true
+			dependencies: ["1ED2BAD037DEF9DE"]
+			tasks: [{ id: "74BEF6D6E92ABB2D", type: "item", item: { count: 1, id: "create_new_age:basic_energiser" }, count: 1L }]
+			rewards: [{ id: "1F16FC03F1D8C586", type: "xp", xp: 25 }]
+		}
+		{
+			id: "505548367A5A5C62"
+			x: 11.50d
+			y: 2.00d
+			optional: true
+			dependencies: ["56996DEE8AA09D1D"]
+			tasks: [{ id: "1551D1E1822FA552", type: "item", item: { count: 1, id: "create_new_age:overcharged_iron" }, count: 8L }]
+			rewards: [{ id: "44B8170AB24AE7A5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3FCC6379D3CD78EB"
+			x: 11.50d
+			y: 0.20d
+			optional: true
+			dependencies: ["76C2828BC9D10AEC"]
+			tasks: [{ id: "1EEB7EC67CD285C3", type: "item", item: { count: 1, id: "energymeter:meter" }, count: 1L }]
+			rewards: [{ id: "4CFC18A095EA7E23", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6739056C54D46BE7"
+			x: 5.00d
+			y: 2.80d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "mekanism:metallurgic_infuser" }
+			dependencies: ["4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "2D5456A5A68E4FF6", type: "checkmark" }]
+			rewards: [{ id: "18B65376FEE7C32B", type: "xp", xp: 50 }]
+		}
+	]
+}

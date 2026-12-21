@@ -1,0 +1,217 @@
+{
+	id: "27E034A55B11E324"
+	group: "79124BE20F43D124"
+	order_index: 26
+	filename: "nuclear"
+	icon: { id: "mekanismgenerators:fission_reactor_casing" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "25D9B492BEF87D17", image: "meowsmp:textures/quests/banner_age6.png", x: 8.75d, y: -6.60d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "422BE788700878CD", image: "mekanism:item/pellet_polonium", x: 17.50d, y: -5.00d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+		{ id: "1CE4A18FC934A71E", image: "bigreactors:item/blutonium_ingot", x: 10.00d, y: 5.20d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "1C96CB6E01BBBAC9"
+			x: 0.00d
+			y: -2.40d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["4E59EBEBF833162D"]
+			tasks: [{ id: "159F24B5C976AA0F", type: "item", item: { count: 1, id: "mekanism:ingot_uranium" }, count: 16L }]
+			rewards: [{ id: "6FE3B08574619345", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2C527DDE5CD80909"
+			x: 2.50d
+			y: -4.00d
+			dependencies: ["4E59EBEBF833162D"]
+			tasks: [{ id: "2D5F27547232F260", type: "item", item: { count: 1, id: "mekanism:fluorite_gem" }, count: 16L }]
+			rewards: [{ id: "79286759F602D650", type: "xp", xp: 25 }]
+		}
+		{
+			id: "28B8196F6FB46303"
+			x: 2.50d
+			y: -2.40d
+			dependencies: ["1C96CB6E01BBBAC9"]
+			tasks: [{ id: "68EF12996A0E626F", type: "item", item: { count: 1, id: "mekanism:yellow_cake_uranium" }, count: 8L }]
+			rewards: [{ id: "1AB97356C5953525", type: "xp", xp: 25 }]
+		}
+		{
+			id: "366E16DE9B2A6E54"
+			x: 5.00d
+			y: -3.20d
+			icon: { id: "mekanism:uranium_hexafluoride_bucket" }
+			dependencies: ["28B8196F6FB46303", "2C527DDE5CD80909", "24003E89E45F3546"]
+			tasks: [{ id: "312C01558B3E6B9B", type: "checkmark" }]
+			rewards: [{ id: "505D6A00DD272A9D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "692CA5E875554128"
+			x: 7.50d
+			y: -3.20d
+			dependencies: ["366E16DE9B2A6E54", "117CA5F85DFFFD0F"]
+			tasks: [{ id: "772A34D66EFBB123", type: "item", item: { count: 1, id: "mekanism:isotopic_centrifuge" }, count: 1L }]
+			rewards: [{ id: "6D1775795C543159", type: "xp", xp: 50 }]
+		}
+		{
+			id: "49E6220334881724"
+			x: 5.00d
+			y: -0.80d
+			dependencies: ["4E59EBEBF833162D"]
+			tasks: [{ id: "493BA083DEF9D838", type: "item", item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }, count: 24L }]
+			rewards: [{ id: "69058ED07196BF03", type: "item", item: { count: 1, id: "mekanism:ingot_lead" }, count: 16 }, { id: "34CD70556226B72C", type: "xp", xp: 50 }]
+		}
+		{
+			id: "26C754FA31C5A847"
+			x: 5.00d
+			y: 0.80d
+			icon: { id: "mekanism:hazmat_mask" }
+			dependencies: ["4E59EBEBF833162D"]
+			tasks: [{ id: "79BFCD6D86FD70FF", type: "item", item: { count: 1, id: "mekanism:hazmat_mask" }, count: 1L }, { id: "250DCD5D1791F511", type: "item", item: { count: 1, id: "mekanism:hazmat_gown" }, count: 1L }, { id: "4FB4CE910118BF0B", type: "item", item: { count: 1, id: "mekanism:hazmat_pants" }, count: 1L }, { id: "725BA6CA9BC27F00", type: "item", item: { count: 1, id: "mekanism:hazmat_boots" }, count: 1L }, { id: "4419C7DB53D56F3B", type: "item", item: { count: 1, id: "mekanism:geiger_counter" }, count: 1L }]
+			rewards: [{ id: "5D414AFD6CB5CAE4", type: "xp", xp: 50 }]
+		}
+		{
+			id: "30712C0BF99C8929"
+			x: 10.00d
+			y: -1.60d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "mekanismgenerators:fission_fuel_assembly" }
+			dependencies: ["692CA5E875554128", "49E6220334881724", "26C754FA31C5A847"]
+			tasks: [{ id: "3D67E6AF50054FD0", type: "item", item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }, count: 1L }, { id: "75C679DAE0EC7C7A", type: "item", item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }, count: 1L }, { id: "7B2913B8482C9DC1", type: "item", item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }, count: 3L }]
+			rewards: [{ id: "24DCCF86D04F0383", type: "xp", xp: 100 }]
+		}
+		{
+			id: "2EBFFFBEE0C330A2"
+			x: 12.50d
+			y: -0.20d
+			icon: { id: "mekanismgenerators:turbine_rotor" }
+			dependencies: ["30712C0BF99C8929"]
+			tasks: [{ id: "4F0904F1A69C0D6A", type: "item", item: { count: 1, id: "mekanismgenerators:turbine_rotor" }, count: 2L }, { id: "6323A122FA23F692", type: "item", item: { count: 1, id: "mekanismgenerators:turbine_blade" }, count: 4L }, { id: "6954CC041A8F5D4C", type: "item", item: { count: 1, id: "mekanismgenerators:rotational_complex" }, count: 1L }, { id: "2E46F12133139EBD", type: "item", item: { count: 1, id: "mekanismgenerators:electromagnetic_coil" }, count: 2L }]
+			rewards: [{ id: "30CD46DB4FEE8ACD", type: "xp", xp: 100 }]
+		}
+		{
+			id: "257AACCBA6E1691E"
+			x: 12.50d
+			y: -3.00d
+			dependencies: ["30712C0BF99C8929"]
+			tasks: [{ id: "4AA13B5D1BAA71BC", type: "item", item: { count: 1, id: "mekanism:radioactive_waste_barrel" }, count: 2L }]
+			rewards: [{ id: "2AC2D8A09C5038CC", type: "xp", xp: 50 }]
+		}
+		{
+			id: "64176F159774AD41"
+			x: 15.00d
+			y: -3.00d
+			dependencies: ["257AACCBA6E1691E", "2F83EB7AA9BB966D", "26CAF82EC16C965B"]
+			tasks: [{ id: "20B3EA28C2D2B235", type: "item", item: { count: 1, id: "mekanism:solar_neutron_activator" }, count: 1L }]
+			rewards: [{ id: "4293676AC12EAB0B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "43690E47FF26A5F3"
+			x: 17.50d
+			y: -3.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["64176F159774AD41"]
+			tasks: [{ id: "36B56D2C62BD5EFF", type: "item", item: { count: 1, id: "mekanism:pellet_polonium" }, count: 8L }]
+			rewards: [{ id: "30545CCD800B1AC4", type: "xp", xp: 100 }]
+		}
+		{
+			id: "404CC4D8BD5CFB99"
+			x: 15.00d
+			y: -4.60d
+			optional: true
+			dependencies: ["257AACCBA6E1691E"]
+			tasks: [{ id: "45C1FE148F7F539F", type: "item", item: { count: 1, id: "mekanism:pellet_plutonium" }, count: 4L }]
+			rewards: [{ id: "3AE6277B70DEEDF3", type: "xp", xp: 50 }]
+		}
+		{
+			id: "20A5AB26782A30FB"
+			x: 0.00d
+			y: 2.60d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["4E59EBEBF833162D"]
+			tasks: [{ id: "5EB5D59A9F3F0C03", type: "item", item: { count: 1, id: "bigreactors:yellorium_ingot" }, count: 16L }]
+			rewards: [{ id: "1BB3B36B517608B4", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1232F713F1AF31D7"
+			x: 0.00d
+			y: 4.20d
+			dependencies: ["4E59EBEBF833162D"]
+			tasks: [{ id: "22937566CBC2A02A", type: "item", item: { count: 1, id: "bigreactors:graphite_ingot" }, count: 16L }]
+			rewards: [{ id: "2B79428DF00A903C", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 16 }, { id: "70A7A733F6BA9874", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1C1B6EC6484679FB"
+			x: 2.50d
+			y: 3.40d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "bigreactors:basic_reactorcontroller" }
+			dependencies: ["20A5AB26782A30FB", "1232F713F1AF31D7"]
+			tasks: [{ id: "415A76BB84865845", type: "item", item: { count: 1, id: "bigreactors:basic_reactorcontroller" }, count: 1L }, { id: "3DF0BD224759A4BF", type: "item", item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }, count: 3L }, { id: "11BB06D0BEBC031B", type: "item", item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }, count: 1L }, { id: "79806807B7F4315A", type: "item", item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_passive" }, count: 1L }, { id: "57ECDAD32B846D22", type: "item", item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }, count: 1L }]
+			rewards: [{ id: "57F77332CB0A72D8", type: "xp", xp: 100 }]
+		}
+		{
+			id: "11010E98B3C09C51"
+			x: 5.00d
+			y: 3.40d
+			dependencies: ["1C1B6EC6484679FB"]
+			tasks: [{ id: "2FCA994D84E64A48", type: "item", item: { count: 1, id: "bigreactors:cyanite_ingot" }, count: 16L }]
+			rewards: [{ id: "427C0E1F88648119", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1249E5FB391B2DC6"
+			x: 7.50d
+			y: 3.40d
+			icon: { id: "bigreactors:reprocessorcontroller" }
+			dependencies: ["11010E98B3C09C51"]
+			tasks: [{ id: "64F430930C028B98", type: "item", item: { count: 1, id: "bigreactors:reprocessorcontroller" }, count: 1L }, { id: "316796C80E9425A5", type: "item", item: { count: 1, id: "bigreactors:reprocessorwasteinjector" }, count: 1L }, { id: "2B8F3008505C88DD", type: "item", item: { count: 1, id: "bigreactors:reprocessorfluidinjector" }, count: 1L }, { id: "1C1AF8312F1B581B", type: "item", item: { count: 1, id: "bigreactors:reprocessoroutputport" }, count: 1L }, { id: "2A92358A3046E2AF", type: "item", item: { count: 1, id: "bigreactors:reprocessorpowerport" }, count: 1L }, { id: "25220F6F3612F1D2", type: "item", item: { count: 1, id: "bigreactors:reprocessorcollector" }, count: 1L }]
+			rewards: [{ id: "455C993B05746E2B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5DD026897C3900D5"
+			x: 10.00d
+			y: 3.40d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["1249E5FB391B2DC6"]
+			tasks: [{ id: "284E1FFAE276A1EB", type: "item", item: { count: 1, id: "bigreactors:blutonium_ingot" }, count: 4L }]
+			rewards: [{ id: "2AE49C20DCBE2F56", type: "xp", xp: 100 }]
+		}
+		{
+			id: "16C4F60C48EBB77E"
+			x: 12.50d
+			y: 3.40d
+			optional: true
+			dependencies: ["5DD026897C3900D5"]
+			tasks: [{ id: "15806824CCE89F83", type: "item", item: { count: 1, id: "bigreactors:ludicrite_ingot" }, count: 4L }]
+			rewards: [{ id: "78278149493B62B4", type: "xp", xp: 50 }]
+		}
+		{
+			id: "24E5098E6AA9293A"
+			x: 7.50d
+			y: 5.00d
+			optional: true
+			icon: { id: "bigreactors:basic_turbinecontroller" }
+			dependencies: ["11010E98B3C09C51"]
+			tasks: [{ id: "5AA13BBEB284A04E", type: "item", item: { count: 1, id: "bigreactors:basic_turbinecontroller" }, count: 1L }, { id: "5D02A418FE020E43", type: "item", item: { count: 1, id: "bigreactors:basic_turbinerotorbearing" }, count: 1L }, { id: "471AB6E3E2EF8987", type: "item", item: { count: 1, id: "bigreactors:basic_turbinerotorshaft" }, count: 4L }, { id: "7FDFB2FC6039CFDD", type: "item", item: { count: 1, id: "bigreactors:basic_turbinerotorblade" }, count: 8L }]
+			rewards: [{ id: "2F3AACBEE19D3A11", type: "xp", xp: 50 }]
+		}
+		{
+			id: "28C726CE6BFE00CF"
+			x: 12.50d
+			y: 5.00d
+			optional: true
+			icon: { id: "powah:reactor_starter" }
+			dependencies: ["79E0867958B727FE"]
+			tasks: [{ id: "7725B20EC61B052A", type: "item", item: { count: 1, id: "powah:uraninite" }, count: 16L }, { id: "295C080DBD89BC6B", type: "item", item: { count: 1, id: "powah:reactor_starter" }, count: 36L }]
+			rewards: [{ id: "2D001AFD44B5C90F", type: "xp", xp: 50 }]
+		}
+	]
+}

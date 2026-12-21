@@ -1,0 +1,13 @@
+{
+  "item.kubejs.kinetic_mechanism": "Mechanizm kinetyczny",
+  "item.kubejs.incomplete_inductive_mechanism": "Niedokończony mechanizm indukcyjny",
+  "item.kubejs.inductive_mechanism": "Mechanizm indukcyjny",
+  "item.kubejs.industrial_mechanism": "Mechanizm przemysłowy",
+  "item.kubejs.logic_mechanism": "Mechanizm logiczny",
+  "item.kubejs.fusion_mechanism": "Mechanizm fuzyjny",
+  "item.kubejs.arcane_mechanism": "Mechanizm arkanowy",
+  "item.kubejs.meow_star": "Gwiazda Meow",
+  "item.create.precision_mechanism": "Mechanizm precyzyjny",
+  "item.create.incomplete_precision_mechanism": "Niedokończony mechanizm precyzyjny",
+  "block.ars_nouveau.enchanting_apparatus": "Aparatura zaklinająca"
+}

@@ -1,0 +1,168 @@
+{
+	id: "10F14348D71B682B"
+	group: "3EC4F57E1C5A360B"
+	order_index: 9
+	filename: "mekanism_start"
+	icon: { id: "mekanism:metallurgic_infuser" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "7569146892A855A4", image: "meowsmp:textures/quests/banner_age3.png", x: 5.00d, y: -6.00d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "20B5DB18D6748ED5", image: "mekanism:item/alloy_infused", x: 12.40d, y: -0.70d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+		{ id: "114F61A8979F7A20", image: "mekanism:item/basic_control_circuit", x: 12.40d, y: 1.50d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "2FD1C611A1FB24FA"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "4B3F4A93E5FEB889", type: "item", item: { count: 1, id: "mekanism:ingot_osmium" }, count: 16L }]
+			rewards: [{ id: "6BB31454A8E71411", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 16 }, { id: "641A56B205610142", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2E2F134449E1F59F"
+			x: 2.50d
+			y: -2.40d
+			dependencies: ["2FD1C611A1FB24FA"]
+			tasks: [{ id: "3C1CBCF94D08AAAD", type: "item", item: { count: 1, id: "mekanismgenerators:heat_generator" }, count: 1L }]
+			rewards: [{ id: "7ADB58F6947E14DE", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 4 }, { id: "65C8A1648C7F976A", type: "xp", xp: 25 }]
+		}
+		{
+			id: "36F9272373F738C0"
+			x: 2.50d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["2FD1C611A1FB24FA"]
+			tasks: [{ id: "43720B0819FA68B5", type: "item", item: { count: 1, id: "mekanism:metallurgic_infuser" }, count: 1L }]
+			rewards: [{ id: "29A027911B232CBC", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 32 }, { id: "1FC4F66CE07B3F0C", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4052DE378D3412E8"
+			x: 2.50d
+			y: 2.40d
+			icon: { id: "minecraft:redstone" }
+			dependencies: ["36F9272373F738C0"]
+			tasks: [{ id: "18347A883F0FCEE3", type: "checkmark" }]
+			rewards: [{ id: "46AA1710E1AC5131", type: "xp", xp: 25 }]
+		}
+		{
+			id: "7F5FCF7124FAEC13"
+			x: 5.00d
+			y: -2.40d
+			dependencies: ["36F9272373F738C0"]
+			tasks: [{ id: "2C135880BF613929", type: "item", item: { count: 1, id: "mekanism:ingot_steel" }, count: 16L }]
+			rewards: [{ id: "4EB868CE7875C0BC", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 16 }, { id: "35B2579D367BD71F", type: "xp", xp: 50 }]
+		}
+		{
+			id: "713B4EF38CA945D1"
+			x: 5.00d
+			y: -0.80d
+			dependencies: ["36F9272373F738C0"]
+			tasks: [{ id: "1572B840601BE8EF", type: "item", item: { count: 1, id: "mekanism:basic_control_circuit" }, count: 8L }]
+			rewards: [{ id: "6942AB7369572E88", type: "item", item: { count: 1, id: "mekanism:ingot_osmium" }, count: 8 }, { id: "1D08AB918ADB434D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "14EF1B55E6240ADA"
+			x: 5.00d
+			y: 0.80d
+			dependencies: ["36F9272373F738C0"]
+			tasks: [{ id: "7339313374034EA1", type: "item", item: { count: 1, id: "mekanism:alloy_infused" }, count: 16L }]
+			rewards: [{ id: "40018F08BE751266", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 16 }, { id: "189CA6737E059686", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2799D18CDD87E32A"
+			x: 7.50d
+			y: 0.40d
+			shape: "hexagon"
+			size: 1.40d
+			dependencies: ["713B4EF38CA945D1", "14EF1B55E6240ADA", "13E25D1F5488EAE3"]
+			tasks: [{ id: "3ADF6CE5028CDD2C", type: "item", item: { count: 1, id: "mekanism:advanced_control_circuit" }, count: 4L }]
+			rewards: [{ id: "23AB17FB5B086608", type: "item", item: { count: 1, id: "create:electron_tube" }, count: 2 }, { id: "61F2C0E62607AD75", type: "xp", xp: 50 }]
+		}
+		{
+			id: "559BA3375FDBF262"
+			x: 7.50d
+			y: -1.20d
+			optional: true
+			dependencies: ["713B4EF38CA945D1"]
+			tasks: [{ id: "30679661788B0257", type: "item", item: { count: 1, id: "mekanism:basic_bin" }, count: 1L }]
+			rewards: [{ id: "7ED2B605A166FCF0", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2834E53B15774081"
+			x: 7.50d
+			y: -4.20d
+			dependencies: ["7F5FCF7124FAEC13"]
+			tasks: [{ id: "167A1C2F3E29D1C6", type: "item", item: { count: 1, id: "mekanism:basic_universal_cable" }, count: 16L }]
+			rewards: [{ id: "341B20C66C2E01DC", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 16 }, { id: "73BAEA52F607CE5B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "76F8E416DFF9F035"
+			x: 7.50d
+			y: -2.70d
+			dependencies: ["7F5FCF7124FAEC13"]
+			tasks: [{ id: "11DF8A6DA5011B49", type: "item", item: { count: 1, id: "mekanism:configurator" }, count: 1L }]
+			rewards: [{ id: "210ABB5440134BB1", type: "xp", xp: 25 }]
+		}
+		{
+			id: "781A17A7A202D690"
+			x: 5.00d
+			y: -4.00d
+			optional: true
+			dependencies: ["7F5FCF7124FAEC13"]
+			tasks: [{ id: "51FB1165EE4D9E12", type: "item", item: { count: 1, id: "mekanismtools:steel_paxel" }, count: 1L }]
+			rewards: [{ id: "37174A063E9F4244", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1E315BA14EA2C014"
+			x: 7.50d
+			y: 2.00d
+			dependencies: ["14EF1B55E6240ADA"]
+			tasks: [{ id: "1B8C1D3DB011D669", type: "item", item: { count: 1, id: "mekanism:energy_tablet" }, count: 2L }]
+			rewards: [{ id: "6B60A230F42EB4A0", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 4 }, { id: "377B320C1099982B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "10C59A00465070C3"
+			x: 10.00d
+			y: 2.00d
+			optional: true
+			dependencies: ["1E315BA14EA2C014"]
+			tasks: [{ id: "5752B82FBED4518A", type: "item", item: { count: 1, id: "mekanismgenerators:solar_generator" }, count: 1L }]
+			rewards: [{ id: "37E98818C20E9BAF", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2D0FEE78DA97C04F"
+			x: 10.00d
+			y: 3.40d
+			optional: true
+			dependencies: ["1E315BA14EA2C014"]
+			tasks: [{ id: "6EF4F779FC377F22", type: "item", item: { count: 1, id: "mekanismgenerators:wind_generator" }, count: 1L }]
+			rewards: [{ id: "388EA038E53055F4", type: "xp", xp: 25 }]
+		}
+		{
+			id: "18756CE38BF8159D"
+			x: 7.50d
+			y: 3.60d
+			optional: true
+			dependencies: ["1E315BA14EA2C014"]
+			tasks: [{ id: "6996A0A3AB143147", type: "item", item: { count: 1, id: "mekanism:free_runners" }, count: 1L }]
+			rewards: [{ id: "527145205CEC961F", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4876721C0D4C17B2"
+			x: 10.00d
+			y: 0.40d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "mekanism:steel_casing" }
+			dependencies: ["2799D18CDD87E32A"]
+			tasks: [{ id: "431B97141AECE639", type: "checkmark" }]
+			rewards: [{ id: "6C74DE49A5DE8ECA", type: "item", item: { count: 1, id: "mekanism:ingot_steel" }, count: 8 }, { id: "27EA389DA5BAAC99", type: "xp", xp: 50 }]
+		}
+	]
+}

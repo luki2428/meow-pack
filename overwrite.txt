@@ -1,0 +1,4 @@
+# Pliki, które launcher przywraca u graczy przed każdą grą.
+# Questy i skrypty KubeJS muszą być identyczne z serwerem, inaczej receptury i postęp się rozjadą.
+config/ftbquests/**
+kubejs/**

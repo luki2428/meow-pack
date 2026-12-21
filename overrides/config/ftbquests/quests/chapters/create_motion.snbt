@@ -1,0 +1,194 @@
+{
+	id: "686CC523D1C65110"
+	group: "14808EF627CDB701"
+	order_index: 2
+	filename: "create_motion"
+	icon: { id: "create:water_wheel" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "206454C533268224", image: "meowsmp:textures/quests/banner_age1.png", x: 7.00d, y: -5.00d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "1F339A6FAA306151", image: "kubejs:item/kinetic_mechanism", x: 15.60d, y: -1.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "3D7F43977DC11D59"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["3AB476880D061825"]
+			tasks: [{ id: "3984736456610922", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 8L }]
+			rewards: [{ id: "781E81C9B83184C4", type: "item", item: { count: 1, id: "minecraft:iron_nugget" }, count: 18 }, { id: "1DF57BA51DF1C6E7", type: "xp", xp: 25 }]
+		}
+		{
+			id: "3C0C23BFB2AB9BE6"
+			x: 2.00d
+			y: -1.50d
+			dependencies: ["3D7F43977DC11D59"]
+			tasks: [{ id: "46DA176E645BA769", type: "item", item: { count: 1, id: "create:shaft" }, count: 8L }]
+			rewards: [{ id: "7F818EC819D3E5E2", type: "xp", xp: 10 }]
+		}
+		{
+			id: "7A6D2E020FA28E71"
+			x: 4.00d
+			y: -2.50d
+			dependencies: ["3C0C23BFB2AB9BE6"]
+			tasks: [{ id: "1BE115555DFC0101", type: "item", item: { count: 1, id: "create:cogwheel" }, count: 4L }]
+			rewards: [{ id: "7E8406EFC9CD880E", type: "xp", xp: 10 }]
+		}
+		{
+			id: "164681F6DE89500B"
+			x: 6.00d
+			y: -3.20d
+			dependencies: ["7A6D2E020FA28E71"]
+			tasks: [{ id: "282208CAACF6DFD9", type: "item", item: { count: 1, id: "create:large_cogwheel" }, count: 2L }]
+			rewards: [{ id: "103861D64D883FEC", type: "xp", xp: 10 }]
+		}
+		{
+			id: "2CE2B5F9FE4CF246"
+			x: 6.00d
+			y: -1.80d
+			optional: true
+			dependencies: ["7A6D2E020FA28E71"]
+			tasks: [{ id: "5321708A572F5BA1", type: "item", item: { count: 1, id: "create:gearbox" }, count: 1L }]
+			rewards: [{ id: "3D51D75F12BAED12", type: "xp", xp: 10 }]
+		}
+		{
+			id: "3F7BFB9A21AA5180"
+			x: 2.00d
+			y: 1.50d
+			optional: true
+			dependencies: ["3D7F43977DC11D59"]
+			tasks: [{ id: "1F4F96A11BC8D1AE", type: "item", item: { count: 1, id: "create:hand_crank" }, count: 1L }]
+			rewards: [{ id: "55CA6331AC4BDA1B", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5639A376974E8CE2"
+			x: 4.00d
+			y: -0.80d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["3C0C23BFB2AB9BE6"]
+			tasks: [{ id: "4F6068DB25D9C205", type: "item", item: { count: 1, id: "create:water_wheel" }, count: 1L }]
+			rewards: [{ id: "23F62AD0E464039A", type: "item", item: { count: 1, id: "create:shaft" }, count: 8 }, { id: "2F10AC0BA0227FE5", type: "xp", xp: 25 }]
+		}
+		{
+			id: "23FAC3793C69EB54"
+			x: 6.00d
+			y: -0.40d
+			optional: true
+			dependencies: ["5639A376974E8CE2"]
+			tasks: [{ id: "6A43B7136734EB9A", type: "item", item: { count: 1, id: "create:large_water_wheel" }, count: 1L }]
+			rewards: [{ id: "28830443C09C1764", type: "xp", xp: 25 }]
+		}
+		{
+			id: "41D0E497D05FBC9A"
+			x: 2.00d
+			y: 3.00d
+			optional: true
+			icon: { id: "create:windmill_bearing" }
+			dependencies: ["3D7F43977DC11D59"]
+			tasks: [{ id: "7EF06E3F7F8C8B6D", type: "item", item: { count: 1, id: "create:windmill_bearing" }, count: 1L }, { id: "2CA30E627A0813CB", type: "item", item: { count: 1, id: "create:white_sail" }, count: 12L }]
+			rewards: [{ id: "18E61F93D4BB9D06", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 8 }, { id: "6C1655C5BB74773C", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5F159926DEB0C063"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["3D7F43977DC11D59"]
+			tasks: [{ id: "582B9A8998C134FF", type: "item", item: { count: 1, id: "create:andesite_casing" }, count: 4L }]
+			rewards: [{ id: "1CEE044184AB3E52", type: "item", item: { count: 1, id: "minecraft:stripped_oak_log" }, count: 8 }, { id: "2D6A1CF157BC7597", type: "xp", xp: 10 }]
+		}
+		{
+			id: "3B84FF610C7D1F31"
+			x: 4.00d
+			y: 1.60d
+			dependencies: ["5F159926DEB0C063"]
+			tasks: [{ id: "2C7743CE981093F7", type: "item", item: { count: 1, id: "create:goggles" }, count: 1L }]
+			rewards: [{ id: "41D236888701C8DF", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1BA93C17C586A2F7"
+			x: 6.00d
+			y: 2.60d
+			optional: true
+			dependencies: ["3B84FF610C7D1F31"]
+			tasks: [{ id: "1F2DCB77D3F568D0", type: "item", item: { count: 1, id: "create:wrench" }, count: 1L }]
+			rewards: [{ id: "2457E4FBDF597A79", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5AA5086F08576DDA"
+			x: 6.00d
+			y: 1.40d
+			optional: true
+			dependencies: ["3B84FF610C7D1F31"]
+			tasks: [{ id: "13C21976C56503A4", type: "item", item: { count: 1, id: "create:stressometer" }, count: 1L }]
+			rewards: [{ id: "47F194DE24717275", type: "xp", xp: 10 }]
+		}
+		{
+			id: "7D6BD99A218B0B38"
+			x: 8.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["5F159926DEB0C063", "5639A376974E8CE2"]
+			tasks: [{ id: "2F80614D0D22A421", type: "item", item: { count: 1, id: "create:mechanical_press" }, count: 1L }]
+			rewards: [{ id: "2AA743ED9667674D", type: "item", item: { count: 1, id: "create:depot" }, count: 1 }, { id: "14C2A347C85974AF", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4865CAC0FEFE38FD"
+			x: 10.00d
+			y: -1.00d
+			dependencies: ["7D6BD99A218B0B38"]
+			tasks: [{ id: "2AF3EADB4549B972", type: "item", item: { count: 1, id: "create:iron_sheet" }, count: 8L }]
+			rewards: [{ id: "25E4E3CF0312D345", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }, { id: "50A750B5D6E08379", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1B564301782A9696"
+			x: 8.00d
+			y: 1.60d
+			dependencies: ["3D7F43977DC11D59"]
+			tasks: [{ id: "73044AB4B2522703", type: "item", item: { count: 1, id: "create:basin" }, count: 1L }]
+			rewards: [{ id: "27B4FA6871EC78EE", type: "xp", xp: 10 }]
+		}
+		{
+			id: "41B4718883DBF03F"
+			x: 12.00d
+			y: 1.60d
+			dependencies: ["4865CAC0FEFE38FD", "1B564301782A9696"]
+			tasks: [{ id: "71AD0E9B00D32D25", type: "item", item: { count: 1, id: "create:mechanical_mixer" }, count: 1L }]
+			rewards: [{ id: "639B1DA202078FD2", type: "item", item: { count: 1, id: "minecraft:andesite" }, count: 32 }, { id: "6811032FD989A862", type: "xp", xp: 25 }]
+		}
+		{
+			id: "46392364536121A4"
+			x: 14.00d
+			y: 0.00d
+			shape: "gear"
+			size: 2.00d
+			dependencies: ["4865CAC0FEFE38FD", "1B564301782A9696"]
+			tasks: [{ id: "164831C6FE1AA9A0", type: "item", item: { count: 1, id: "kubejs:kinetic_mechanism" }, count: 4L }]
+			rewards: [{ id: "23B786485928523D", type: "xp_levels", xp_levels: 5 }, { id: "19D00CCA2BB28D74", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 16 }, { id: "66C21CACC9254AAF", type: "item", item: { count: 1, id: "create:cogwheel" }, count: 8 }]
+		}
+		{
+			id: "35736EE54C25677B"
+			x: 16.00d
+			y: 1.20d
+			dependencies: ["46392364536121A4"]
+			tasks: [{ id: "733A043286F8C435", type: "item", item: { count: 1, id: "waystones:waystone" }, count: 1L }]
+			rewards: [{ id: "2BF542F355F03425", type: "item", item: { count: 1, id: "waystones:warp_scroll" }, count: 2 }, { id: "5385220A2CC64B93", type: "xp", xp: 50 }]
+		}
+		{
+			id: "13C4C671D7A2A83E"
+			x: 16.00d
+			y: -1.20d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "create:millstone" }
+			dependencies: ["46392364536121A4"]
+			tasks: [{ id: "128D82F37FA7F95F", type: "checkmark" }]
+			rewards: [{ id: "7864FC608E3842FF", type: "xp", xp: 25 }]
+		}
+	]
+}

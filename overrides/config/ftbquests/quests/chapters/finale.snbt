@@ -1,0 +1,170 @@
+{
+	id: "6040B4B0632254C0"
+	group: "5EB5D9AB5BA7941E"
+	order_index: 32
+	filename: "finale"
+	icon: { id: "kubejs:meow_star" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "681C7FC8530BA3ED", image: "meowsmp:textures/quests/banner_age7.png", x: 0.00d, y: -6.80d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "6F81B8E9AB70B77C", image: "kubejs:item/meow_star", x: 10.80d, y: 0.00d, width: 3.00d, height: 3.00d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "645B71DAEBAF5EC2"
+			x: -7.40d
+			y: -3.40d
+			shape: "hexagon"
+			size: 1.60d
+			icon: { id: "kubejs:meow_star" }
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "42331779AE11F0ED", type: "checkmark" }]
+			rewards: [{ id: "6903E844FDF8055B", type: "xp", xp: 100 }]
+		}
+		{
+			id: "34D64B15C343D54B"
+			x: 4.40d
+			y: 0.94d
+			icon: { id: "kubejs:fusion_mechanism" }
+			dependencies: ["6C770C56FC06607C", "1671340A5ACA245D"]
+			tasks: [{ id: "669DEDD58C791D86", type: "item", item: { count: 1, id: "kubejs:fusion_mechanism" }, count: 2L }, { id: "6E4EB618D8015925", type: "item", item: { count: 1, id: "kubejs:arcane_mechanism" }, count: 2L }]
+			rewards: [{ id: "7BBC8D1A5874ACD0", type: "xp", xp: 100 }]
+		}
+		{
+			id: "7C1088B309108FC1"
+			x: 3.64d
+			y: 2.65d
+			dependencies: ["4ED48C3D164D02E5"]
+			tasks: [{ id: "5A95EEFDFBDE63C5", type: "item", item: { count: 1, id: "mekanism:pellet_antimatter" }, count: 1L }]
+			rewards: [{ id: "334830C30B0F73A5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7B30173C3403C710"
+			x: 2.25d
+			y: 3.90d
+			dependencies: ["7CB768425F547DC1"]
+			tasks: [{ id: "218758B207F69D92", type: "item", item: { count: 1, id: "ae2:singularity" }, count: 1L }]
+			rewards: [{ id: "529C19EEA35C265B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "43342E29518E30B7"
+			x: 0.47d
+			y: 4.48d
+			dependencies: ["1F314C086F023637"]
+			tasks: [{ id: "3886E91E9FF8A3D0", type: "item", item: { count: 1, id: "powah:crystal_nitro" }, count: 1L }]
+			rewards: [{ id: "14FDB6A13EE6CCEA", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2FD9AFDDDB5F73A9"
+			x: -1.39d
+			y: 4.28d
+			dependencies: ["280024738A7659E1"]
+			tasks: [{ id: "18E061A584646F09", type: "item", item: { count: 1, id: "ad_astra:calorite_ingot" }, count: 1L }]
+			rewards: [{ id: "256EEE82AF0881E6", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7D5E4A13B0EE8972"
+			x: -3.01d
+			y: 3.34d
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "739DC3D5229EF4B5", type: "item", item: { count: 1, id: "create:netherite_diving_helmet" }, count: 1L }]
+			rewards: [{ id: "61DD1C08C3C1F980", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5F526397EE915FEA"
+			x: -4.11d
+			y: 1.83d
+			dependencies: ["6CF58E8687409FCF"]
+			tasks: [{ id: "469E3BEE68F0AD18", type: "item", item: { count: 1, id: "mysticalagradditions:insanium_block" }, count: 1L }]
+			rewards: [{ id: "6D80EF06B7FB7ADD", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6767EC3BF3B150D1"
+			x: -4.50d
+			y: 0.00d
+			dependencies: ["31DB1C90BCBE4823"]
+			tasks: [{ id: "2514CCF7EB71725A", type: "item", item: { count: 1, id: "ars_nouveau:wilden_tribute" }, count: 1L }]
+			rewards: [{ id: "67251B2827D68BC3", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2AA0F2EF04FF6557"
+			x: -4.11d
+			y: -1.83d
+			dependencies: ["53D4C671CCE0EFDB"]
+			tasks: [{ id: "18813C76138D9905", type: "item", item: { count: 1, id: "occultism:iesnium_ingot" }, count: 1L }]
+			rewards: [{ id: "3256F41E506DC52C", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6BEE4EFC811F12C1"
+			x: -3.01d
+			y: -3.34d
+			dependencies: ["6A5DEDA3BE3C3FEA"]
+			tasks: [{ id: "5A4D397DC0875EA7", type: "item", item: { count: 1, id: "neovitae:blood_orb_archmage" }, count: 1L }]
+			rewards: [{ id: "52CE80303E6313C5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5A6A44513CB27F1E"
+			x: -1.39d
+			y: -4.28d
+			dependencies: ["591CFCCB4735F882"]
+			tasks: [{ id: "1A48C91BB728DF2F", type: "item", item: { count: 1, id: "cataclysm:ignitium_ingot" }, count: 1L }]
+			rewards: [{ id: "336C4A3ADB1CDC36", type: "xp", xp: 50 }]
+		}
+		{
+			id: "55753F427A20BE0B"
+			x: 0.47d
+			y: -4.48d
+			dependencies: ["35E78AB6578C58CC"]
+			tasks: [{ id: "788CB83DB3EF1773", type: "item", item: { count: 1, id: "deeperdarker:heart_of_the_deep" }, count: 1L }]
+			rewards: [{ id: "7ED9C90C7436F0FB", type: "xp", xp: 50 }]
+		}
+		{
+			id: "32F4C9F670E355B7"
+			x: 2.25d
+			y: -3.90d
+			dependencies: ["2AC08300BF47DBE2"]
+			tasks: [{ id: "548D78B510992A16", type: "item", item: { count: 1, id: "eternal_starlight:golem_steel_ingot" }, count: 1L }]
+			rewards: [{ id: "17C332AB8D120611", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2944F0953265429B"
+			x: 3.64d
+			y: -2.65d
+			dependencies: ["13D9A4211AAF0BD0"]
+			tasks: [{ id: "4F849D72C819F0A4", type: "item", item: { count: 1, id: "draconicevolution:awakened_core" }, count: 1L }]
+			rewards: [{ id: "2DC4365EB01E0BA5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "214469CBDCA0639C"
+			x: 4.40d
+			y: -0.94d
+			icon: { id: "draconicevolution:wyvern_crafting_injector" }
+			dependencies: ["20DB10E3AB250887"]
+			tasks: [{ id: "3FA642386C3CD905", type: "item", item: { count: 1, id: "draconicevolution:crafting_core" }, count: 1L }, { id: "7CA5B0D70280AD6F", type: "item", item: { count: 1, id: "draconicevolution:wyvern_crafting_injector" }, count: 16L }]
+			rewards: [{ id: "104B652962B8E205", type: "xp", xp: 100 }]
+		}
+		{
+			id: "4003263F360851EF"
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 3.00d
+			dependencies: ["34D64B15C343D54B", "7C1088B309108FC1", "7B30173C3403C710", "43342E29518E30B7", "2FD9AFDDDB5F73A9", "7D5E4A13B0EE8972", "5F526397EE915FEA", "6767EC3BF3B150D1", "2AA0F2EF04FF6557", "6BEE4EFC811F12C1", "5A6A44513CB27F1E", "55753F427A20BE0B", "32F4C9F670E355B7", "2944F0953265429B", "214469CBDCA0639C", "6C770C56FC06607C", "1671340A5ACA245D", "13D9A4211AAF0BD0"]
+			tasks: [{ id: "4522F5B86222D73B", type: "item", item: { count: 1, id: "kubejs:meow_star" }, count: 1L }]
+			rewards: [{ id: "6CAF06880A3A3A5A", type: "xp_levels", xp_levels: 30 }, { id: "30916F0B7D52D5B8", type: "item", item: { count: 1, id: "minecraft:nether_star" }, count: 4 }, { id: "7FEE9C13D72930EF", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, count: 4 }]
+		}
+		{
+			id: "3FA57425CA45C7A5"
+			x: 7.60d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.80d
+			icon: { id: "minecraft:firework_rocket" }
+			dependencies: ["4003263F360851EF"]
+			tasks: [{ id: "69B348BD54D9E8B6", type: "checkmark" }]
+			rewards: [{ id: "1665E80108B38374", type: "xp_levels", xp_levels: 10 }, { id: "4B689D4AC654A091", type: "item", item: { count: 1, id: "minecraft:firework_rocket" }, count: 64 }]
+		}
+	]
+}

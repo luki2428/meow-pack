@@ -1,0 +1,154 @@
+{
+	id: "2B2C657E3697B8B4"
+	group: "2F7F4D0A9F965278"
+	order_index: 5
+	filename: "brass"
+	icon: { id: "create:precision_mechanism" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "3A5657F04A649771", image: "meowsmp:textures/quests/banner_age2.png", x: 6.00d, y: -5.00d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "7B1666A0ED06836B", image: "create:item/precision_mechanism", x: 12.60d, y: 1.60d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "23BFF64D88E5A953"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["783379A759249E6B", "41B4718883DBF03F"]
+			tasks: [{ id: "3B5D56AAD49CA7F2", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 16L }]
+			rewards: [{ id: "5625D451967DC545", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 16 }, { id: "50DC1DA480C6F665", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6A413FB90FADB749"
+			x: 2.00d
+			y: -1.20d
+			dependencies: ["23BFF64D88E5A953"]
+			tasks: [{ id: "26251C5AFB00E41A", type: "item", item: { count: 1, id: "create:brass_casing" }, count: 4L }]
+			rewards: [{ id: "4878F19FB65F1783", type: "xp", xp: 25 }]
+		}
+		{
+			id: "24D3B1E49842E75A"
+			x: 2.00d
+			y: 1.20d
+			dependencies: ["1E76369FBCB2BD70"]
+			tasks: [{ id: "196A3B8FF1287746", type: "item", item: { count: 1, id: "create:polished_rose_quartz" }, count: 4L }]
+			rewards: [{ id: "730FDB65A1401BB0", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 32 }, { id: "4E2C19C0976E29BD", type: "xp", xp: 25 }]
+		}
+		{
+			id: "13E25D1F5488EAE3"
+			x: 4.00d
+			y: 1.20d
+			dependencies: ["24D3B1E49842E75A"]
+			tasks: [{ id: "280ED62A1F0FE7E2", type: "item", item: { count: 1, id: "create:electron_tube" }, count: 8L }]
+			rewards: [{ id: "3E392DA9090C6E52", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2CE9040FA0565F73"
+			x: 6.00d
+			y: -1.20d
+			dependencies: ["6A413FB90FADB749", "13E25D1F5488EAE3"]
+			tasks: [{ id: "111535AAF6DBD8E7", type: "item", item: { count: 1, id: "create:mechanical_crafter" }, count: 9L }]
+			rewards: [{ id: "2A97552C7CE04F3B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5544FD1932609C11"
+			x: 4.00d
+			y: -0.40d
+			dependencies: ["23BFF64D88E5A953"]
+			tasks: [{ id: "229FBC312CD00868", type: "item", item: { count: 1, id: "create:brass_hand" }, count: 1L }]
+			rewards: [{ id: "5E747AD1D48693EC", type: "xp", xp: 10 }]
+		}
+		{
+			id: "327CD505D5F851CB"
+			x: 6.00d
+			y: 0.40d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["5544FD1932609C11", "13E25D1F5488EAE3", "46392364536121A4"]
+			tasks: [{ id: "2BFFAD3A6FD6DC4E", type: "item", item: { count: 1, id: "create:deployer" }, count: 3L }]
+			rewards: [{ id: "1645272952FCF0B7", type: "item", item: { count: 1, id: "create:golden_sheet" }, count: 8 }, { id: "511DB87F06EB1DB8", type: "xp", xp: 50 }]
+		}
+		{
+			id: "27DFAA1C45847DAB"
+			x: 9.00d
+			y: 0.40d
+			shape: "gear"
+			size: 2.00d
+			dependencies: ["327CD505D5F851CB"]
+			tasks: [{ id: "1C5411764E85F5BC", type: "item", item: { count: 1, id: "create:precision_mechanism" }, count: 4L }]
+			rewards: [{ id: "7AFB36F8C27FFEA5", type: "xp_levels", xp_levels: 5 }, { id: "74CDF0ED4ED95A62", type: "item", item: { count: 1, id: "create:golden_sheet" }, count: 16 }, { id: "6C0BF9E4ED973503", type: "item", item: { count: 1, id: "create:large_cogwheel" }, count: 8 }]
+		}
+		{
+			id: "7BC15DAA7B31F9A0"
+			x: 11.00d
+			y: -1.60d
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "21B416F83F0CB455", type: "item", item: { count: 1, id: "create:mechanical_arm" }, count: 1L }]
+			rewards: [{ id: "1B370CCF591F329F", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6F2C052F5E16F886"
+			x: 4.00d
+			y: -2.40d
+			optional: true
+			icon: { id: "create:brass_funnel" }
+			dependencies: ["6A413FB90FADB749"]
+			tasks: [{ id: "2FA44C71B19062FB", type: "item", item: { count: 1, id: "create:brass_funnel" }, count: 2L }, { id: "7DE4CA02393A5760", type: "item", item: { count: 1, id: "create:smart_chute" }, count: 1L }]
+			rewards: [{ id: "281A28903DCB40AB", type: "xp", xp: 25 }]
+		}
+		{
+			id: "3C67A8EBA7B0CC58"
+			x: 2.00d
+			y: 3.00d
+			shape: "hexagon"
+			size: 1.30d
+			icon: { id: "create:steam_engine" }
+			dependencies: ["23BFF64D88E5A953", "12F873EDBC1F6303"]
+			tasks: [{ id: "5C0033C77B27F079", type: "item", item: { count: 1, id: "create:steam_engine" }, count: 2L }, { id: "7F74FC75BAA34378", type: "item", item: { count: 1, id: "create:fluid_tank" }, count: 4L }]
+			rewards: [{ id: "3BA679083021FEAC", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 8 }, { id: "6056580513661DEE", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2EBCAA65106B054F"
+			x: 11.00d
+			y: -0.20d
+			optional: true
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "61893540CA9A6C3E", type: "item", item: { count: 1, id: "create:rotation_speed_controller" }, count: 1L }]
+			rewards: [{ id: "1B08C290A867F473", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6D2109B1A61DA4C3"
+			x: 4.00d
+			y: 3.00d
+			optional: true
+			icon: { id: "create:spout" }
+			dependencies: ["23BFF64D88E5A953", "12F873EDBC1F6303"]
+			tasks: [{ id: "222C4B02EA3AAE7E", type: "item", item: { count: 1, id: "create:spout" }, count: 1L }, { id: "3068A09F868EE9C6", type: "item", item: { count: 1, id: "create:item_drain" }, count: 1L }]
+			rewards: [{ id: "5DCB83047F70304D", type: "xp", xp: 25 }]
+		}
+		{
+			id: "73AFD572ED71E4BD"
+			x: 11.00d
+			y: 1.20d
+			optional: true
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "7F88B2D155B7D464", type: "item", item: { count: 1, id: "create_jetpack:jetpack" }, count: 1L }]
+			rewards: [{ id: "645B37301117BD2B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5F3AFED03C554644"
+			x: 9.00d
+			y: 3.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "createaddition:alternator" }
+			dependencies: ["27DFAA1C45847DAB", "3C67A8EBA7B0CC58"]
+			tasks: [{ id: "36DB0480540B0935", type: "checkmark" }]
+			rewards: [{ id: "1E9C4832E8DBE2E2", type: "xp", xp: 50 }]
+		}
+	]
+}

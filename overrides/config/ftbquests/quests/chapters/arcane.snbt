@@ -1,0 +1,98 @@
+{
+	id: "288AA7F7B19FBA27"
+	group: "2CD8268861E0B958"
+	order_index: 33
+	filename: "arcane"
+	icon: { id: "kubejs:arcane_mechanism" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "3EA12231FEA08EF4", image: "meowsmp:textures/quests/banner_magic.png", x: 5.00d, y: -5.40d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "535F1B97C601CE3D", image: "kubejs:item/arcane_mechanism", x: 1.60d, y: -2.60d, width: 1.50d, height: 1.50d, rotation: 0.0d }
+		{ id: "68E7A78477FCA2A0", image: "minecraft:item/ender_eye", x: 10.00d, y: 2.40d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "63D3759778669726"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "ars_nouveau:source_gem" }
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "46151A8EFC372A56", type: "checkmark" }]
+			rewards: [{ id: "18CCC49CB09A4C25", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1671340A5ACA245D"
+			x: 4.00d
+			y: 0.00d
+			shape: "gear"
+			size: 2.00d
+			dependencies: ["27DFAA1C45847DAB", "551AE7E74D982BFB", "212966631716E0F2", "3E29A623B97B68F7", "1D7B45B6F4801F92", "6BAEB7266FD07BDB", "2B8A5FFA737FAF24"]
+			tasks: [{ id: "53E9696735672C71", type: "item", item: { count: 1, id: "kubejs:arcane_mechanism" }, count: 1L }]
+			rewards: [{ id: "33251F712C89C4E9", type: "xp_levels", xp_levels: 5 }, { id: "2FEC21486111EDE8", type: "item", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 8 }, { id: "751F4446322F075E", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 8 }]
+		}
+		{
+			id: "4C95EC8E7318BBEA"
+			x: 4.80d
+			y: -3.10d
+			icon: { id: "enderstorage:ender_chest" }
+			dependencies: ["1671340A5ACA245D"]
+			tasks: [{ id: "5039C37E886C686E", type: "item", item: { count: 1, id: "enderstorage:ender_chest" }, count: 1L }, { id: "724D8C6EC2034FB6", type: "item", item: { count: 1, id: "enderstorage:ender_tank" }, count: 1L }]
+			rewards: [{ id: "36A04A771BC7C0AD", type: "item", item: { count: 1, id: "minecraft:blaze_rod" }, count: 4 }, { id: "2A2F95415F22018B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "273D77B6FBBFC266"
+			x: 6.30d
+			y: -2.30d
+			dependencies: ["1671340A5ACA245D"]
+			tasks: [{ id: "5546CC44A1F6BE88", type: "item", item: { count: 1, id: "mekanism:teleportation_core" }, count: 1L }]
+			rewards: [{ id: "1C96639D6565F7FD", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 8 }, { id: "5FEF693601442E19", type: "xp", xp: 75 }]
+		}
+		{
+			id: "5275B46659C27F34"
+			x: 7.10d
+			y: -0.80d
+			dependencies: ["1671340A5ACA245D"]
+			tasks: [{ id: "164BB670F9B455BA", type: "item", item: { count: 1, id: "ae2:quantum_ring" }, count: 1L }]
+			rewards: [{ id: "23C553DFF929E678", type: "xp", xp: 75 }]
+		}
+		{
+			id: "3497D4DA8A732513"
+			x: 7.10d
+			y: 0.80d
+			dependencies: ["1671340A5ACA245D"]
+			tasks: [{ id: "6BB7F6A25F5ED89A", type: "item", item: { count: 1, id: "fluxnetworks:flux_core" }, count: 4L }]
+			rewards: [{ id: "3DB5D20627895CE7", type: "xp", xp: 75 }]
+		}
+		{
+			id: "5DA3BE4FF3A4F49E"
+			x: 6.30d
+			y: 2.30d
+			dependencies: ["1671340A5ACA245D"]
+			tasks: [{ id: "14D0610CB6A8458F", type: "item", item: { count: 1, id: "rftoolsutility:matter_transmitter" }, count: 1L }]
+			rewards: [{ id: "5E934EA3D7DD2E6C", type: "xp", xp: 75 }]
+		}
+		{
+			id: "6BC44930656D8084"
+			x: 4.80d
+			y: 3.10d
+			dependencies: ["1671340A5ACA245D"]
+			tasks: [{ id: "4EA24CD8D51E506B", type: "item", item: { count: 1, id: "enderio:ensouled_chassis" }, count: 1L }]
+			rewards: [{ id: "684AAC02085B4EB9", type: "xp", xp: 75 }]
+		}
+		{
+			id: "124DD4D09B55031A"
+			x: 10.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			icon: { id: "kubejs:meow_star" }
+			dependencies: ["1671340A5ACA245D"]
+			tasks: [{ id: "23D19947F79DD9E8", type: "checkmark" }]
+			rewards: [{ id: "2311D1008D19CF6F", type: "xp", xp: 50 }]
+		}
+	]
+}
