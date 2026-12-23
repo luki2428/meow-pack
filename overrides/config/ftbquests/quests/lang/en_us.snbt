@@ -6551,12 +6551,6 @@
 		"The drone flies on compressed air. You charge it at a Charging Station, and in the program you can tell it to return there on its own."
 	]
 	quest.696A7E9ED614219B.title: "Drones and the Programmer"
-	quest.697ED448079A2B26.quest_desc: [
-		"&6Every Compat&r adds variants of furniture, doors, fences and other decor for every wood in the pack, including those from Biomes O' Plenty. If you like a certain tree species, you will find almost everything made from it."
-		""
-		"In JEI, type the name of a wood, for example &efir&r, to see all of its variants."
-	]
-	quest.697ED448079A2B26.title: "Furniture from Every Wood"
 	quest.6990E79BC37B873A.quest_desc: [
 		"Every jetpack starts with a &6Leather Strap&r, and in this pack the strap costs an &6Inductive Mechanism&r. The rest is a cell, a capacitor and thrusters of the same material."
 		""

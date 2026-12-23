@@ -1,5 +1,11 @@
 [
   {
+    "id": "1.0.1",
+    "date": "2026-12-23",
+    "title": "Optymalizacja zużycia RAM",
+    "body": "- Nowe mody: Discord & Chat Images, JEIOptimizer, OfflineSkins\n- Usunięte mody: Every Compat (Wood Good)\n- Zmiany w questach\n- Zmiany w konfiguracji modów (1 plik)"
+  },
+  {
     "id": "1.0.0",
     "date": "2026-12-23",
     "title": "Nowe mody w paczce",

@@ -6551,12 +6551,6 @@
 		"Dron lata na sprężonym powietrzu. Naładujesz go na stacji ładowania, a w programie możesz kazać mu wracać tam samemu."
 	]
 	quest.696A7E9ED614219B.title: "Drony i programator"
-	quest.697ED448079A2B26.quest_desc: [
-		"&6Every Compat&r dorabia warianty mebli, drzwi, płotów i innych dekoracji dla każdego drewna w paczce, także z Biomes O' Plenty. Jeśli lubisz jakiś gatunek drzewa, znajdziesz z niego prawie wszystko."
-		""
-		"W JEI wpisz nazwę drewna, np. &ejodła&r, żeby zobaczyć wszystkie jego warianty."
-	]
-	quest.697ED448079A2B26.title: "Meble z każdego drewna"
 	quest.6990E79BC37B873A.quest_desc: [
 		"Każdy plecak zaczyna się od &6skórzanego pasa&r, a pas w tej paczce kosztuje &6mechanizm indukcyjny&r. Reszta to ogniwo, kondensator i silniki z tego samego materiału."
 		""
