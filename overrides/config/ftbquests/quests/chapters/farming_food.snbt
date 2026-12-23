@@ -1,7 +1,7 @@
 {
 	id: "37018A73BD4C7842"
 	group: "1F87C288DC34E475"
-	order_index: 47
+	order_index: 56
 	filename: "farming_food"
 	icon: { id: "farmersdelight:roast_chicken_block" }
 	default_hide_dependency_lines: false

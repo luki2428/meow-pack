@@ -1,0 +1,24 @@
+{
+  "entity": "born_in_chaos_v1:restless_spirit",
+  "variants": [],
+  "name_color": "#7FD6D0",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meowsmp.restless_spirit",
+  "fabricator_drops": [
+    {
+      "id": "born_in_chaos_v1:ethereal_spirit",
+      "count": 16
+    },
+    {
+      "id": "minecraft:chain",
+      "count": 8
+    }
+  ]
+}

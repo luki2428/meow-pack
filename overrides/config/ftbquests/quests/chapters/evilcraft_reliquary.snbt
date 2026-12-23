@@ -1,7 +1,7 @@
 {
 	id: "642FD9ACD663E34F"
 	group: "2CD8268861E0B958"
-	order_index: 41
+	order_index: 47
 	filename: "evilcraft_reliquary"
 	icon: { id: "evilcraft:dark_gem" }
 	default_hide_dependency_lines: false
@@ -159,7 +159,7 @@
 			id: "3CC1C37512249878"
 			x: 2.00d
 			y: 4.60d
-			dependencies: ["12887A1747CB8AB1"]
+			dependencies: ["12887A1747CB8AB1", "1671340A5ACA245D"]
 			tasks: [{ id: "4C2FA36B884BC1B8", type: "item", item: { count: 1, id: "reliquary:alkahestry_tome" }, count: 1L }]
 			rewards: [{ id: "63061756189990D6", type: "xp", xp: 75 }]
 		}

@@ -1,7 +1,7 @@
 {
 	id: "2855226966217282"
 	group: "1BA6F5E98B7D5A75"
-	order_index: 24
+	order_index: 27
 	filename: "mekanism_advanced"
 	icon: { id: "mekanism:ultimate_control_circuit" }
 	default_hide_dependency_lines: false

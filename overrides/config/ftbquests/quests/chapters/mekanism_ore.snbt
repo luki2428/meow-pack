@@ -1,7 +1,7 @@
 {
 	id: "717E53DB9DD78ACF"
 	group: "38885BDA2FBCB3BE"
-	order_index: 14
+	order_index: 16
 	filename: "mekanism_ore"
 	icon: { id: "mekanism:enrichment_chamber" }
 	default_hide_dependency_lines: false

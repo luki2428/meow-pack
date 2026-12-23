@@ -7,6 +7,10 @@
 		"Alloys, capacitors, conduits and soul machines"
 	]
 	chapter.10F8FEFAF304962D.title: "Ender IO"
+	chapter.114CC0E7C3C1F42C.chapter_subtitle: [
+		"Little helpers on your hotbar"
+	]
+	chapter.114CC0E7C3C1F42C.title: "Inventory Pets"
 	chapter.12BEDA82D0A0E2AD.chapter_subtitle: [
 		"Source, glyphs, the enchanting apparatus and the Wilden Chimera"
 	]
@@ -23,6 +27,10 @@
 		"The digital era: processors, data networks, reactors and the first rockets"
 	]
 	chapter.2061AB0D256FA464.title: "Logic Mechanism"
+	chapter.2628543C7F9EACAA.chapter_subtitle: [
+		"From a glider to gravity: what you fly and when"
+	]
+	chapter.2628543C7F9EACAA.title: "Flight Through the Ages"
 	chapter.26B7B934629FB04B.chapter_subtitle: [
 		"Black quartz, reconstructor crystals and machines for every job"
 	]
@@ -59,6 +67,10 @@
 		"The fusion reactor, induction matrix, SPS and MekaSuit"
 	]
 	chapter.29EB764BB7659664.title: "Fusion and Antimatter"
+	chapter.2A7E8B23ACA1549F.chapter_subtitle: [
+		"Whole halls hidden in a single block"
+	]
+	chapter.2A7E8B23ACA1549F.title: "Compact Machines"
 	chapter.2B2C657E3697B8B4.chapter_subtitle: [
 		"Create: brass, electron tubes, deployers and sequenced assembly"
 	]
@@ -107,6 +119,10 @@
 		"Meteorites, processors, the ME network and autocrafting"
 	]
 	chapter.430D4F6CF76FEBEE.title: "Applied Energistics 2"
+	chapter.4526CF6DC7E3FBF1.chapter_subtitle: [
+		"Create Deep Seas: sails, diving and a dry deck under water"
+	]
+	chapter.4526CF6DC7E3FBF1.title: "Ships and Submarines"
 	chapter.46CC931DDE370F26.chapter_subtitle: [
 		"A glowstone portal, three dungeons, Deep Aether and a citadel"
 	]
@@ -115,6 +131,10 @@
 		"The Wither, the Warden, Cataclysm monsters and Apotheosis invaders"
 	]
 	chapter.4A377D6E8AC0DF74.title: "Bosses"
+	chapter.4A4E6F9D40FA8631.chapter_subtitle: [
+		"Rotation batteries, off-road vehicles, roller coasters and organs"
+	]
+	chapter.4A4E6F9D40FA8631.title: "Create Add-ons"
 	chapter.4AFA7E8B2F313E47.chapter_subtitle: [
 		"Coke, steel, high-voltage wires and big machines"
 	]
@@ -135,10 +155,18 @@
 		"Draconium, fusion crafting, the draconic core and chaos"
 	]
 	chapter.5691A5588D2BE8CB.title: "Draconic Evolution"
+	chapter.59E80437BDF013B8.chapter_subtitle: [
+		"ExtendedAE and Advanced AE: bigger machines and a quantum computer"
+	]
+	chapter.59E80437BDF013B8.title: "Quantum Network"
 	chapter.5BB17144846B4149.chapter_subtitle: [
 		"Tools, food and iron"
 	]
 	chapter.5BB17144846B4149.title: "First Days"
+	chapter.5E55003D29251BFF.chapter_subtitle: [
+		"Sails, beams and power straight from the Sun"
+	]
+	chapter.5E55003D29251BFF.title: "Dyson Sphere"
 	chapter.5F84CCB7F8B9E5C4.chapter_subtitle: [
 		"Compasses, modded structures and a safe way home"
 	]
@@ -151,6 +179,10 @@
 		"Blazes, quartz and the Blaze Burner"
 	]
 	chapter.629A2309BB30BE3D.title: "Journey to the Nether"
+	chapter.62A71A3519F853A9.chapter_subtitle: [
+		"Mechanisms in bulk and smarter recipes"
+	]
+	chapter.62A71A3519F853A9.title: "Production Lines"
 	chapter.642FD9ACD663E34F.chapter_subtitle: [
 		"Blood, vengeance spirits and relics from monsters"
 	]
@@ -159,6 +191,10 @@
 		"Create: wheels, shafts, the press and the first mechanism"
 	]
 	chapter.686CC523D1C65110.title: "First Rotation"
+	chapter.69A9ADFF0D5C87A1.chapter_subtitle: [
+		"Hybrid Aquatic: reefs, trenches and what lives in them"
+	]
+	chapter.69A9ADFF0D5C87A1.title: "The Depths"
 	chapter.69BB8F8E4E7E6154.chapter_subtitle: [
 		"Apotheosis, Apothic Enchanting, Easy Magic and Create Enchantment Industry"
 	]
@@ -199,6 +235,14 @@
 		"Turrets, force fields and lasers"
 	]
 	chapter.7A08F80899072908.title: "Base Defense"
+	chapter.7E774801B0B3CB3F.chapter_subtitle: [
+		"Starcatcher: fishing that tests your reflexes"
+	]
+	chapter.7E774801B0B3CB3F.title: "Star Hunter"
+	chapter.7F76DBA4579B5D34.chapter_subtitle: [
+		"Born in Chaos: monsters, dark metal and weapons made from their bones"
+	]
+	chapter.7F76DBA4579B5D34.title: "Born in Chaos"
 	chapter_group.14808EF627CDB701.title: "Age I • Mechanics"
 	chapter_group.1BA6F5E98B7D5A75.title: "Age V • Digital Era"
 	chapter_group.1F87C288DC34E475.title: "Home and Farm"
@@ -221,11 +265,14 @@
 	image.138B9681EDA215AB.title: "The Eye of Ender leads to the stronghold"
 	image.14287981F9115CD2.title: "Train schedule"
 	image.144619A0EF678328.title: "Golem Steel: an ingredient of the Meow Star"
+	image.152F9D91256ACB98.title: "A coelacanth, a living fossil from the deep"
 	image.1636648B581AC8DF.title: "Inductive Mechanism"
+	image.17562CCD44C91F88.title: "Fusion Mechanism: flight without limits"
 	image.17EE66CCD711EF60.title: "Ultimate Control Circuit: Powah niotic crystals"
 	image.183B543CE6F3B8C5.title: "Super AI Chip: the fruit of the Atomic Forge"
 	image.18D15B0FEB8C786F.title: "Liquid Experience: the fuel of the Create Enchantment Industry machines"
 	image.197628CCB6757A98.title: "Sender Module Mk3"
+	image.1A2172F1175C9F47.title: "Two Arcane Mechanisms from one Precision Mechanism"
 	image.1B10FE36D7C7D43E.title: "Logic Mechanism: MV and HV hulls"
 	image.1B619FF62BFC6D3D.title: "Fusion Mechanism: 4M FE in an energizing orb"
 	image.1BB56C6648BFD097.title: "x5: a crystal from the chemical crystallizer"
@@ -237,23 +284,34 @@
 	image.1FB1260B109A0DB2.title: "Iron Seeds: an example of resource seeds from the infusion altar"
 	image.20680FEEDDA95A30.title: "Worn Notebook: the Ars Nouveau documentation with recipes, glyphs and rituals"
 	image.20B5DB18D6748ED5.title: "Infused alloy: it goes into the Industrial Mechanism"
+	image.2135D14EBF3E220B.title: "Fusion Mechanism: in the colossal room"
 	image.21427D86490990E7.title: "Chemical Module"
 	image.22685C11FC03EA3E.title: "Storage disk: it counts items, not types"
 	image.230EE722F993E139.title: "Antimatter Pellet: an ingredient of the Meow Star"
 	image.2364B5A38665CC92.title: "Chaotic Core"
 	image.2389AB34919E338F.title: "Kinetic Mechanism: the heart of the first compressor"
 	image.23BFD4A92244E4AF.title: "Polonium Pellet from a Mekanism fission reactor"
+	image.2443930B0DB6D6DC.title: "Aurora only bites at night, among the ice spikes"
+	image.26810B6D99CB7F2C.title: "These goggles show which blocks will crack first"
 	image.26CA20B7EE3F6003.title: "Singularity: an ingredient of the Meow Star"
 	image.27913D39F1E78CC4.title: "Dictionary of Spirits: a Demon's Dream seed and a book. It shows every pentacle."
 	image.27A74BDE05378B49.title: "Industrial Mechanism: in every Oritech motor"
 	image.2840A197D746B992.title: "Focus Matrix"
+	image.2862AB24C799BA73.title: "The Cloud Pet: fast flight from Age V"
 	image.28CAF2D1123B447F.title: "Tier upgrades raise a chest without taking the items out"
 	image.2A5A7792641401D7.title: "Capacitors: without them Ender IO machines will not start"
 	image.2ADAA6766B5177B9.title: "Elytra from an End ship"
 	image.2D8E1FC0DE2E0074.title: "The magnet upgrade: no more chasing after items"
+	image.2DCA62CA471B0942.title: "The Transmuting Elixir changes blocks and monsters"
+	image.2DDB3ECD43938180.title: "Roller coaster track"
+	image.2E0288AA3B5627E0.title: "Industrial Mechanism: in the shrinking device and the small and normal rooms"
 	image.2E24F8DF029CD3EB.title: "Inductive Mechanism: in the Pneumatic Dynamo"
 	image.2E89828E46256F74.title: "End Crystals heal the dragon: destroy them first"
+	image.2EC437F383BFAEFC.title: "The Chest Pet carries things for you"
+	image.30B4E456A35297C1.title: "A bucket of oxygen: 20 seconds of air for the whole submarine"
 	image.348A2069D12DF7DA.title: "Steel ingot"
+	image.35C89A81D0801828.title: "One sail is 20 FE per tick, forever"
+	image.362C616C3C4475EB.title: "An anglerfish lures its prey with light. You may fall for it too"
 	image.375F6CC400661940.title: "AE2 Calculation Processor: the top part of the Logic Mechanism"
 	image.37EDBB4371212A12.title: "Necronomicon: loot of the Dead King from the Catacombs"
 	image.38122F19F7EDB715.title: "Printed circuit board: the brain of drones and the assembly line"
@@ -271,12 +329,15 @@
 	image.4216A276118560F1.title: "Ammo for turrets"
 	image.4228D98CF20CE4DF.title: "Insanium Essence: the sixth tier from Mystical Agradditions"
 	image.422BE788700878CD.title: "Polonium Pellet: for the Fusion Mechanism and the MekaSuit"
+	image.43D7729CF785D418.title: "Soulbane, the reward for Lord Pumpkinhead"
 	image.442C06B666CD8E1E.title: "Soul Vial: catch a mob and carry its soul"
 	image.44CA555D1449CB6D.title: "Empowered Restonia Crystal"
 	image.465EB1B14C0B2940.title: "Origins of Darkness: the EvilCraft journal describing every machine"
 	image.46F7DAD55E9E62AE.title: "A chain lantern from Macaw's Lights"
 	image.4781AD4632A3C8F1.title: "The Gold Key opens the Sun Spirit's treasure"
 	image.48CCFC9320D6A207.title: "A Nether Star wakes the Harbinger"
+	image.4ABDC2B176ABCB19.title: "Eight Logic Mechanisms from one batch"
+	image.4C384C2FEFA847E2.title: "Fusion Mechanism: in the ejector and the receiver"
 	image.4C9878B2B1F8945D.title: "Draconium Core"
 	image.4D3BA2D0FD56440C.title: "The Storm Sword from the Brass Dungeon knocks enemies back"
 	image.4D51BF19A6349BBC.title: "Elite Control Circuit: AE2 calculation processors"
@@ -289,11 +350,15 @@
 	image.56A2DAB7DA719A1D.title: "x3: a clump from the purification chamber"
 	image.5B81A8B452FD3C4D.title: "Steel mechanical component"
 	image.5BB6914B9368F933.title: "Niotic Crystal"
+	image.5BD198697013C476.title: "Fusion Mechanism: in the computer core and the quantum armor"
 	image.5C5A7A6153A7A805.title: "Pizza combines ingredients from several mods"
 	image.5CD6ABEC627D5ABB.title: "Steel Mechanical Component from Immersive Engineering"
+	image.5F52FF777D6AAECF.title: "A Control Chip from sequenced assembly"
+	image.6372D2C10637594A.title: "Elytra open the Create jetpack and a few wings from other mods"
 	image.673590F431159F15.title: "Fluxite: an energy crystal from amethyst or platinum"
 	image.687414618E090D3C.title: "Scriptura Vitae: the blood magic guide with a preview of every altar tier"
 	image.68E7A78477FCA2A0.title: "Everything that bends space goes through magic"
+	image.69B15EF14DC71761.title: "Quantum Processor: the heart of Advanced AE"
 	image.6A17249CBEB2326E.title: "Silicon press from the mysterious cube"
 	image.6A39A9D45524575E.title: "A plate of roast chicken: Nourishment for the whole team"
 	image.6BD9CC22218935F4.title: "Ignitium Ingot: one of the ingredients of the Meow Star"
@@ -306,6 +371,7 @@
 	image.731EAAF64D227439.title: "Pink Slime: the Advanced Machine Frame is made from it"
 	image.737E96AAF17D4284.title: "Steel Engine: the heart of the first rocket"
 	image.7402DD0CE50B7355.title: "The Trial Key opens the vault in the trial chambers"
+	image.74658223D0B5F870.title: "Vesani, the legend of the cherry groves"
 	image.7530744B7313AA7E.title: "Fluix crystal: the lifeblood of the ME network"
 	image.75A1FAE058B6F1AB.title: "Precision Mechanism: in the Bronze Boiler"
 	image.772EE52A52415DB3.title: "Wilden Tribute: a trophy from the Chimera, needed all the way to the Meow Star"
@@ -347,6 +413,12 @@
 		"The Tier 4 rocket is the only way out of the Solar System: to the star &6Proxima Centauri&r."
 	]
 	quest.1044310F4EEDC234.title: "Tier 4 Rocket"
+	quest.10669C4BA78B2F40.quest_desc: [
+		"Four white and four red wool. The Buoy always comes back to the surface and has room for one person inside."
+		""
+		"Click it with a rope and tie it to a fast boat. A towed Buoy skips off the water up to &6three times&r in a row. It is the most fun when a friend is at the helm."
+	]
+	quest.10669C4BA78B2F40.title: "Tubing"
 	quest.1084C9A16FEE96C8.quest_desc: [
 		"Cheese is a pot, milk and salt. It goes into sandwiches, burgers and casseroles."
 		""
@@ -415,6 +487,8 @@
 		"The Fluid Laser Base works like the ore one, but it mines fluids. With a &6purple lens&r and a Wither below it, it collects &6ether gas&r from it."
 		""
 		"The &6Stasis Chamber&r will immobilize the Wither. Ether gas is needed for the Supreme frame and the Mycelial Reactor."
+		""
+		"&8Age V: in this pack the recipe needs the &6Logic Mechanism&8."
 	]
 	quest.10E5ADAFAC457AC9.title: "Ether Gas"
 	quest.11010E98B3C09C51.quest_desc: [
@@ -423,6 +497,15 @@
 		"Cyanite is needed for turbine housings and the reprocessor, and in the reprocessor you will make blutonium from it."
 	]
 	quest.11010E98B3C09C51.title: "Cyanite"
+	quest.1105D0542A77A128.quest_desc: [
+		"The Pingot points to the nearest ore or dungeon of this mod, and on request pulls the ore out of the rock by itself. It eats Diamond Nuggets."
+		""
+		"This is where the pets with an &6Industrial Mechanism&r begin: choose the ones you will really use."
+		""
+		"&8Age IV: in this pack the recipe needs the &6Industrial Mechanism&8."
+	]
+	quest.1105D0542A77A128.quest_subtitle: "Age IV: a nose for ores"
+	quest.1105D0542A77A128.title: "Pingot"
 	quest.11186023E0753465.quest_desc: [
 		"The magnet pulls in items from the surrounding area, and even experience orbs. You make it from a pickup upgrade, Ender Pearls, iron, redstone dust and lapis lazuli."
 		""
@@ -451,6 +534,21 @@
 	]
 	quest.119B92B0FE32ADCF.quest_subtitle: "Mekanism digital storage (in game: QIO)"
 	quest.119B92B0FE32ADCF.title: "QIO System"
+	quest.11CA991DAF3E0CD5.quest_desc: [
+		"Almost every mod can fly here, but not right away. Ages I and II give you gliding, balloons and short hops, and a real jetpack comes with electricity."
+		""
+		"Unlimited flight like in creative mode is a reward for Ages V and VI or for magic. This chapter gathers the ways in one place, and airships, the EvilCraft broom and the Cloud Pet wait in chapters of their own."
+	]
+	quest.11CA991DAF3E0CD5.quest_subtitle: "Flight grows with the ages"
+	quest.11CA991DAF3E0CD5.title: "Wings Have to Be Earned"
+	quest.11E0E7E4C727F1DE.quest_desc: [
+		"Dive into a deep ocean or a trench and blow the conch &6under water&r. After a few seconds the &cShell Beast&r arrives with its young."
+		""
+		"A conch works only once, so bring a trident, potions of water breathing and a way back to the surface."
+		""
+		"What remains after the fight is a &6Comically Large Nautilus Shell&r."
+	]
+	quest.11E0E7E4C727F1DE.title: "The Shell Beast"
 	quest.11F29F72D73BF89A.quest_desc: [
 		"All RFTools machines are built on this frame: iron, gold nuggets, blue dye and an &6Industrial Mechanism&r in the middle."
 		""
@@ -556,6 +654,22 @@
 		"Lava, water, honey and chocolate: everything will flow. A big tank with burners will later turn into a &6steam boiler&r."
 	]
 	quest.12F873EDBC1F6303.title: "Pump and Pipes"
+	quest.13103A9D970FCD1F.quest_desc: [
+		"A Propeller, a Block of Industrial Iron and a Shaft. The &6Submarine Propeller&r is excellent in water and useless outside of it."
+		""
+		"Four of them in a 2x2 square, facing the same way, merge into one big propeller."
+		""
+		"The other way is the &6Water Thruster&r: it pushes with a jet, so besides rotation it needs water from a tank."
+	]
+	quest.13103A9D970FCD1F.title: "Submarine Propeller"
+	quest.134FD885CAA7CC10.quest_desc: [
+		"The &6Squid Pet&r lets you breathe under water, see in it and swim much faster. It likes cod."
+		""
+		"The &6Magma Cube Pet&r protects you from fire and lets you walk on lava. In the Nether it is the best companion, and quartz is all it wants."
+		""
+		"&8Age II: in this pack the recipe needs the &6Precision Mechanism&8."
+	]
+	quest.134FD885CAA7CC10.title: "Under Water and on Lava"
 	quest.1353EB66A2E50ECD.quest_desc: [
 		"Modules can also act on the world: the &6Placer&r puts down blocks, the &6Breaker&r digs them up and the &6Vacuum&r collects items lying around, and experience too with the right upgrade."
 		""
@@ -601,6 +715,12 @@
 		"When you are ready for the Nether, go to &6Age II&r."
 	]
 	quest.13C4C671D7A2A83E.title: "What's Next?"
+	quest.13CCB3A08754230F.quest_desc: [
+		"A &6Gyroscope&r keeps a vehicle upright: the more rotation it gets, the harder it is to tilt. It helps in any airship and in a truck that likes to lie on its side."
+		""
+		"A &6Mechanical Servo&r turns a shaft by an angle that depends on the signal strength. It is a ready-made rudder, flap or switch."
+	]
+	quest.13CCB3A08754230F.title: "Gyroscope and Servo"
 	quest.13D04255EAD03FCF.quest_desc: [
 		"The boiler burns solid fuel and turns water into steam. In this pack it has a &6Precision Mechanism&r in it instead of a furnace, next to Bronze Plates, a Bronze Tank and fire clay blocks."
 		""
@@ -628,6 +748,8 @@
 		"A second-tier base (IO rail, iron and a better sensor) will carry a &6Gun Turret&r. It fires quickly with bullets made of iron, gunpowder and redstone."
 		""
 		"You can also put upgrades into the base: range, fire rate, accuracy and energy efficiency."
+		""
+		"&8Age IV: in this pack the recipe needs the &6Industrial Mechanism&8."
 	]
 	quest.13F763030E25442C.title: "Gun Turret"
 	quest.14034E19C7386BDC.quest_desc: [
@@ -652,7 +774,7 @@
 	quest.14597A3249E7C42E.quest_desc: [
 		"Near some End cities an &6End ship&r floats. On board, in an item frame, hang &6elytra&r, treasure chests wait beside them, and a dragon head decorates the bow."
 		""
-		"Wear the elytra in place of a chestplate, jump from a height and press space to glide. &6Firework Rockets&r in your hand give a boost. You repair elytra with Phantom Membrane or the Mending enchantment."
+		"Wear the elytra in place of a chestplate, jump from a height and press space to glide. &6Firework Rockets&r in your hand give a boost. You repair elytra with Phantom Membrane or the Mending enchantment. The &6Flight Through the Ages&r chapter gathers other ways to fly."
 	]
 	quest.14597A3249E7C42E.title: "Elytra"
 	quest.1478E964E765B924.quest_desc: [
@@ -693,6 +815,12 @@
 		"To summon the Wither you need three skulls and four blocks of soul sand arranged in a T shape."
 	]
 	quest.14C10524FCBF1D7F.title: "Wither Skeleton Skulls"
+	quest.14C31E92B6E5FD27.quest_desc: [
+		"&6Quantum Alloy&r is four copper ingots, four singularities, four Shattered Singularities and a bucket of Quantum Infusion."
+		""
+		"You make the Inscriber Quantum Press from an Inscriber Engineering Press, a Shattered Singularity and an Inscriber Logic Press, but both presses disappear in the process. An alloy stamped with it, redstone and Printed Silicon make a &6Quantum Processor&r."
+	]
+	quest.14C31E92B6E5FD27.title: "Quantum Alloy and Processor"
 	quest.14D2C82918179495.quest_desc: [
 		"The QIO is Mekanism's digital storage: drives in an array and access from anywhere. This recipe is very expensive: besides the &6Logic Mechanism&r it needs two &6Ultimate Control Circuits&r (with Powah niotic crystals) and four &6Teleportation Cores&r, and each of those needs an &5Arcane Mechanism&r."
 		""
@@ -713,9 +841,7 @@
 		""
 		"The &6AE2 Wireless Terminals&r add-on combines terminals (crafting, encoding and pattern access) into one &6Wireless Universal Terminal&r: combine two wireless terminals on a table."
 		""
-		"&6AEInfinityBooster&r adds an Infinity Range Booster and a Dimension Card: with them the terminal works from anywhere, even from another dimension."
-		""
-		"&8Age V: in this pack the recipe needs the &6Logic Mechanism&8."
+		"&6AEInfinityBooster&r adds an Infinity Range Booster and a Dimension Card: with them the terminal works from anywhere, even from another dimension. The first needs a Logic Mechanism, the second an Arcane one."
 	]
 	quest.14E4D415BEB9C19A.title: "Wireless Network"
 	quest.14EF1B55E6240ADA.quest_desc: [
@@ -725,6 +851,14 @@
 	]
 	quest.14EF1B55E6240ADA.quest_subtitle: "Copper and redstone"
 	quest.14EF1B55E6240ADA.title: "Infused Alloy"
+	quest.1500761057427BE3.quest_desc: [
+		"An airlock is a small sealed room with two doors: one leads to the submarine, the other to the sea. One &6Decompression Chamber&r opens into the airlock, the other onto the sea, with pipes and a pump between them."
+		""
+		"When you leave, flood the airlock and only then open the door to the sea. When you come back, close it, reverse the pump and wait until it is dry."
+		""
+		"&cDo not open the door to the sea while there is air in the airlock.&r At great depth the water will crush it."
+	]
+	quest.1500761057427BE3.title: "Airlock"
 	quest.1513D9899D86D53F.quest_desc: [
 		"The turbine turns steam from boilers into MI energy. Place it next to the boilers and power LV machines with tin cables."
 		""
@@ -749,6 +883,14 @@
 		"They are guarded by &6shulkers&r: their projectiles lift you into the air, and a fall from a height hurts. Keep a water bucket or Slow Falling potions on you."
 	]
 	quest.15693CE6C29BAD40.title: "End City"
+	quest.157C296384AC2B6E.quest_desc: [
+		"The &6Wolf Pet&r summons a real wolf to fight, warns you about monsters nearby and scares away skeletons. It likes bones."
+		""
+		"The &6Ocelot Pet&r gives you night vision, scares away creepers, and near water it catches fish by itself. It likes cooked cod."
+		""
+		"&8Age II: in this pack the recipe needs the &6Precision Mechanism&8."
+	]
+	quest.157C296384AC2B6E.title: "Wolf and Ocelot"
 	quest.15AA83CEC18EA747.quest_desc: [
 		"The Canola Press (an Advanced Coil, an Enori Crystal and canola) presses &6Canola Oil&r out of canola. You can buy Canola Seeds at the Farming for Blockheads market. Plant a field next to the press and a Farmer will harvest it for you."
 		""
@@ -833,6 +975,14 @@
 		"From oil and ethanol the refinery will later make biodiesel. The squeezer will also make &6graphite dust&r from eight coke dusts."
 	]
 	quest.1706DF81A399A516.title: "Squeezer and Fermenter"
+	quest.17162AE84E8A5E85.quest_desc: [
+		"The &6Cow Pet&r removes bad effects such as poison and fills empty buckets with milk. The &6Chicken Pet&r makes you run faster and lays eggs for you."
+		""
+		"There are many more ordinary pets: the sheep slows your fall, the spider climbs walls, and the mooshroom works like bone meal. You will find them all in JEI."
+		""
+		"&8Age II: in this pack the recipe needs the &6Precision Mechanism&8."
+	]
+	quest.17162AE84E8A5E85.title: "Cow and Chicken"
 	quest.1716C26550A88745.quest_desc: [
 		"The &6Plant Sower&r plants seeds and saplings in the area in front of it, and the &6Plant Gatherer&r harvests ripe crops and fells whole trees. A button in the machine window shows its area."
 		""
@@ -846,6 +996,15 @@
 	]
 	quest.173DFD30214602C1.quest_subtitle: "The first frame tier"
 	quest.173DFD30214602C1.title: "Pity Machine Frame"
+	quest.1742E1E26A28B934.quest_desc: [
+		"On the Infusion Altar combine an Unattuned Augment with Nether stars, Supremium Essence and an &5Arcane Mechanism&r."
+		""
+		"On a Tinkering Table put it into a &6Supremium Chestplate&r and you will fly like in creative mode. No power, no fuel and no charging."
+		""
+		"&8Magic: in this pack the recipe needs the &6Arcane Mechanism&8."
+	]
+	quest.1742E1E26A28B934.quest_subtitle: "Mystical Agriculture"
+	quest.1742E1E26A28B934.title: "Flight Augment"
 	quest.175B1D0BFF6E07F5.quest_desc: [
 		"The compacting drawer turns nuggets into ingots and ingots into blocks by itself. You insert iron and take out what you want: nuggets, ingots or blocks."
 		""
@@ -873,6 +1032,12 @@
 	]
 	quest.17BAEF9F0B3138C8.quest_subtitle: "The crown of Industrial Foregoing"
 	quest.17BAEF9F0B3138C8.title: "Mycelial Reactor"
+	quest.17BD65E15D08A1D8.quest_desc: [
+		"Without power the ejector sends one item per shot, roughly every seven seconds. With power every next shot takes one item more, up to &664 at once&r."
+		""
+		"The draw grows with the square: from 40 FE per tick at one item to almost 164K at sixty-four. When it runs out of power or of items for a full salvo, the count starts again."
+	]
+	quest.17BD65E15D08A1D8.title: "An Ejector at Full Speed"
 	quest.17DC6F00689FF3E2.quest_desc: [
 		"Dungeon Crawl builds huge, multi-floor dungeons. On the surface you see only a small entrance, and below are dozens of corridors, traps and spawners."
 		""
@@ -891,12 +1056,27 @@
 		"With speed addons it works even faster."
 	]
 	quest.180567663070B618.title: "Powered Furnace"
+	quest.1817D5C26ACCFA79.quest_desc: [
+		"A pearl, two wool and a carpet of the same color. You wear it in the Curios head slot, so your helmet stays on."
+		""
+		"The color matters. &6White&r lands bigger fish, &6pink&r softens the penalty for a miss, &6cyan&r slows down escaping fish, and &6brown&r makes you cast further."
+		""
+		"Gray and black give several fish at once, but you cannot see what is biting, and misses hurt a lot more."
+	]
+	quest.1817D5C26ACCFA79.title: "Fisherman's Hat"
 	quest.1832EC83E0F8CE1A.quest_desc: [
 		"The Portable Teleporter (a teleportation core, energy tablets and basic circuits) jumps to any teleporter on the chosen frequency, straight from your hand."
 		""
 		"Charge it before an expedition: every jump eats a lot of energy."
 	]
 	quest.1832EC83E0F8CE1A.title: "Portable Teleporter"
+	quest.1846FB9AE41FF88C.quest_desc: [
+		"A tablet made of an Archwood log, Wilden Wings, diamonds and an Ender Pearl. Put it into a &6Ritual Brazier&r in your base, and everyone nearby who jumps can fly for a while."
+		""
+		"The ritual refreshes the effect as long as you stay close, and uses source every time. Perfect for a building site."
+	]
+	quest.1846FB9AE41FF88C.quest_subtitle: "The magical way"
+	quest.1846FB9AE41FF88C.title: "Ritual of Flight"
 	quest.184FD1A8AC1F1282.quest_desc: [
 		"&6Create: Power Loader&r keeps chunks loaded when you are away: farms and production lines keep working. First make an &6empty loader&r: glass, a respawn anchor, a shaft, an andesite casing, and in this pack also a &6Kinetic Mechanism&r."
 		""
@@ -905,6 +1085,13 @@
 		"Slow rotation is not enough. When the drive stops, the chunk unloads only after a short while, so brief interruptions do no harm."
 	]
 	quest.184FD1A8AC1F1282.title: "Andesite Chunk Loader"
+	quest.1870246949DB0949.quest_desc: [
+		"You build the &6Reaction Chamber&r from a Matter Condenser, a Vibration Chamber, a bucket, fluix dust and glowstone dust. Connect power, pour in a fluid and insert the ingredients."
+		""
+		"It makes in bulk what usually floats in water: fluix, certus and Entro Crystals. From 64 Matter Balls it also makes a singularity, and all the rest of Advanced AE stands on singularities."
+	]
+	quest.1870246949DB0949.quest_subtitle: "Where Advanced AE begins"
+	quest.1870246949DB0949.title: "Reaction Chamber"
 	quest.18756CE38BF8159D.quest_desc: [
 		"Boots powered by electricity protect from fall damage and step up blocks one block high by themselves."
 		""
@@ -913,6 +1100,14 @@
 		"&8Age IV: in this pack the recipe needs the &6Industrial Mechanism&8."
 	]
 	quest.18756CE38BF8159D.title: "Free Runners"
+	quest.1876C4D15A5EF2F8.quest_desc: [
+		"A hook changes the rules of the fight. The &6Mossy Hook&r (moss block) gives a 20% chance of a treasure for a perfect catch, and the &6Split Hook&r (chains) adds a second fish."
+		""
+		"The &6Heavy Hook&r slows down moving spots, and the &6Gold Hook&r attracts golden fish more often. Copper ones change the speed of the pointer: fresh copper speeds it up, oxidised copper slows it down."
+		""
+		"Hooks from Hybrid Aquatic fit here too, for example the &6Magnetic Hook&r for treasures."
+	]
+	quest.1876C4D15A5EF2F8.title: "Hooks"
 	quest.18BF03B33C781135.quest_desc: [
 		"A Tier 1 rocket needs four &6Rocket Fins&r (one recipe makes four), a &6Rocket Nose Cone&r with a lightning rod on top and two &6Steel Tanks&r: gas tanks encased in steel."
 		""
@@ -933,6 +1128,20 @@
 		"The fight has several phases, and Ignis gets more dangerous with each one. Fire resistance helps a lot, but it does not protect you from his blows."
 	]
 	quest.18D3CD2F5EB262D8.title: "Ignis, the Flaming Knight"
+	quest.18D6D5E20438B816.quest_desc: [
+		"The &6Pressure Barometer&r shows the pressure and the limit set by the weakest block of the hull. A Display Link sends the reading to a board."
+		""
+		"The &6Industrial Alarm&r sounds by itself when the submarine goes too deep. &6Pressure Goggles&r color the hull: red blocks will crack first. Sneak and click to change the mode."
+		""
+		"The alarm &cflashes bright red&r. If flashes are bad for you, turn on Photosensitive Mode in the settings of the mod."
+	]
+	quest.18D6D5E20438B816.title: "Before the Hull Cracks"
+	quest.18DCE1FC018FA359.quest_desc: [
+		"The &6Advanced Pattern Provider&r can push every ingredient into a different side of a machine. No more pipes around Mekanism machines that want separate sides for separate things."
+		""
+		"Encode an ordinary processing pattern, put it into the &6Advanced Pattern Encoder&r and choose a side for every ingredient."
+	]
+	quest.18DCE1FC018FA359.title: "Every Ingredient to Its Own Side"
 	quest.18E626843B547684.quest_desc: [
 		"&6Organic Compost&r (dirt, straw, bone meal and tree bark or rotten flesh) placed on the ground will turn into rich soil over time."
 		""
@@ -957,12 +1166,33 @@
 		"Coils are parts of almost every better machine in the mod: the crusher, the Canola Press, laser relays and the drill."
 	]
 	quest.192EA984925AA657.title: "Coils"
+	quest.19372CC76AB43647.quest_desc: [
+		"A barrel, wooden slabs and carpets. Put your fish inside and sell them for &aemeralds&r."
+		""
+		"One hundred points of value make one emerald. A common fish is worth 25, an uncommon one 50, a rare one 100, an epic one 150 and a legendary one 200."
+		""
+		"Big ones cost more, and a &6golden fish&r pays ten times as much. Fish from Hybrid Aquatic count too."
+	]
+	quest.19372CC76AB43647.quest_subtitle: "Fish for emeralds"
+	quest.19372CC76AB43647.title: "Selling Bin"
+	quest.194EC5E072B1C9DF.quest_desc: [
+		"Smelt the pile in a &6blast furnace&r, because a regular one cannot handle it. A single piece gives a nugget, so nothing goes to waste."
+		""
+		"Stock up: a weapon costs two ingots, and the heavy blade takes two whole blocks."
+	]
+	quest.194EC5E072B1C9DF.title: "Dark Metal"
 	quest.1961DE661AA5C7FF.quest_desc: [
 		"Create: Bells and Whistles adds train extras: platforms, headlights, steps, handrails, plows and subway-style panels."
 		""
 		"You make a platform from smooth stone in a stonecutter."
 	]
 	quest.1961DE661AA5C7FF.title: "Bells and Whistles"
+	quest.19668C43B7D7C146.quest_desc: [
+		"The recipe has two beams, a copper block, redstone, smooth stone slabs and a &6Fusion Mechanism&r. The placed controller unfolds into a 3x3x3 structure, so leave it room under the open sky."
+		""
+		"The ejector fires only during the day, when it is not raining and nothing covers the sky above it. You insert items by hand, with a pipe or with a bus."
+	]
+	quest.19668C43B7D7C146.title: "EM Rail Ejector"
 	quest.1981E2A664BB0016.quest_desc: [
 		"The controller joins all the Sophisticated Storage chests and barrels that touch it or each other into one storage. You put items into the controller, and it finds room for them on its own."
 		""
@@ -993,6 +1223,15 @@
 	]
 	quest.19EBB2BDA1C0645C.quest_subtitle: "The start of the railway"
 	quest.19EBB2BDA1C0645C.title: "Train Track"
+	quest.19F80EF6138A0621.quest_desc: [
+		"A plain fishing rod no longer catches anything: it is only a crafting part. &6Starcatcher's Rod&r replaces it, along with over 200 kinds of fish, counting those from Hybrid Aquatic. Each has its own biome, depth, time of day or weather."
+		""
+		"You get Starcatcher's Guide the first time you join the world. It records everything you catch and explains the rules. If you lose it, combine your rod with a book to make a new one."
+		""
+		"Aquaculture rods work as before, so you can fish both ways."
+	]
+	quest.19F80EF6138A0621.quest_subtitle: "Starcatcher"
+	quest.19F80EF6138A0621.title: "A New Way to Fish"
 	quest.19F96D131F4508F4.quest_desc: [
 		"The heart of Ender IO: it fuses two or three ingredients into one alloy. Build it from a Void Chassis, three furnaces, two iron gears (e.g. &6Infinity Bimetal Gears&r), iron and obsidian."
 		""
@@ -1067,6 +1306,12 @@
 		"You make tablets on a regular table from Archwood logs. There are rituals for sunrise, weather, forestation and flight, but the most important one now is &6Summon Wilden&r."
 	]
 	quest.1AE92DEA31890431.title: "Rituals"
+	quest.1AEE0040E421A0F8.quest_desc: [
+		"Restless Spirits, the Dark Vortex and the Spirit of Chaos leave them. They power charms, and with a block of dirt they make soul soil."
+		""
+		"In this pack two of them also replace the wither skeleton skull when you make &5Anima Essence&r from Ars Elemental."
+	]
+	quest.1AEE0040E421A0F8.title: "Ethereal Spirits"
 	quest.1B0308D3F8201C72.quest_desc: [
 		"You assemble the &6Logic Processor&r (with a logic circuit) and the &6Engineering Processor&r (with an engineering circuit) the same way."
 		""
@@ -1102,6 +1347,12 @@
 	]
 	quest.1B66C78FEC01E6B0.quest_subtitle: "Three ways to deal with uninvited guests"
 	quest.1B66C78FEC01E6B0.title: "Base Defense"
+	quest.1B75E2EBFFFB68E6.quest_desc: [
+		"Monster Skin and a bit of dark metal. The mask also needs the Stalker's skull: while you wear it, &6you move faster in the dark&r, and dark weapons and magic work better."
+		""
+		"To see what the full outfit does, read the description of each weapon while holding &eShift&r."
+	]
+	quest.1B75E2EBFFFB68E6.title: "Dressed for the Night"
 	quest.1B78A27B546EDD97.quest_desc: [
 		"On a fresh circle place &6redstone dust&r, and then a &6Tabula Rasa&r. You will get the Divination Sigil."
 		""
@@ -1168,6 +1419,15 @@
 		"You can also put lenses on the reconstructor to change what the laser does."
 	]
 	quest.1BEAE3F9E6F8D935.title: "Atomic Reconstructor"
+	quest.1BEDDAD6CF9AA91D.quest_desc: [
+		"Create Deep Seas takes the physics of Create Aeronautics to the water. You build a ship just like an airship: a glued hull and a &6Physics Assembler&r."
+		""
+		"Kelp squeezed by a Mechanical Press gives a &6Phycological Membrane&r, and a membrane surrounded by eight blocks of wool is a &6Floater&r. In this pack the seaweed of Hybrid Aquatic works for it too."
+		""
+		"One Floater carries about 25 blocks of a ship. Count them before the launch and spread them evenly along both sides. Deeper than 50 blocks under water they burst, so submarines need something else."
+	]
+	quest.1BEDDAD6CF9AA91D.quest_subtitle: "Create Deep Seas"
+	quest.1BEDDAD6CF9AA91D.title: "Something That Floats"
 	quest.1C0A6CA87F9AA8D7.quest_desc: [
 		"The &6Eye of Desert&r (gold, chiseled sandstone, an emerald, a dead bush, a cactus, rotten flesh, a bone and an Eye of Ender) shows you the cursed pyramid in the desert."
 		""
@@ -1245,12 +1505,24 @@
 	]
 	quest.1CE99C7876479FEA.quest_subtitle: "The magic of farming"
 	quest.1CE99C7876479FEA.title: "Inferium Essence"
+	quest.1CFF44AB088907B4.quest_desc: [
+		"Sulfur and iron nuggets in turns. The charge is made to work under water, so it comes in handy in trenches and around sunken buildings."
+		""
+		"A redstone signal, flint and steel or a burning arrow sets it off. Swim away first."
+	]
+	quest.1CFF44AB088907B4.title: "Depth Charge"
 	quest.1D1AAA07F4B5021C.quest_desc: [
 		"The second foundation of the mod. You find &6Prosperity Ore&r in ordinary stone and deepslate, and once mined it drops shards right away."
 		""
 		"Shards go into the infusion crystal, the seed base and the Prosperity Gemstones for growth accelerators."
 	]
 	quest.1D1AAA07F4B5021C.title: "Prosperity Shards"
+	quest.1D33DBB5FF885A26.quest_desc: [
+		"Catch a fish without missing once. A perfect catch is more likely to give a &6golden fish&r, and with some hooks also a treasure or a second fish."
+		""
+		"You can catch the golden version of each species only once. The exception is the Fish of the Day, which can always be golden."
+	]
+	quest.1D33DBB5FF885A26.title: "Perfect Catch"
 	quest.1D3AB20BEB6E2FE5.quest_desc: [
 		"With the help of &6hydrogen chloride&r, the injection chamber turns an ore block into four &6shards&r (three raw ores into eight). Shards go to the purification chamber, then to the crusher, the enrichment chamber and the smelter."
 		""
@@ -1266,6 +1538,8 @@
 		"A &6Breeder&r with two villagers and food produces villager children. A &6Farmer&r is a villager that grows crops in a block."
 		""
 		"The farmer's crops will feed the breeder, and the children grow up after some time, faster in an incubator."
+		""
+		"&8Age III: in this pack the recipe needs the &6Inductive Mechanism&8."
 	]
 	quest.1D3D6777A5BD61D3.title: "Villager Breeding"
 	quest.1D40D3F5C7D60028.quest_desc: [
@@ -1348,6 +1622,14 @@
 		"More often, though, it goes into recipes: energy cubes, solar and wind generators, free runners and the induction matrix."
 	]
 	quest.1E315BA14EA2C014.title: "Energy Tablet"
+	quest.1E52BA32E7B42F18.quest_desc: [
+		"Cast the rod and wait for a bite. Then the fight begins: a pointer runs around the dial and you press &eSpace&r when it passes over a &acolored spot&r."
+		""
+		"Every hit pulls the fish closer and every miss lets it go. Rarer fish have spots that move, vanish or explode. It is better not to hit the frozen ones."
+		""
+		"You can change the key in the controls, in the Starcatcher section."
+	]
+	quest.1E52BA32E7B42F18.title: "First Catch"
 	quest.1E76369FBCB2BD70.quest_desc: [
 		"Quartz ores are everywhere in the Nether. Quartz with redstone gives &6rose quartz&r, and that gives electron tubes."
 		""
@@ -1504,6 +1786,12 @@
 		"You can give blood with the orb or collect it by killing monsters with the orb in your off hand. The more EV, the faster you move on."
 	]
 	quest.20AF852D34858CA8.title: "Discipulus Orb of Vitae"
+	quest.20BAFDBF86922529.quest_desc: [
+		"At first you only see a figure in a cloak. The real &cLifestealer&r shows itself during the fight and heals with the blows it lands on you."
+		""
+		"It leaves a few of its bones, Seeds of Chaos and a lot of dark metal."
+	]
+	quest.20BAFDBF86922529.title: "Lifestealer"
 	quest.20C834AC8B6CCDDC.quest_desc: [
 		"Bigger fish are better when sliced. Place the fish in the crafting grid together with a fillet knife, or cut it with a knife on a cutting board (added by Aquaculture Delight)."
 		""
@@ -1522,6 +1810,12 @@
 		"You need eight, because the Draconic Core has eight ingredients. Injectors are not used up, but each better tier is made from the previous one, so eventually you will make sixteen of them."
 	]
 	quest.20DB10E3AB250887.title: "Wyvern Injectors"
+	quest.20F95F83FB4A3C80.quest_desc: [
+		"A clam placed on sand slowly grows a pearl. When it opens, click it and take your prize."
+		""
+		"In this pack, pearls from this mod and from Hybrid Aquatic turn into each other on a crafting table."
+	]
+	quest.20F95F83FB4A3C80.title: "Clams and Pearls"
 	quest.212966631716E0F2.quest_desc: [
 		"Throw a &6diamond&r into the Spirit Fire. You will pull out a &6Spirit Attuned Gem&r, a crystal that spirits use to act in our world."
 		""
@@ -1530,6 +1824,12 @@
 		"One gem will also go onto the pedestal of the &5Arcane Mechanism&r. Set it aside for later."
 	]
 	quest.212966631716E0F2.title: "Spirit Attuned Gem"
+	quest.2140305A66FBED41.quest_desc: [
+		"The Tournament Stand (a barrel, planks and a book) runs a contest for the whole server. Set the rules, invite your friends and start the countdown."
+		""
+		"During the contest, &eTab&r expands the score table."
+	]
+	quest.2140305A66FBED41.title: "Fishing Tournament"
 	quest.214469CBDCA0639C.quest_desc: [
 		"The recipe has 16 ingredients and the &6wyvern&r tier, so you need a fusion crafting core and &616 wyvern injectors&r (better ones also work). Each is a Wyvern Core, Draconium Cores and diamonds."
 		""
@@ -1549,7 +1849,7 @@
 		""
 		"Cell capacity is counted in bytes, and every &6type&r of item takes up part of the space. One cell holds at most 63 types, so a separate cell for cobblestone and another for ores is a better idea than one for everything."
 		""
-		"You make the bigger components (4k, 16k, 64k and 256k) from the smaller ones. There are also cells for fluids."
+		"You make the bigger components (4k, 16k, 64k and 256k) from the smaller ones. In this pack the 64k component needs a Powah &6Blazing Crystal&r, and the 256k one a &6Niotic Crystal&r. There are also cells for fluids."
 	]
 	quest.21557AB1C00B2720.title: "ME Drive and Storage Cells"
 	quest.21622018BB7FD3D6.quest_desc: [
@@ -1558,6 +1858,15 @@
 		"Make a few spares: every new seed uses up one base."
 	]
 	quest.21622018BB7FD3D6.title: "Seed Base"
+	quest.21933D32ABF3D3E3.quest_desc: [
+		"A few mods are up to you. In the launcher open the &6Paczka&r (Pack) tab and flip a switch in the Mody opcjonalne (optional mods) section. The mod downloads the next time you start the game."
+		""
+		"Off by default are, among others, &6Shine: VFX&r (glow and colored light without shaders), &6Spatial GUI&r (inventory and chests as a 3D plane), the Xaero maps, Inventory Profiles Next and Entity Culling."
+		""
+		"Everyone in your team can use a different set. If the game slows down, turn off the visual extras first."
+	]
+	quest.21933D32ABF3D3E3.quest_subtitle: "You turn them on in the launcher"
+	quest.21933D32ABF3D3E3.title: "Optional Mods"
 	quest.2196762F50200499.quest_desc: [
 		"The best book you can make. In this pack it needs a &6Logic Mechanism&r from the Digital Era, plus a netherite ingot, three Arcane Cloth, two &6Blood Vials&r, a &6Bottle o' Lightning&r and a &6Ruined Book&r."
 		""
@@ -1609,6 +1918,13 @@
 		"Better capacitors speed up work and enlarge the energy buffer. Keep a spare one for every new machine."
 	]
 	quest.21E8E8BAF7E454A5.title: "Basic Capacitor"
+	quest.223CCEB59EC81C8F.quest_desc: [
+		"&6Create: Connected&r adds the parts Create always lacked. A &6Parallel Gearbox&r gives the same direction of rotation around the corner, and a &66-way Gearbox&r has a shaft on every side. You make both from an ordinary gearbox and large cogwheels."
+		""
+		"In the 6-way gearbox the shafts at the top and bottom spin at half speed, so keep that in mind when planning."
+	]
+	quest.223CCEB59EC81C8F.quest_subtitle: "Create: Connected"
+	quest.223CCEB59EC81C8F.title: "The Missing Gearboxes"
 	quest.224C8B0B22CE9E3F.quest_desc: [
 		"Far out in the End, roughly every 10,000 blocks, &6chaos islands&r float. On each one waits a &6Chaos Guardian&r: a dragon much stronger than the Ender Dragon, protected by guardian crystals."
 		""
@@ -1638,6 +1954,12 @@
 		"It drops the &6Gauntlet of Guard&r, which pulls monsters toward you. Ender golems leave &6Void Cores&r."
 	]
 	quest.22CAC632AEFB519C.title: "The Ender Guardian"
+	quest.22CD0AE5E9F84A40.quest_desc: [
+		"The ExtendedAE &6Crystal Assembler&r makes &6eight&r Industrial Mechanisms at once: from 12 steel plates, 3 Basic Control Circuits, 6 Infused Alloys, 3 Inductive Mechanisms, 3 IE Steel Mechanical Components and half a bucket of water."
+		""
+		"Mechanical crafters would make only six from the same parts. Put an ME Pattern Provider next to the Assembler and the network will supply the ingredients by itself."
+	]
+	quest.22CD0AE5E9F84A40.title: "Industrial Mechanisms from the Crystal Assembler"
 	quest.22DAB93A63788D27.quest_desc: [
 		"The first turret: a crossbow with a barrel and a chamber made of cobblestone and planks. Place it on the base and put bolts (iron, stick and feather) into the base."
 		""
@@ -1680,6 +2002,12 @@
 		"You set the connection with a &6Dialing Device&r placed next to the transmitter. Teleporting uses power, more for a longer jump."
 	]
 	quest.236A5B712EE571C1.title: "RFTools Teleportation"
+	quest.237F7994B61EF5BB.quest_desc: [
+		"The &6ME Extended Pattern Provider&r holds 36 patterns, the &6ME Extended Drive&r 20 cells, and the &6Extended Molecular Assembler&r runs eight jobs at once."
+		""
+		"One such provider replaces four ordinary ones and takes only one channel. You can also upgrade ordinary devices in place with upgrade kits, without taking the patterns out."
+	]
+	quest.237F7994B61EF5BB.title: "Extended ME Devices"
 	quest.2382D9EF85A78A5E.quest_desc: [
 		"&6Chorus Fruit&r, when eaten, teleports you to a random spot nearby: a good escape from trouble. Smelted in a furnace it turns into &6Popped Chorus Fruit&r."
 		""
@@ -1700,6 +2028,16 @@
 		"A Tau field in the circle of the &6Ritual of Overgrowth&r, in a chunk with at least 10 Spiritus Nihilum, matures on its own into strong Tau. It is a good way to keep a steady supply of shards."
 	]
 	quest.23A260B222D17103.title: "Weak Blood Shard"
+	quest.23A8527ABC565222.quest_desc: [
+		"The &6Biome Pet&r finds the biome you choose. Combined with a Pingot, six diamonds and copper it becomes a &6Dingot&r, which looks for whole structures: villages, strongholds and dungeons."
+	]
+	quest.23A8527ABC565222.title: "Dingot"
+	quest.23B19FF8C8CC6BB2.quest_desc: [
+		"Two &6ME Wireless Connectors&r work like a cable nobody can see. Click both with the &6ME Wireless Setup Kit&r and they will link two parts of the network up to 1000 blocks apart."
+		""
+		"They work only within one dimension, and the farther apart they stand, the more power they draw. For another dimension you still need a quantum bridge."
+	]
+	quest.23B19FF8C8CC6BB2.title: "A Network Without a Cable"
 	quest.23BFF64D88E5A953.quest_desc: [
 		"Place a Blaze Burner under a basin, and a mechanical mixer above it. Throw in &6copper&r and &6zinc&r: the heated mixer will smelt brass from them."
 		""
@@ -1707,6 +2045,14 @@
 	]
 	quest.23BFF64D88E5A953.quest_subtitle: "The first alloy made with heat"
 	quest.23BFF64D88E5A953.title: "Brass"
+	quest.23D5400FE3049C68.quest_desc: [
+		"Two Windmill Sails from Create and a string make two &6Ship Sails&r. They catch the wind and push the ship towards its bow: a small raft at about 8 meters per second, a long sailing ship with plenty of canvas even at 14."
+		""
+		"Sails set across the deck like the wind from behind. Sails set along it work best with the wind from the side."
+		""
+		"A dye changes their color, and a rope led from a sail to a &6Rope Winch&r lets you furl it."
+	]
+	quest.23D5400FE3049C68.title: "Sails"
 	quest.23D99A1B7599ED32.quest_desc: [
 		"You assemble the mechanism on the Create &6Mechanical Crafter&r, in a 3x3 grid. Top row: Steel Plate, &6Basic Control Circuit&r, Steel Plate. Middle: &6Infused Alloy&r, &6Inductive Mechanism&r, Infused Alloy. Bottom: Steel Plate, IE &6Steel Mechanical Component&r, Steel Plate. One recipe gives two pieces."
 		""
@@ -1750,7 +2096,7 @@
 	]
 	quest.241A9415776A090D.title: "Drill"
 	quest.245157C85ECE285B.quest_desc: [
-		"You assemble a disk from a &6storage housing&r and a &6storage part&r. A 1k disk holds 1,000 items of any kind, and a 4k disk four times more. You make a 4k part from three 1k parts, basic processors and redstone."
+		"You assemble a disk from a &6storage housing&r and a &6storage part&r. A 1k disk holds 1,000 items of any kind, and a 4k disk four times more. You make a 4k part from three 1k parts, basic processors and redstone. In this pack a 16k part needs a &6Pulsating Alloy Ingot&r, and a 64k part a &6Vibrant Alloy Ingot&r from Ender IO."
 		""
 		"Do not want a drive? A &6Storage Block&r placed on a cable works like a disk."
 	]
@@ -1864,6 +2210,12 @@
 	]
 	quest.263134366A7F3BD7.quest_subtitle: "The heart of Oritech machines"
 	quest.263134366A7F3BD7.title: "Motor"
+	quest.2631918ADA1C3237.quest_desc: [
+		"The Diving Armor Upgrade Template turns up in crates from the sea and in suspicious sand on beaches."
+		""
+		"Copy the first one right away: a template, seven prismarine shards and prismarine crystals make two. A full suit needs four."
+	]
+	quest.2631918ADA1C3237.title: "Diving Template"
 	quest.264D8F020D7E3FF8.quest_desc: [
 		"Autocrafting in RS is based on &6patterns&r. In the &6Pattern Grid&r you set a recipe (or transfer it from JEI) and save it on a blank pattern."
 		""
@@ -1878,6 +2230,13 @@
 		"You build the better modules, pulsating and vibrant, on top of the previous ones."
 	]
 	quest.265AF8C76E0898D1.title: "Solar Panels"
+	quest.265BD62E3D4A0C62.quest_desc: [
+		"ExtendedAE is built on &6Entro Crystals&r. Make an &6Entro Seed&r from sand, ender dust, redstone, glowstone dust and Sky Stone Dust, then right-click a Fluix Block with it."
+		""
+		"Buds will start to grow on the block, just like on certus. Mine only the grown ones: a younger bud drops just a shard, and one crystal takes eight of them. The block wears out over time, so keep a few seeds in stock."
+	]
+	quest.265BD62E3D4A0C62.quest_subtitle: "Where ExtendedAE begins"
+	quest.265BD62E3D4A0C62.title: "Entro Crystals"
 	quest.266342FE83397330.quest_desc: [
 		"The heart of every pentacle. In this pack you make it from &6gold ingots&r, an ordinary Sacrificial Bowl and a Create &6Precision Mechanism&r at the top of the recipe."
 		""
@@ -1920,6 +2279,18 @@
 	]
 	quest.26CAF82EC16C965B.quest_subtitle: "Mekanism and AE2"
 	quest.26CAF82EC16C965B.title: "Elite Control Circuit"
+	quest.26CE0F46E7DE3988.quest_desc: [
+		"In this pack Hostile Neural Networks knows five new creatures: the Fallen Chaos Knight, the Nightmare Stalker, the Restless Spirit, the Thornshell Crab and the Great White Shark."
+		""
+		"Attune a model framework to the monster, train it in the Deep Learner and put it into the Simulation Chamber. You will get dark metal, spirits and shark teeth without leaving your base."
+	]
+	quest.26CE0F46E7DE3988.title: "Monsters in a Computer"
+	quest.26E192A0C1146670.quest_desc: [
+		"Quantum armor protects about as well as netherite, and its energy buffer absorbs part of the damage. Every piece is its netherite counterpart, Quantum Alloy Plates, Quantum Processors and a &6Fusion Mechanism&r."
+		""
+		"Put a piece into an &6ME Wireless Access Point&r to link it to the network. You add upgrade cards in its window (the N key): feeding from the network, a magnet, regeneration, charging your inventory and flight."
+	]
+	quest.26E192A0C1146670.title: "Quantum Armor"
 	quest.273D77B6FBBFC266.quest_desc: [
 		"Ender Pearls, &6Atomic Alloy&r, gold and an &5Arcane Mechanism&r. Atomic Alloy is a high Mekanism infusion tier, so you will only make this core in Age IV or V."
 		""
@@ -1931,6 +2302,15 @@
 		"The saw fells whole trees and cuts logs into planks. Placed on the ground it works like a sawmill for items on a belt."
 	]
 	quest.273F08BD96F9D80B.title: "Mechanical Saw"
+	quest.273F7C6C649A2649.quest_desc: [
+		"Place the infernal pumpkin far from your base and use a second Transmuting Elixir on it. The fight has several phases: first the rider, then the lord on foot, and finally his head."
+		""
+		"Bring your best armor, a bow and a stack of golden apples. A totem in your other hand will help too."
+		""
+		"The reward is &6Soulbane&r, a Pumpkin Pistol with ammunition and enough candy to last until spring."
+	]
+	quest.273F7C6C649A2649.quest_subtitle: "The hardest fight of Born in Chaos"
+	quest.273F7C6C649A2649.title: "Lord Pumpkinhead"
 	quest.2747FAF64217F194.quest_desc: [
 		"The heart of an Applied Energistics 2 network. In this pack the middle of the recipe holds a &6Logic Mechanism&r instead of the engineering processor. Around it are four fluix crystals and four blocks of sky stone."
 		""
@@ -1963,6 +2343,12 @@
 		"In the End wait the Dragon, End cities with elytra and the Ender Guardian from Cataclysm."
 	]
 	quest.275EA34CC871BA9B.title: "Stronghold with a Portal"
+	quest.2761B96747AFAB1F.quest_desc: [
+		"Every shot counts items, not sails, so pack them. A &6Solar Sail Package&r is eight sails around an iron block, and a &6Beam Package&r is four beams around a copper block."
+		""
+		"One beam package carries exactly three sail packages, that is 24 sails. Keep to this ratio and nothing will get stuck."
+	]
+	quest.2761B96747AFAB1F.title: "Packages"
 	quest.2799D18CDD87E32A.quest_desc: [
 		"This recipe has been changed: the infuser no longer makes advanced circuits. Assemble it on a table: a Create &6electron tube&r on top, and below it an &6infused alloy&r, a basic circuit and a second alloy."
 		""
@@ -2004,6 +2390,12 @@
 	]
 	quest.27DFAA1C45847DAB.quest_subtitle: "Age II gate"
 	quest.27DFAA1C45847DAB.title: "Precision Mechanism"
+	quest.27F6A73A080C2174.quest_desc: [
+		"The &cStalker&r comes out rarely and only at night. Its very presence weakens you, so do not drag the fight out."
+		""
+		"It leaves a Nightmare Claw and Monster Skin, and sometimes its skull as well."
+	]
+	quest.27F6A73A080C2174.title: "Nightmare Stalker"
 	quest.27FD18EE837CA78D.quest_desc: [
 		"The &6Terminal&r is the screen of the network: in it you see everything stored in the cells and connected storage, and you take it out with one click."
 		""
@@ -2045,6 +2437,14 @@
 		"Fluid pipes, gas tubes and logistical transporters for items work the same way. You will learn better cables, which carry more, in Age IV."
 	]
 	quest.2834E53B15774081.title: "Basic Universal Cable"
+	quest.283BDB92AD18E0D4.quest_desc: [
+		"The &6Loot Pet&r adds bonus drops from mobs and from mining. You feed it gold nuggets."
+		""
+		"The &6Anvil Pet&r slowly repairs damaged things in your inventory. It eats iron nuggets, and when summoned it repairs everything on the spot for its favorite food."
+		""
+		"&8Age IV: in this pack the recipe needs the &6Industrial Mechanism&8."
+	]
+	quest.283BDB92AD18E0D4.title: "Loot and Anvil"
 	quest.2841B858EF4CE0B8.quest_desc: [
 		"The &6Breaching the Edge of Demon Realm&r ritual uses a lot of EV and places an &6Inversion Pillar&r next to the master stone. Click it to enter the Antechamber in the dungeon dimension. A second pillar on the other side takes you back."
 		""
@@ -2061,6 +2461,14 @@
 		"If something is wrong, the station will tell you what: no controls, a carriage too long or a bogey in the wrong place."
 	]
 	quest.28628861E73E90E6.title: "First Train"
+	quest.286CF102CCFCD5CB.quest_desc: [
+		"Compact machines have no tunnels in this version, so you cannot run pipes or cables through a wall. You deliver everything wirelessly."
+		""
+		"&6Ender Storage chests and tanks&r carry items and fluids, &6Flux Networks&r carries power, and a &6quantum bridge&r the whole ME network. All three need an &5Arcane Mechanism&r."
+		""
+		"A room works only while it is loaded. When you leave, the machines inside stop, unless you place a &6chunk loader&r from Create: Power Loader there."
+	]
+	quest.286CF102CCFCD5CB.title: "Power and Materials Inside"
 	quest.28776D4507CD445D.quest_desc: [
 		"The Robit is a small robot companion: it follows you, can pick up items from the ground, and has its own furnace and crafting table. You place it on a Charging Station and it charges there."
 		""
@@ -2072,13 +2480,19 @@
 		""
 		"The mining spirit lives in a &6magic lamp&r. The miner foliot is made in a foliot ritual from an empty lamp, an iesnium pickaxe, iron and gravel. Put the lamp into the mineshaft and the miner will start bringing you ores."
 		""
-		"The lamp wears out over time. Better miners (Djinni, Afrit, Marid) mine more and rarer ores."
+		"The lamp wears out over time. Better miners (Djinni, Afrit, Marid) mine more and rarer ores. In this pack the ritual of the ore miner Djinni needs an &5Arcane Mechanism&r."
 	]
 	quest.28809AD2E0E94D29.title: "Dimensional Mineshaft"
+	quest.2884C30572B6B94E.quest_desc: [
+		"Two sticks and a plank. Click with the oar close to the water and the boat moves forward. Hold the right mouse button to keep rowing."
+		""
+		"It needs no wind, fuel or rotation, so it is good to have one on board when everything else fails."
+	]
+	quest.2884C30572B6B94E.title: "Oar"
 	quest.28A41BB5994EDBC2.quest_desc: [
 		"Link it to a storage terminal by clicking the terminal with it, and you can open your storage from anywhere in range."
 		""
-		"The advanced version, upgraded with netherite at a smithing table, has a much greater range."
+		"The advanced version has a much greater range. You make it at a smithing table from a Netherite Upgrade template and a &6Logic Mechanism&r."
 	]
 	quest.28A41BB5994EDBC2.title: "Wireless Terminal"
 	quest.28B35A7F911E9A32.quest_desc: [
@@ -2100,6 +2514,14 @@
 		"The next step is the &6Chemical Oxidizer&r: it turns yellow cake into gaseous uranium oxide."
 	]
 	quest.28B8196F6FB46303.title: "Yellow Cake Uranium"
+	quest.28BBB5E7EEE6F2A2.quest_desc: [
+		"You can stretch a Steel Cable over as much as &61000 blocks&r, and you can walk on it when it is taut."
+		""
+		"Two Pulleys facing each other clamp onto the cable. A cabin mounted on them will ride wherever the cable goes: to the other shore, to a mountain top or to the mine."
+		""
+		"The recipe of a Pulley contains a &6Gyroscopic Mechanism&r, the same one as in airships."
+	]
+	quest.28BBB5E7EEE6F2A2.title: "Cable Car"
 	quest.28BD13705B2232FD.quest_desc: [
 		"Rechiseled adds the &6Chisel&r (iron and a stick): put a stack of blocks into it, choose a pattern and change the whole stack at once. The addon joins its variants with Chipped."
 		""
@@ -2115,7 +2537,7 @@
 	quest.28C726CE6BFE00CF.quest_desc: [
 		"Powah has its own reactor running on &6uraninite&r (from uraninite ore or from Mekanism uranium in an energizing orb). Place 36 reactor blocks of the same tier in a 3x3 column, 4 blocks high, and they will form a single reactor."
 		""
-		"The reactor burns uraninite. Coal and redstone in its slots improve its work, and coolant (for example ice) lowers the temperature. Every block has a dielectric casing inside, that is an Inductive Mechanism, so this is an expensive but simple way to get a lot of power."
+		"The reactor burns uraninite. Coal and redstone in its slots improve its work, and coolant (for example ice) lowers the temperature. In this pack every four blocks cost an &6Industrial Mechanism&r, and from the Niotic tier also a Logic one, so this is an expensive but simple way to get a lot of power."
 	]
 	quest.28C726CE6BFE00CF.title: "Powah Reactor"
 	quest.28DFF8B4BCCCB5EF.quest_desc: [
@@ -2130,6 +2552,18 @@
 		"The Archmage book opens third-circle glyphs, the most powerful Ars Nouveau spells."
 	]
 	quest.28E5DBC4A2935009.title: "Archmage Spell Book"
+	quest.28E679CBB22D4221.quest_desc: [
+		"Hermit crabs wear all sorts of homes. About &6one in ten&r carries a conch on its back."
+		""
+		"Walk up to it with a &6nautilus shell&r and click: the crab will swap shells with you."
+	]
+	quest.28E679CBB22D4221.title: "Ominous Conch"
+	quest.28E8D0E6EC10663C.quest_desc: [
+		"On a smithing table combine the rod with a Netherite Upgrade and a Netherite Ingot."
+		""
+		"Such a rod fishes in lava with any hook, fish have a quarter less strength, and a perfect catch more often turns golden."
+	]
+	quest.28E8D0E6EC10663C.title: "Netherite Rod"
 	quest.28E9E1B9A3740F43.quest_desc: [
 		"Coke is a cleaner and stronger fuel than coal. The blast furnace burns it when making steel."
 		""
@@ -2142,6 +2576,13 @@
 		"It is the simplest Powah generator. Other generators use lava, heat or sunlight."
 	]
 	quest.29005D4CE364CD21.title: "Furnator"
+	quest.29178D2BE4F31B9C.quest_desc: [
+		"Save a home point in it, and with one click you are back at your base from any expedition. Every jump costs a bit of food, that is iron nuggets."
+		""
+		"Like all teleportation in this pack, it needs an &5Arcane Mechanism&r."
+	]
+	quest.29178D2BE4F31B9C.quest_subtitle: "The magic of space"
+	quest.29178D2BE4F31B9C.title: "House"
 	quest.291E437C0E7B9AE9.quest_desc: [
 		"Trial chambers are underground complexes of copper and tuff. Trial spawners release waves of monsters and breezes, and after the fight they give &6trial keys&r."
 		""
@@ -2173,6 +2614,13 @@
 		"Biodiesel is the fuel of the diesel generator. Its high-cetane variety burns even longer."
 	]
 	quest.2975808F5304A772.title: "Refinery"
+	quest.297D0E3C50864F82.quest_desc: [
+		"Both modules, an Eye of Ender, a glass pane, iron and an &6Industrial Mechanism&r. Click a placed machine with the device and you are inside."
+		""
+		"In the room a right-click takes you back outside, and a right-click while sneaking sets the spot where you appear inside."
+	]
+	quest.297D0E3C50864F82.quest_subtitle: "The key to the inside"
+	quest.297D0E3C50864F82.title: "Personal Shrinking Device"
 	quest.29A46EB5DC994DAE.quest_desc: [
 		"Picked up items go straight into the backpack instead of your inventory. Set a filter so that it grabs only what you want: ores, cobblestone or loot."
 		""
@@ -2208,7 +2656,9 @@
 	quest.2A2C592FFB10C34A.quest_desc: [
 		"The &6Building Gadget&r places many blocks at once in a chosen shape, and the &6Exchanging Gadget&r swaps whole walls for another block."
 		""
-		"The gadgets run on power: charge them in a charger. A copy-paste gadget will even move a whole building."
+		"The gadgets run on power: charge them in a charger. A copy-paste gadget will even move a whole building, but it already costs an Industrial Mechanism."
+		""
+		"&8Age III: in this pack the recipe needs the &6Inductive Mechanism&8."
 	]
 	quest.2A2C592FFB10C34A.title: "Building Gadgets"
 	quest.2A2EC2E21CCE16C9.quest_desc: [
@@ -2259,6 +2709,13 @@
 		"Shulkers multiply when hit by a projectile of another shulker, so you can build a farm of them."
 	]
 	quest.2AACA3B2015D93A0.title: "Shulker Box"
+	quest.2AB5433D2B1B3506.quest_desc: [
+		"A chestplate of superconducting plates and coils, cooled by cells, with a &6Fusion Mechanism&r inside. As long as it has energy, you fly without limits."
+		""
+		"&8Age VI: in this pack the recipe needs the &6Fusion Mechanism&8."
+	]
+	quest.2AB5433D2B1B3506.quest_subtitle: "Age VI: superconductors"
+	quest.2AB5433D2B1B3506.title: "Gravichestplate"
 	quest.2AB9D6E60FCDE79E.quest_desc: [
 		"The Pulverizer crushes ore into two pieces of the resource, and the resource into dust. It is simple ore doubling on power."
 		""
@@ -2365,7 +2822,7 @@
 	quest.2BEC8FBF2A735776.quest_desc: [
 		"Open Modular Turrets stand on a &6base&r. The base stores power and ammo, and in its window you set the owner, trusted players and who to shoot at: monsters, animals or players."
 		""
-		"Bases and turret parts come in five tiers. A stronger turret needs a stronger base, so upgrade them together."
+		"Bases and turret parts come in five tiers. A stronger turret needs a stronger base, so upgrade them together. In this pack the first base needs an &6Inductive Mechanism&r, the second and third an Industrial one, the fourth a Logic one and the fifth a Fusion one."
 	]
 	quest.2BEC8FBF2A735776.title: "Turret Base"
 	quest.2C02C5C699A09A5E.quest_desc: [
@@ -2391,10 +2848,16 @@
 		"Fluorite dissolved in sulfuric acid gives &6hydrofluoric acid&r, and ground into dust it goes into polonium and plutonium pellets."
 	]
 	quest.2C527DDE5CD80909.title: "Fluorite"
+	quest.2C5E2DD02586F017.quest_desc: [
+		"Around the core you can build a cuboid of at most 7x7x7 blocks. The whole outer layer is &6Structural Glass&r, and the inside must be full: plug the gaps with &6Quantum Crafting Units&r."
+		""
+		"An &6Accelerator&r adds eight co-processors, and a &6Storage&r adds memory. Plus one of each: the &6Multi-Threader&r multiplies co-processors by four, and the &6Data Entangler&r does the same with memory."
+	]
+	quest.2C5E2DD02586F017.title: "A Bigger Computer"
 	quest.2CA7A51DBE9146B2.quest_desc: [
 		"Refined Types adds disks for new things: FE &6energy&r, Ars Nouveau &6source&r and &6souls&r from Industrial Foregoing: Souls. You put them into an ordinary disk drive."
 		""
-		"The &6Network Energizer&r takes power from energy disks and keeps the network running on it by itself. This way surplus energy from generators is not wasted."
+		"The &6Network Energizer&r takes power from energy disks and keeps the network running on it by itself. This way surplus energy from generators is not wasted. The infinite disks of this add-on belong to Age VI: each needs a Fusion Mechanism."
 	]
 	quest.2CA7A51DBE9146B2.title: "Refined Types"
 	quest.2CA863C28EADC237.quest_desc: [
@@ -2411,6 +2874,13 @@
 		"A Starbuncle moves items between chests and harvests ripe sourceberries by itself. This is your first magical logistics."
 	]
 	quest.2CC8551DEDC3724E.title: "Starbuncle"
+	quest.2CDEA0005E05B39E.quest_desc: [
+		"Glue four &6Wheel Mounts&r to a vehicle frame and put tires made of a shaft and dried kelp on them. The small ones are fine on flat ground, and the monstrous ones drive over anything."
+		""
+		"Feed rotation into the mounts. A redstone signal from the top brakes the wheel, and a signal from the side steers it toward that side. The panel on the mount sets how stiff the suspension is."
+	]
+	quest.2CDEA0005E05B39E.quest_subtitle: "Offroad: vehicles on Aeronautics physics"
+	quest.2CDEA0005E05B39E.title: "Wheels and Suspension"
 	quest.2CE2B5F9FE4CF246.quest_desc: [
 		"A gearbox splits rotation to four sides at once, with no fiddling with wheels. It is handy in tight spaces."
 	]
@@ -2490,7 +2960,7 @@
 		""
 		"In this pack it requires an &5Arcane Mechanism&r, so you can place it only after your first steps in magic."
 		""
-		"The &6Ender Pouch&r opens the chest with the same colors from anywhere, straight from your inventory."
+		"The &6Ender Pouch&r opens the chest with the same colors from anywhere, straight from your inventory. It needs an Arcane Mechanism too."
 	]
 	quest.2D774E8D3BF8DE51.title: "Ender Chest"
 	quest.2D9B6F318144C6A9.quest_desc: [
@@ -2552,6 +3022,13 @@
 		"Saturating condensers turn the spent steam back into water, which you can return to the reactor."
 	]
 	quest.2EBFFFBEE0C330A2.title: "Industrial Turbine"
+	quest.2ED13494FA93ED52.quest_desc: [
+		"The Oritech &6Jetpack&r flies on power, and on turbofuel it is even faster. Combined with elytra and Processing Units it becomes &6Boosted Elytra&r."
+		""
+		"The Mekanism jetpack flies on hydrogen, and the Diesel Jetpack from Modern Industrialization on any liquid fuel. All three need an &6Industrial Mechanism&r, so pick the one you have fuel for."
+	]
+	quest.2ED13494FA93ED52.quest_subtitle: "Oritech, Mekanism, Modern Industrialization"
+	quest.2ED13494FA93ED52.title: "Age IV Jetpacks"
 	quest.2ED5B96817604CA4.quest_desc: [
 		"The Tier 2 rocket has a hull of desh blocks, &6Desh Tanks&r and a &6Desh Engine&r. In this pack the Desh Engine requires a &6Logic Mechanism&r instead of a fan, and it still has a Steel Engine in the middle."
 		""
@@ -2572,6 +3049,12 @@
 		"Its recipe has a teleportation core, atomic alloys, ultimate circuits and refined obsidian. Great for powering a distant base."
 	]
 	quest.2EFE08DEEF772EB3.title: "Quantum Entangloporter"
+	quest.2F1DF6558D653EE8.quest_desc: [
+		"Leather, string, a diamond and a chest. Put food into the bag, carry it on your hotbar, and the pets will eat straight from it."
+		""
+		"Some pets eat &6nuggets&r: of diamond, emerald, obsidian, coal, lapis lazuli or Ender Pearl. You can break each of these materials into nine nuggets in the crafting grid."
+	]
+	quest.2F1DF6558D653EE8.title: "Feed Bag"
 	quest.2F26FCBDAC49E13A.quest_desc: [
 		"The Oritech Motor is made from four steel ingots, two magnetic coils and an &6Industrial Mechanism&r. In the Oritech assembler, one mechanism gives two motors at once."
 		""
@@ -2588,9 +3071,16 @@
 	quest.2F4C6B4EF5A66F9C.quest_desc: [
 		"You place logistic frames on chests and machines: a provider frame offers items, and a requester frame asks for specific things."
 		""
-		"A &6Logistics Drone&r carries items between frames in its range on its own. It is a simple transport network without pipes."
+		"A &6Logistics Drone&r carries items between frames in its range on its own. It is a simple transport network without pipes. It costs an Industrial Mechanism too."
 	]
 	quest.2F4C6B4EF5A66F9C.title: "Drone Logistics"
+	quest.2F4EE47E4CACD37A.quest_desc: [
+		"The Mob Duplicator makes copies of a monster locked in a Mob Imprisonment Tool. It runs on power and liquid experience."
+		""
+		"In this pack its recipe takes a &6Logic Mechanism&r and an &6Orb of the Summoner&r: technology provides the energy, and the orb knows whom to call."
+	]
+	quest.2F4EE47E4CACD37A.quest_subtitle: "Age V, Industrial Foregoing"
+	quest.2F4EE47E4CACD37A.title: "An Orb in the Machine"
 	quest.2F6EE3905FD12045.quest_desc: [
 		"The world is full of monsters: creepers, endermen, new creatures from mods and huge bosses. A shield in your off hand blocks most blows and arrows."
 	]
@@ -2613,6 +3103,12 @@
 		"Sheets are in the Solar Neutron Activator (Age VI), module bases, SPS casings and the whole MekaSuit. Automate the reaction chamber, because you will need a lot of plastic."
 	]
 	quest.2F83EB7AA9BB966D.title: "HDPE Sheet"
+	quest.2FC68B4847EE4A32.quest_desc: [
+		"Held in your hand, it saves you from a deadly blow and gives a moment of regeneration and strength. You pay with all your food and with the totem itself."
+		""
+		"In this pack you make it from a Shattered Skull, two Dark Oak Logs, two Ethereal Spirits, a Seed of Chaos and a &6Precision Mechanism&r."
+	]
+	quest.2FC68B4847EE4A32.title: "Death Totem"
 	quest.2FCA1E9997C70CC3.quest_desc: [
 		"Make the whole set: helmet, chestplate, leggings, boots and gloves. Gloves are an accessory: you wear them in the Aether accessories menu (a button in your inventory), just like rings, pendants and capes."
 		""
@@ -2630,6 +3126,12 @@
 	]
 	quest.2FD1C611A1FB24FA.quest_subtitle: "A Mekanism metal"
 	quest.2FD1C611A1FB24FA.title: "Osmium"
+	quest.2FD5837BFBB7898B.quest_desc: [
+		"Lobsters, crabs, shrimp and clams can be cooked in a furnace, a smoker or on a campfire. Bigger fish are cut into meat and steaks on a crafting table."
+		""
+		"Fish from this mod also fit recipes that ask for any fish."
+	]
+	quest.2FD5837BFBB7898B.title: "Seafood"
 	quest.2FD9AFDDDB5F73A9.quest_desc: [
 		"You can only mine &6calorite&r on &6Venus&r. A Tier 3 rocket will get you there (the Space chapter), and you will survive in a Netherite Space Suit."
 	]
@@ -2652,7 +3154,7 @@
 	quest.3016C561A97DC59A.quest_desc: [
 		"A totem held in your hand saves you from death once: it restores some health and gives you short regeneration and fire resistance."
 		""
-		"Evokers from woodland mansions and illager raids drop it. Bring one to every boss fight."
+		"Evokers from woodland mansions and illager raids drop it. Bring one to every boss fight. Once you know magic, you can also make it in the Ars Nouveau &6Enchanting Apparatus&r: a golden apple, and around it an Arcane Mechanism, blocks of emerald and gold, Fertile Essence and a Divine Pearl."
 	]
 	quest.3016C561A97DC59A.title: "Totem of Undying"
 	quest.3017A375913D524A.quest_desc: [
@@ -2701,10 +3203,18 @@
 		"A good alternative to Create crushing wheels when you have no room for kinetics."
 	]
 	quest.30B70105564FE8E6.title: "Crusher"
+	quest.30D2B8FD397D30B0.quest_desc: [
+		"Once you have the Draconic Evolution &6Fusion Crafting Core&r, the energizing orb can retire. The catalyst is a &6Wyvern Core&r, and the injectors take 3 Logic Mechanisms and two each of Polonium Pellets, Nitro Crystals, Blutonium Ingots and Atomic Alloys."
+		""
+		"For 60M FE you get four Fusion Mechanisms. You need eleven injectors of at least wyvern tier for it."
+	]
+	quest.30D2B8FD397D30B0.title: "Fusion Mechanisms by Fusion Crafting"
 	quest.30E421CDD1F3EAFB.quest_desc: [
 		"Aquaculture 2 adds dozens of fish that depend on the biome: you will catch some in a river, others in the ocean, the jungle or a swamp. The iron fishing rod is stronger than the ordinary one and has slots for gear."
 		""
 		"Fish in different places. Sometimes you will pull up a box, a message in a bottle or Neptune's Bounty."
+		""
+		"Another way to fish, with a minigame, legends and a shop that pays emeralds, is in the &6Star Hunter&r chapter."
 	]
 	quest.30E421CDD1F3EAFB.title: "Iron Fishing Rod"
 	quest.31131787F3477BEC.quest_desc: [
@@ -2719,6 +3229,20 @@
 		"With a Player Module (Mk3, a Puller Module Mk2, a diamond helmet and chestplate, and a Wither Skeleton Skull) a router can even reach into your inventory."
 	]
 	quest.3137573AD4F1867A.title: "Sender Module Mk3"
+	quest.3145719060D8169E.quest_desc: [
+		"Chairs work like Create seats: they hold passengers of a train, an airship or a coaster in place. With a wrench you change the back and the armrests."
+	]
+	quest.3145719060D8169E.quest_subtitle: "Create: Interiors"
+	quest.3145719060D8169E.title: "Chairs for the Deck"
+	quest.314B5CA1E14BC046.quest_desc: [
+		"With a redstone signal the &6Oxygen Diffuser&r pushes the water out of an airtight submarine and fills it with air. It uses 50 mB of oxygen per second."
+		""
+		"Oxygen is made by the &6Electrolyzer&r from water and 250 FE per tick. Put a &6Shaft&r in its module slot and it makes its own power from rotation: 4 FE per tick for every RPM, up to 1000. A cable can take the surplus out, which is why in this pack it requires an &6Industrial Mechanism&r."
+		""
+		"You do not have to wait for it. The diffuser also takes oxygen from Mekanism or Ad Astra, so you can set out earlier with a tank filled at your base. It works the other way too: oxygen from the Electrolyzer fits the machines of Ad Astra."
+	]
+	quest.314B5CA1E14BC046.quest_subtitle: "Age IV: your own oxygen"
+	quest.314B5CA1E14BC046.title: "A Dry Deck"
 	quest.316446981B3696E6.quest_desc: [
 		"Grind obsidian into dust in a crusher (one block gives four), and the dust with 10 units of diamond gives &6Refined Obsidian Dust&r in the infuser."
 		""
@@ -2733,6 +3257,12 @@
 		"You harvest ripe rice as panicles. Cut them with a knife on a cutting board, and you get rice and straw. Rice goes into fried rice, rolls and feasts."
 	]
 	quest.31A088F6A7F7880E.title: "Rice Paddies"
+	quest.31D17671CE4734CF.quest_desc: [
+		"A rotor on a shaft, &6Stators&r around it and brushes at the end: the faster it spins, the higher the voltage. In this pack the rotor needs an &6Inductive Mechanism&r, like every generator."
+		""
+		"A &6Converter&r connects this network with ordinary FE power, and a &6Transformer&r raises the voltage for long lines, so that less power turns into heat."
+	]
+	quest.31D17671CE4734CF.title: "Alternator and Converter"
 	quest.31DB1C90BCBE4823.quest_desc: [
 		"A defeated Chimera leaves the &6Wilden Tribute&r, one of the most valuable trophies of magic."
 		""
@@ -2773,16 +3303,31 @@
 		"A team shares quest progress and claims. Split the work: someone builds the Create line, someone looks for ores, someone takes care of magic."
 	]
 	quest.32513E6C78C800C7.title: "Playing in a Team"
+	quest.3253B2DD78F7EA35.quest_desc: [
+		"Two Dark Metal Ingots and a handle. The sword deals extra damage to the &6undead&r, which is most of what walks around at night."
+		""
+		"You enchant it like any other sword."
+	]
+	quest.3253B2DD78F7EA35.title: "Sharpened Sword"
 	quest.327CD505D5F851CB.quest_desc: [
 		"The deployer does what a player does: it clicks with an item on the block or item in front of it. In this pack its body is a &6Kinetic Mechanism&r."
 		""
 		"Three deployers above a belt make a &6sequenced assembly&r line, in which an item goes through successive steps."
 	]
 	quest.327CD505D5F851CB.title: "Deployer"
+	quest.32C6DD6F5229B315.quest_desc: [
+		"Place two &6Track Anchorpoints&r and connect them with track: it bends into a smooth curve by itself, and a wrench adjusts its shape. The track is made on an assembly line from a metal girder and nuggets."
+		""
+		"A chain stretched along the track makes a lift driven by a shaft. You link carts into a train by clicking one with another, and you can build on them."
+	]
+	quest.32C6DD6F5229B315.quest_subtitle: "Create: Coasters Simulated"
+	quest.32C6DD6F5229B315.title: "Roller Coaster"
 	quest.32DBB84354C7C4AC.quest_desc: [
 		"You make higher base tiers from gold, diamonds and obsidian. The &6Rocket Launcher Turret&r has fourth-tier parts, and the Laser Turret and Rail Gun Turret fifth-tier ones, so place them on equally strong bases."
 		""
 		"Strong turrets use a lot of power, so connect the base to a proper network."
+		""
+		"&8Age V: in this pack the recipe needs the &6Logic Mechanism&8."
 	]
 	quest.32DBB84354C7C4AC.title: "Rocket Launcher"
 	quest.32F4C9F670E355B7.quest_desc: [
@@ -2864,6 +3409,12 @@
 		"Essence watering cans water faster and a bigger area."
 	]
 	quest.344DB638C1C86F1C.title: "Watering Can"
+	quest.346D705782065F07.quest_desc: [
+		"Finally, tie everything together in the network. Save the bulk recipes as &6processing patterns&r, put them into pattern providers next to the machines, and set in the &6ME Requester&r how many mechanisms should always be in storage."
+		""
+		"Start with thirty-two Industrial and thirty-two Logic ones. When you take a few for building, the network orders the next batch by itself."
+	]
+	quest.346D705782065F07.title: "A Stock That Refills Itself"
 	quest.3497D4DA8A732513.quest_desc: [
 		"Flux Dust, obsidian and an &5Arcane Mechanism&r make four cores. Flux Dust is made from redstone thrown onto obsidian lying on bedrock (JEI will show the details)."
 		""
@@ -2877,12 +3428,30 @@
 		"This is the place where technology and magic finally meet in a single recipe."
 	]
 	quest.34D64B15C343D54B.title: "Fusion and Arcane Mechanisms"
+	quest.34EDD86A104F4065.quest_desc: [
+		"A singularity, two ender dusts, two Sky Stone Dusts and 100 mB of lava in the Reaction Chamber give two &6Shattered Singularities&r."
+		""
+		"They go into almost everything quantum. Set up a steady source of singularities: a condenser for surplus cobblestone or Matter Balls in the chamber."
+	]
+	quest.34EDD86A104F4065.title: "Shattered Singularity"
+	quest.34F67716E3373498.quest_desc: [
+		"The Oritech &6Assembler&r puts together two Inductive Mechanisms from two Precision ones, a Redstone Magnet and a &6Magnetic Coil&r. You need no wire and no Create assembly line."
+		""
+		"A batch takes 12 seconds, and speed addons next to the Assembler make it even shorter."
+	]
+	quest.34F67716E3373498.title: "Inductive Mechanisms from the Oritech Assembler"
 	quest.35347EC5DF1E4DB9.quest_desc: [
 		"A better version of the pulverizer. From ore it gives more of the resource and adds byproducts: iron also drops nickel, and platinum drops fluxite."
 		""
 		"Place it at the start of the ore processing line instead of the pulverizer."
 	]
 	quest.35347EC5DF1E4DB9.title: "Fragment Forge"
+	quest.35359C35D75EF873.quest_desc: [
+		"You collect &cnaughtiness&r points for hurting villagers and animals. The Evilometer, made of Dark Metal Nuggets and Spiritual Dust, shows how many you have."
+		""
+		"At 100 points somebody may come for you. If you would rather not meet him, make Creepy Cookies With Milk: each serving takes away three points."
+	]
+	quest.35359C35D75EF873.title: "Evilometer"
 	quest.3562D07B67966741.quest_desc: [
 		"An Incense Altar made of slate, coal, logs and an Orb of Vitae gives you the &6Blessed Sacrifice&r. Stand by it and use the orb: one ceremonial giving of blood will drop you to about a tenth of your health, but give much more EV."
 		""
@@ -2909,6 +3478,12 @@
 		"Do not throw away scrolls you do not need. An Alchemist Cauldron with water dissolves them into ink."
 	]
 	quest.359329CF26892F03.title: "First Scroll"
+	quest.35E4FB06C4448BF0.quest_desc: [
+		"The Modern Industrialization &6Assembler&r makes four Kinetic Mechanisms from six Andesite Alloys, three cogwheels and three iron plates. That is a quarter cheaper than under the press."
+		""
+		"Each batch also uses 100 mB of &6lubricant&r. You make it in the Mixer of the same mod from creosote and redstone."
+	]
+	quest.35E4FB06C4448BF0.title: "Kinetic Mechanisms from the Assembler"
 	quest.35E78AB6578C58CC.quest_desc: [
 		"The Heart of the Deep drops only from the &cWarden&r. Defeat it in an ancient city; you will find fighting tips in the &6Bosses&r chapter. The Warden also leaves one to three &6Warden Carapaces&r."
 		""
@@ -2988,6 +3563,13 @@
 	]
 	quest.371815D940E30758.quest_subtitle: "From a water wheel to the stars"
 	quest.371815D940E30758.title: "Welcome to MeowSMP!"
+	quest.3740F27F0909F2A3.quest_desc: [
+		"A &6Quantum Computer&r is a crafting CPU that runs any number of jobs at once, as long as it has enough storage. The core alone has 256M of it and eight co-processors."
+		""
+		"It works as a single block already: connect it from the top or the bottom. In this pack its recipe needs a &6Fusion Mechanism&r."
+	]
+	quest.3740F27F0909F2A3.quest_subtitle: "Age VI in the ME network"
+	quest.3740F27F0909F2A3.title: "Quantum Computer Core"
 	quest.374DE0E4B92CA1AE.quest_desc: [
 		"The Puller Module (a Blank Module and a Sticky Piston) takes items from the storage in front of the router into its buffer. With a Sender Module in the second slot you can make a conveyor in any direction."
 	]
@@ -2995,7 +3577,7 @@
 	quest.375440380FF99B0F.quest_desc: [
 		"ExtendedAE adds bigger versions of devices: the &6ME Extended Pattern Provider&r (many more pattern slots), the extended drive, interface and assembler."
 		""
-		"Most of them are made in the &6Crystal Assembler&r, which also makes fluix and processors in bulk. The &6Circuit Slicer&r cuts quartz and silicon blocks into printed circuits without presses."
+		"Most of them are made in the &6Crystal Assembler&r, which also makes fluix and processors in bulk, and in this pack even eight Industrial Mechanisms at once. The &6Circuit Slicer&r cuts quartz and silicon blocks into printed circuits without presses. More in the &6Quantum Network&r chapter."
 	]
 	quest.375440380FF99B0F.title: "ExtendedAE"
 	quest.375CA08D9B37CD84.quest_desc: [
@@ -3049,6 +3631,18 @@
 		"The farther you are from someone, the quieter they sound. You can also create a group to talk to your team from any distance."
 	]
 	quest.382EDFB7D7045FF8.title: "Voice Chat"
+	quest.38560DBE3BE54EDF.quest_desc: [
+		"Hang wires over the tracks on &6Catenary Holders&r and connect them to the plus, and ground the minus with a rod. A train with a &6Pantograph&r and an Electric Motor takes power straight from the line."
+		""
+		"In tunnels with no room above the track, a third rail and a &6Rail Contact Shoe&r will do."
+	]
+	quest.38560DBE3BE54EDF.title: "An Electric Train"
+	quest.38775285DC47DBCD.quest_desc: [
+		"The &6Rudder&r is a Copycat Panel from Create and a Ship Sail. Place it at the stern, below the water line. The sails use it to tell where the bow is, and the boat stops drifting sideways."
+		""
+		"Mount it under a &6Swivel Bearing&r from Aeronautics. When the bearing turns, the ship turns."
+	]
+	quest.38775285DC47DBCD.title: "Rudder"
 	quest.389E27CA3704F92A.quest_desc: [
 		"After the fight a &6Dragon Egg&r will appear on top of the portal. Clicked, it teleports, so push it with a piston: it will then drop as an item."
 		""
@@ -3071,6 +3665,12 @@
 		"You do not have to look for end stone in the End: the possessed endermite from the possession ritual often drops it."
 	]
 	quest.3916D71A34B52224.title: "Better Chalks"
+	quest.392A685E14A6FFA6.quest_desc: [
+		"The Slime saves you from certain death, and gives you slimeballs along the way. Then it is hungry, and until it gets a &6golden apple&r it will not help a second time."
+		""
+		"&8Age V: in this pack the recipe needs the &6Logic Mechanism&8."
+	]
+	quest.392A685E14A6FFA6.title: "Slime"
 	quest.39502AB3952B5078.quest_desc: [
 		"In this pack the &6Fusion Crafting Core&r has a &6Fusion Mechanism&r inside instead of a draconium core: all fusion crafting therefore opens in Age VI. Place the crafting core, and around it &6injectors&r facing it, in one line with the core and from 2 to 16 blocks away from it."
 		""
@@ -3098,6 +3698,12 @@
 		"With a Mark of Mastery you turn them into a full focus in the Enchanting Apparatus. The add-on also has elemental armors, spell turrets and new familiars."
 	]
 	quest.39637AB682E65EF6.title: "Ars Elemental"
+	quest.396B537F9F7A5B89.quest_desc: [
+		"Bones, Dark Metal Nuggets, a Shattered Skull, a handle and an &6Orb of the Summoner&r. The staff calls a skeleton that fights on your side."
+		""
+		"The Supreme Bonescaller always carries the orb. The Missionary and the regular Bonescaller leave it less often."
+	]
+	quest.396B537F9F7A5B89.title: "Bonescaller Staff"
 	quest.3977BF0422BD316B.quest_desc: [
 		"Click a &6brass casing&r with a sturdy sheet and it turns into a train casing. A deployer will do the same automatically."
 		""
@@ -3147,6 +3753,19 @@
 	]
 	quest.39F6C6E0D4FC8EF5.quest_subtitle: "How progression works"
 	quest.39F6C6E0D4FC8EF5.title: "Ages and Mechanisms"
+	quest.3A0959C294D1C03C.quest_desc: [
+		"A blank upgrade made of Ferricore, feathers, phantom membranes, End Crystals and a &6Logic Mechanism&r. Applied at a smithing table to an &6Eclipse Alloy Chestplate&r it gives creative-style flight."
+		""
+		"The armor runs on power, so bring something to charge it with. You switch the ability on in the item's settings window."
+	]
+	quest.3A0959C294D1C03C.quest_subtitle: "Age V: Just Dire Things"
+	quest.3A0959C294D1C03C.title: "Flight Upgrade"
+	quest.3A37EBC5778AFBDD.quest_desc: [
+		"Stretch a Steel Cable across the deck and mount an &6Arresting Hook&r under your flying machine. You land like on an aircraft carrier."
+		""
+		"A redstone signal lowers the arm. When it passes within 2 blocks of the cable, it grabs it and brakes the machine. Turn the signal off and the hook lets go."
+	]
+	quest.3A37EBC5778AFBDD.title: "Landing on a Deck"
 	quest.3A66186A2D7E551C.quest_desc: [
 		"Diamonds most often lie just above the &6deepslate&r layer and deeper, around level Y = -58."
 		""
@@ -3177,6 +3796,21 @@
 	]
 	quest.3ADBE8B2A7B7ADE9.quest_subtitle: "The material of Age IV"
 	quest.3ADBE8B2A7B7ADE9.title: "Steel"
+	quest.3B1352EE296C4977.quest_desc: [
+		"Every block has its own depth. Plain glass and wool crack before 30 meters, planks after 44, stone after 68 and a block of iron after about 100. &6Pressurized Glass&r holds out to 700, so make your windows only from it."
+		""
+		"The shape counts too: wide, flat walls hold less, while small rooms and thick walls hold more."
+		""
+		"Repair cracks with a Create &6Wrench&r. Down to 120 meters a broken block only lets the water in, deeper than that the whole submarine implodes."
+	]
+	quest.3B1352EE296C4977.quest_subtitle: "The start of a submarine"
+	quest.3B1352EE296C4977.title: "A Hull for the Deep"
+	quest.3B1CEE3C3F6ADD9C.quest_desc: [
+		"An arrow and four copper ingots. Sail where the arrow points and the sails get the most out of the wind. With Engineer's Goggles you also see the alignment as a percentage."
+		""
+		"The wind blows harder in the rain and hardest in a thunderstorm. A high shore on the side the wind comes from can block it."
+	]
+	quest.3B1CEE3C3F6ADD9C.title: "Wind Vane"
 	quest.3B24DDF3AB778F54.quest_desc: [
 		"The &6ME Quantum Ring&r in this pack needs an &5Arcane Mechanism&r. Eight rings around an &6ME Quantum Link Chamber&r make one end of the bridge (a 3x3 square)."
 		""
@@ -3192,6 +3826,12 @@
 	]
 	quest.3B40582F067EF173.quest_subtitle: "The Oritech metal"
 	quest.3B40582F067EF173.title: "Nickel"
+	quest.3B75452FD308837B.quest_desc: [
+		"A leather tunic, three pieces of hemp fabric and two aluminum rods from Immersive Engineering. You wear it like a chestplate and glide off any tower."
+		""
+		"Watch your speed: flying too fast damages the fabric. Ender IO has its own Glider made of leather and Dark Steel."
+	]
+	quest.3B75452FD308837B.title: "Collapsible Glider"
 	quest.3B7AB6273C681B87.quest_desc: [
 		"Create: Hypertubes is fast transport for people: glass tubes covered with brass sheets. The &6Hypertube Entrance&r needs Create rotation, and then it pulls you in and carries you to the other end."
 		""
@@ -3217,7 +3857,7 @@
 	]
 	quest.3BD0A8B0910B394A.title: "Aethersent Ingot"
 	quest.3BD6B6D4E0DC123E.quest_desc: [
-		"A base with drills around it mines ores without digging. Without a lens it gives random ores, and a colored &6laser lens&r (glass panes, dye and latex in the Dissolution Chamber) raises the chance of ores of its color."
+		"A base with drills around it mines ores without digging. In this pack its recipe needs a &6Logic Mechanism&r from Age V. Without a lens it gives random ores, and a colored &6laser lens&r (glass panes, dye and latex in the Dissolution Chamber) raises the chance of ores of its color."
 		""
 		"What drops also depends on the dimension and biome. Check in JEI which lens to use for the ore you need."
 	]
@@ -3235,6 +3875,12 @@
 		"One andesite alloy gives several shafts, so make more of them right away."
 	]
 	quest.3C0C23BFB2AB9BE6.title: "Shaft"
+	quest.3C4C84F0FAE002F4.quest_desc: [
+		"On a smithing table combine a part of the suit, a template and a &6Black Pearl&r. Each of the four parts needs its own set."
+		""
+		"The air now lasts &6a minute and a half&r, brine no longer poisons you, and the armor is only slightly weaker than diamond."
+	]
+	quest.3C4C84F0FAE002F4.title: "Reinforced Diving Suit"
 	quest.3C67A8EBA7B0CC58.quest_desc: [
 		"A fluid tank with Blaze Burners underneath and a water supply becomes a &6boiler&r. Steam engines attached to its sides give enormous power."
 		""
@@ -3250,7 +3896,7 @@
 	]
 	quest.3C6D7FC5E063EEB6.title: "World Tiers"
 	quest.3CC1C37512249878.quest_desc: [
-		"One of the most expensive relics: a Molten Core, a Witch's Hat, an Eye of the Storm, a Catalyzing Gland, a Slime Pearl, Chelicerae, a wither skeleton skull, a Nebulous Heart and a book."
+		"One of the most expensive relics: a Molten Core, a Witch's Hat, an Eye of the Storm, a Catalyzing Gland, a Slime Pearl, Chelicerae, a wither skeleton skull, a Nebulous Heart and, in this pack, an &5Arcane Mechanism&r instead of a book."
 		""
 		"The tome gathers a charge from redstone and spends it on &6duplicating items&r: combine it with an item at a crafting table and you get more of it. JEI will show the list of recipes."
 	]
@@ -3267,6 +3913,22 @@
 		"Fire clay blocks are in the boiler and in the steam blast furnace."
 	]
 	quest.3D1617C363DEFE00.title: "Fire Clay Bricks"
+	quest.3D3D9E503A5B6534.quest_desc: [
+		"Point in a direction and hold the right button: the gale carries you there. The staff does not protect you from falling, but pointed at the ground just before landing it breaks the fall."
+		""
+		"Shift and the mouse wheel change the mode: the staff can also push and pull mobs, and in the rain it hurls lightning."
+		""
+		"&8Magic: in this pack the recipe needs the &6Arcane Mechanism&8."
+	]
+	quest.3D3D9E503A5B6534.quest_subtitle: "Reliquary and the Arcane Mechanism"
+	quest.3D3D9E503A5B6534.title: "Rending Gale"
+	quest.3D59357CCEB398BB.quest_desc: [
+		"The desk has sockets for modules: a joystick, a wheel, pedals, levers and buttons. Click it with an empty hand to take control, and Esc gives it back."
+		""
+		"Every direction of movement transmits on its own Redstone Link frequency, with strength depending on how far you push. Set the same frequencies at the wheels or propellers and off you go."
+	]
+	quest.3D59357CCEB398BB.quest_subtitle: "Create: Aeroworks"
+	quest.3D59357CCEB398BB.title: "Control Desk"
 	quest.3D7F43977DC11D59.quest_desc: [
 		"Combine &6andesite&r with &6iron nuggets&r (or zinc) on a crafting table. Andesite alloy is the skeleton of almost every machine of this age."
 		""
@@ -3286,6 +3948,12 @@
 		"You make a wooden bridge from fences and slabs. Macaw's Holidays adds decorations for Halloween and other holidays."
 	]
 	quest.3D8BF2C857154940.title: "Bridges, Fences and Paths"
+	quest.3DB0FEE4E7057971.quest_desc: [
+		"Attach the Ominous Hook and cast your line. Instead of a fish you will pull out &cKarkinos&r, a giant crab in a very bad mood."
+		""
+		"Fight it far from your base. The &6Karkinos Claw&r held in your other hand extends your building reach by three blocks."
+	]
+	quest.3DB0FEE4E7057971.title: "Karkinos"
 	quest.3E04A6A51D7B97C8.quest_desc: [
 		"A tier 2 altar, a &6block of gold&r and &625,000 EV&r. When the bowl runs out of EV, crafting stops and may lose progress, so add capacity runes and keep topping up the blood."
 		""
@@ -3313,6 +3981,12 @@
 		"Open the &6Bosses&r and &6Other Dimensions&r chapters in this group."
 	]
 	quest.3E68C4D3480CD858.title: "Next: Bosses and Dimensions"
+	quest.3E85606BDC6A7D2B.quest_desc: [
+		"A &6Submarine Ballast Tank&r holds 8 buckets and is enough for about 75 blocks of a submarine. Filled with water it pulls down, empty it pushes up to the surface, so build as many as the hull needs."
+		""
+		"At least one side of the &6Ballast Vent&r must touch the sea. Connect it to the tanks with pipes and a Mechanical Pump. A pump that draws water from the vent makes the submarine dive, a reversed one makes it rise."
+	]
+	quest.3E85606BDC6A7D2B.title: "Ballast Tanks"
 	quest.3EA4E94BAECA87C6.quest_desc: [
 		"In this pack you assemble the infuser from cobblestone, a Blood Infusion Core and a &6Precision Mechanism&r at the top of the recipe."
 		""
@@ -3346,6 +4020,13 @@
 		"Take a shield, food and blocks to quickly wall off the passage. Do not sleep in the Nether: beds explode here."
 	]
 	quest.3EB2523BC2404AAD.title: "Nether Portal"
+	quest.3ECA888BA0D40D3A.quest_desc: [
+		"Six walls, both modules and a &6steel block&r in the middle. It is the only size without a mechanism in its recipe: good for a test, a stash or a single machine."
+		""
+		"A broken machine does not lose its room. The block you pick up remembers its inside, so you can move it with everything in it."
+	]
+	quest.3ECA888BA0D40D3A.quest_subtitle: "A 3x3x3 room"
+	quest.3ECA888BA0D40D3A.title: "Tiny Machine"
 	quest.3ECAD5BAEBEE8DDA.quest_desc: [
 		"Fluxite is a crystal full of energy. The easiest way to make it is from an &6Amethyst Shard&r charged in a Powah energizing orb or in an AE2 charger."
 		""
@@ -3358,18 +4039,36 @@
 		"The &6Water Wheel&r (treated wood segments and a steel ingot) does the same in flowing water. An improved windmill with cloth sails gives even more power."
 	]
 	quest.3F0A78633F60179B.title: "Windmill and Water Wheel"
+	quest.3F2ECD223A910F77.quest_desc: [
+		"Start with one beam and six sails. That is only 120 FE per tick, but from now on the sphere is yours."
+		""
+		"In the ejector window you will see the number of beams and sails, the power of the whole sphere and the progress. Tick the quest off after the first successful shot."
+	]
+	quest.3F2ECD223A910F77.title: "First Sails in Orbit"
+	quest.3F341EA539C07C76.quest_desc: [
+		"The ordinary &6Saddle Pet&r lets you ride any mob. Surrounded with diamonds and a &6Logic Mechanism&r it lifts the mob into the air together with you."
+		""
+		"&8Age V: in this pack the recipe needs the &6Logic Mechanism&8."
+	]
+	quest.3F341EA539C07C76.title: "Flying Saddle"
 	quest.3F642850EBA852EE.quest_desc: [
 		"YUNG's Better Jungle Temples turns the small temple into a multi-level structure with traps, puzzles and hidden passages."
 		""
 		"Watch out for pressure plates, dispensers with arrows and trapdoors. The best treasures lie deep inside."
 	]
 	quest.3F642850EBA852EE.title: "Jungle Temple"
+	quest.3F790469152746E6.quest_desc: [
+		"Two Lifestealer Bones and a &6Bone Heart&r (five bones around a Fused Bone) make an item called Dark Atrium."
+		""
+		"When used, it surrounds you for &6an hour&r with a dark ward that can save your life."
+	]
+	quest.3F790469152746E6.title: "Heart of Darkness"
 	quest.3F7BFB9A21AA5180.quest_desc: [
 		"The hand crank is power from your own hands: you turn it by holding the right mouse button. It is enough to check whether a machine works at all."
 	]
 	quest.3F7BFB9A21AA5180.title: "Hand Crank"
 	quest.3F8DD9EEE696C57E.quest_desc: [
-		"Combine the etched board at a table with two &6Capacitors&r and two &6Transistors&r. You make both in the pressure chamber from nuggets, plastic and slime or redstone."
+		"Combine the etched board at a table with two &6Capacitors&r and a &6Transistor&r. In this pack you also need a Mekanism &6Basic Control Circuit&r. You make capacitors and transistors in the pressure chamber from nuggets, plastic and slime or redstone."
 		""
 		"Boards are the heart of the assembly line, drones, the programmer and the Pneumatic Dynamo. You smelt failed boards back into empty ones."
 	]
@@ -3402,6 +4101,12 @@
 		"Energy cubes, tanks and cables also have an elite tier. You make them from reinforced alloys and the item of the previous tier."
 	]
 	quest.3FB8F1EA2B1E973E.title: "Elite Tier Installer"
+	quest.3FBE4580986509A1.quest_desc: [
+		"The chip is made by sequenced assembly on a golden sheet, and the line sometimes returns scrap, so make a few spare ones."
+		""
+		"With it you build a &6Sequenced Pulse Generator&r: you compose a timed list of redstone signals in it, and it plays the list after every impulse. It replaces a whole wall of repeaters."
+	]
+	quest.3FBE4580986509A1.title: "Control Chip"
 	quest.3FCC6379D3CD78EB.quest_desc: [
 		"A meter inserted into a cable shows how much power flows through it. It helps find the bottleneck in the network."
 	]
@@ -3489,12 +4194,31 @@
 		"Ferricore is the basis of Just Dire Things machines and tools. The same goo will also turn a coal block into raw coal, a better fuel."
 	]
 	quest.40CB9BABDC90A958.title: "Ferricore"
+	quest.4116FCA7A026F847.quest_desc: [
+		"Place &6Windchests&r with the red arrow toward the &6Windchest Controller&r, point a fan at it and switch it on with redstone. Pipes placed on the windchests play when they get a signal of their own."
+		""
+		"You lower the pitch by clicking a pipe with another one of its kind, and change the octave with a wrench. Rolls from the &6Roll Authoring Table&r and a &6Tracker Bar&r can even play a whole MIDI file."
+	]
+	quest.4116FCA7A026F847.quest_subtitle: "Create: Sound of Steam"
+	quest.4116FCA7A026F847.title: "Pipe Organ"
 	quest.41844F48098C3F1F.quest_desc: [
 		"The &6Jet Suit&r is the best Ad Astra outfit: it protects like the Netherite Space Suit, and on top of that lets you fly."
 		""
 		"The chestplate is made from a Netherite Space Suit, a calorite engine and tanks, and Etrionic Capacitors. You make the other parts from calorite and the Netherite Space Suit."
 	]
 	quest.41844F48098C3F1F.title: "Jet Suit"
+	quest.4189B7677D8BF1EA.quest_desc: [
+		"A base card, elytra, feathers, Quantum Alloy Plates and a pinch of TNT. Installed in a &6Quantum Chestplate&r it gives creative-style flight, with a speed you set with a slider."
+	]
+	quest.4189B7677D8BF1EA.quest_subtitle: "Advanced AE quantum armor"
+	quest.4189B7677D8BF1EA.title: "Flight Card"
+	quest.418B24015FB9B4D3.quest_desc: [
+		"The same recipe, but with an &6Industrial Mechanism&r in the middle. A room like this already fits a small line: a furnace, a crusher, a chest and some cables."
+		""
+		"You can dye a placed machine to tell one hall from another."
+	]
+	quest.418B24015FB9B4D3.quest_subtitle: "A 5x5x5 room"
+	quest.418B24015FB9B4D3.title: "Small Machine"
 	quest.41B4718883DBF03F.quest_desc: [
 		"A mixer above a basin combines ingredients: it makes andesite alloy from andesite and iron nuggets much cheaper than the table does."
 		""
@@ -3508,6 +4232,12 @@
 	]
 	quest.41B4C5F5B489A324.quest_subtitle: "The road to the End"
 	quest.41B4C5F5B489A324.title: "Eyes of Ender"
+	quest.41BFB5EB5BF5EFB8.quest_desc: [
+		"Raise your &6shield&r when a shark attacks and it will leave a tooth in it. Killing a shark only gives steaks."
+		""
+		"Three teeth and two prismarine rods make a &6trident&r, without hunting drowned."
+	]
+	quest.41BFB5EB5BF5EFB8.title: "Shark Tooth"
 	quest.41C703C3CA48413B.quest_desc: [
 		"The MeowSMP world is full of structures from many mods: temples, dungeons, underground villages, ships and ancient cities. Treasure waits inside, but so do traps and strong monsters."
 		""
@@ -3523,6 +4253,18 @@
 		"The more sails, the more power. A windmill works anywhere, even far from water."
 	]
 	quest.41D0E497D05FBC9A.title: "Windmill"
+	quest.41D65EE0A58A96BF.quest_desc: [
+		"The &6Atom Enlarging Module&r is six stone buttons, an Eye of Ender, a piston and a light weighted pressure plate (the gold one). You make the &6Atom Shrinking Module&r the same way, but with a sticky piston."
+		""
+		"One of each goes into every compact machine and into the shrinking device, so make two of each right away."
+	]
+	quest.41D65EE0A58A96BF.title: "Atom Modules"
+	quest.41FCAD2CBB36AFBB.quest_desc: [
+		"The &cMissionary&r is a mage with his own guard. He always leaves one of five charms: strength, resistance, stealth, endurance or fury, along with three spirits and a handful of dark metal."
+		""
+		"A charm uses up an &6Ethereal Spirit&r and lasts almost two minutes. The Charm of Strength gives Strength III, and the Charm of Endurance gives Speed III."
+	]
+	quest.41FCAD2CBB36AFBB.title: "The Missionary and His Charms"
 	quest.423B4F96AD8670D2.quest_desc: [
 		"This chapter collects the utility mods. &6RFTools&r gives you automatic crafting, a chest finder, a builder and teleports. &6Integrated Dynamics&r is logic networks that control your base."
 		""
@@ -3538,6 +4280,12 @@
 		"Look into them on the way. They often have a chest with food, ores or an enchanted book."
 	]
 	quest.4253D04A1B2AFFC5.title: "Small Discoveries"
+	quest.425F3252C7C88128.quest_desc: [
+		"A frame, a Crafting Terminal, two Logic Processors, two glass cables and a Sky Stone Tank. The face with the screen does not connect to the network, so attach the cable from another side."
+		""
+		"The Assembler takes whole stacks of ingredients and some fluid. It makes the extended devices, processors four at a time, and in this pack also &6eight Industrial Mechanisms&r in one batch."
+	]
+	quest.425F3252C7C88128.title: "Crystal Assembler"
 	quest.42AC4F529742C999.quest_desc: [
 		"Copper, an iron pickaxe and axe, a smithing table, a lava bucket and gem dust. The table breaks down items with affixes into &6rarity materials&r, and gems into dust."
 		""
@@ -3587,7 +4335,7 @@
 	quest.42E9E4B3694790B0.quest_desc: [
 		"The reactor is the biggest Powah generator: 36 reactor blocks of the same tier assembled into a 3x3 structure and four blocks up. The fuel is &6uraninite&r from the ore you will find underground."
 		""
-		"The reactor heats up, so it needs a coolant, for example water or dry ice. One craft gives four blocks, and each requires a dielectric casing."
+		"The reactor heats up, so it needs a coolant, for example water or dry ice. One craft gives four blocks and uses an &6Industrial Mechanism&r, so a whole starter reactor takes nine of them. The Niotic tier also needs &6Logic Mechanisms&r."
 	]
 	quest.42E9E4B3694790B0.title: "Powah Reactor"
 	quest.432431D9AB387C6B.quest_desc: [
@@ -3668,6 +4416,14 @@
 	]
 	quest.43DE152BE7175940.quest_subtitle: "Altar tier 1"
 	quest.43DE152BE7175940.title: "Blank Runes"
+	quest.43F9F1E156D6B60A.quest_desc: [
+		"The deep kills. Lower than &c120 meters&r below the surface the pressure hurts, and at &c180&r it crushes you at once. No other armor or enchantment protects you from it."
+		""
+		"The exception is the full &6Copper Diving Suit&r: the helmet and boots from Create, the chestplate and leggings from Create Deep Seas. Together they hold out to &6280 meters&r."
+		""
+		"The chestplate takes the place on your back, so the helmet breathes from the &6Copper Backtanks&r you carry in your inventory. When one runs out, it moves on to the next by itself."
+	]
+	quest.43F9F1E156D6B60A.title: "Copper Diving Suit"
 	quest.44015F100666BBF2.quest_desc: [
 		"The hopper collects items and experience from the area, and turns the experience into a fluid. Pour it into a Singularity Tank."
 		""
@@ -3697,6 +4453,15 @@
 	]
 	quest.4467C9179041B21D.quest_subtitle: "Ancient Knights of the Nether"
 	quest.4467C9179041B21D.title: "Cinder Essence"
+	quest.447E9BA41B87EFA9.quest_desc: [
+		"From this age on you need mechanisms by the dozen, and assembling them one by one stops making sense. That is why in this pack almost every mechanism has a &6second, bulk recipe&r in a better machine."
+		""
+		"The ordinary recipes still work. The bulk ones give more pieces at once and are easy to automate: you insert the ingredients and collect a batch."
+		""
+		"You will find them all in JEI: click a mechanism and go through the machine tabs."
+	]
+	quest.447E9BA41B87EFA9.quest_subtitle: "Recipes found only in this pack"
+	quest.447E9BA41B87EFA9.title: "Cheaper in Bulk"
 	quest.44B2978E2188007D.quest_desc: [
 		"Adds a crafting table to the backpack: a 3 by 3 grid that you can use anywhere, even in a deep mine."
 	]
@@ -3713,6 +4478,8 @@
 		"The &6Iron Farm&r is a villager in a block that summons golems: the block collects iron from them by itself. A few are enough to never run out of iron."
 		""
 		"The &6Auto Trader&r (with netherite in the recipe) trades by itself: you insert goods with a pipe and collect the payment."
+		""
+		"&8Age IV: in this pack the recipe needs the &6Industrial Mechanism&8."
 	]
 	quest.4526E143157F1F2D.title: "Iron Farm"
 	quest.4533F86D4DD4EC95.quest_desc: [
@@ -3734,6 +4501,12 @@
 	]
 	quest.45437A1753A85AB4.quest_subtitle: "The brain of the RS network"
 	quest.45437A1753A85AB4.title: "Controller"
+	quest.45B67F997EC4C59F.quest_desc: [
+		"Four ingots and two handles. A kill sends you into a &crampage&r, and every next one within a short time makes it stronger, up to five times."
+		""
+		"It works best where there are many monsters standing close together."
+	]
+	quest.45B67F997EC4C59F.title: "Great Reaper Axe"
 	quest.45BB5D3EBF82A9E4.quest_desc: [
 		"Two crushing wheels turning toward each other make a faster and more efficient mill. Drop items in from above, and the result falls underneath."
 		""
@@ -3769,6 +4542,12 @@
 	]
 	quest.46392364536121A4.quest_subtitle: "Age I gate"
 	quest.46392364536121A4.title: "Kinetic Mechanism"
+	quest.4643AE8B330438D1.quest_desc: [
+		"Almost every weapon of this mod starts with a handle: a Dark Rod, a Dark Metal Nugget and a bone."
+		""
+		"The rod is dropped by the &cDark Vortex&r. Sometimes it also lies in chests in Dark Towers."
+	]
+	quest.4643AE8B330438D1.title: "Bone Handle"
 	quest.464E0A7B0E929900.quest_desc: [
 		"Essences are Source Gems imbued in the chamber with items on pedestals next to it. &6Fire Essence&r: flint and steel, a torch and gunpowder. &6Manipulation Essence&r: a stone button, redstone and a clock."
 		""
@@ -3781,12 +4560,33 @@
 		"By day it gives steam without fuel. A few such boilers will replace adding coal."
 	]
 	quest.465B1B78344BC59A.title: "Solar Boiler"
+	quest.465D23EBAAF3C364.quest_desc: [
+		"&6Compact Machines&r packs a whole room into a single block. You place the machine in your base, step inside and have space there for a production line, a farm or storage."
+		""
+		"Start with walls: eight blocks of polished deepslate give eight walls. Most machines need six, so make a bigger stock."
+	]
+	quest.465D23EBAAF3C364.quest_subtitle: "A room in a single block"
+	quest.465D23EBAAF3C364.title: "Machine Walls"
+	quest.468C49D78C801357.quest_desc: [
+		"The &6Nether Portal Pet&r takes you to the Nether and back, and the &6End Portal Pet&r does the same with the End. Portals, strongholds and obsidian are no longer needed."
+		""
+		"The first eats Obsidian Nuggets, the second Ender Nuggets."
+		""
+		"&8Magic: in this pack the recipe needs the &6Arcane Mechanism&8."
+	]
+	quest.468C49D78C801357.title: "Portals in Your Pocket"
 	quest.46A42056C0D0C42E.quest_desc: [
 		"The same for fluids: two tanks with the same colors share their contents. They also require an Arcane Mechanism."
 		""
 		"It comes in handy for sending lava, water or fuel from a distant base."
 	]
 	quest.46A42056C0D0C42E.title: "Ender Tank"
+	quest.46EDDA36AF903832.quest_desc: [
+		"Five different sweets, a stick and a Transmuting Elixir. You can eat it forever, and sometimes it adds a random set of effects."
+		""
+		"Sweets lie in clown caravans. Around Halloween monsters drop them as well."
+	]
+	quest.46EDDA36AF903832.title: "Eternal Candy"
 	quest.46FDDE0B47930A09.quest_desc: [
 		"A Thermal Evaporation Plant turns water into brine, and brine poured into a second plant becomes &6lithium&r. A Chemical Crystallizer turns gaseous lithium into &6Lithium Dust&r."
 		""
@@ -3794,6 +4594,12 @@
 	]
 	quest.46FDDE0B47930A09.quest_subtitle: "The basis of fusion"
 	quest.46FDDE0B47930A09.title: "Lithium"
+	quest.47036038C69D84FF.quest_desc: [
+		"A block of iron and seven ingots. Held in either hand it drags you straight to the bottom, so you do not waste air on swimming down."
+		""
+		"To go back up, just switch to another item."
+	]
+	quest.47036038C69D84FF.title: "Ballast"
 	quest.471BAC93E3EEEA26.quest_desc: [
 		"The chamber simulates a fight with the mob stored in the model and keeps training it along the way. It uses power and one &6Prediction Matrix&r per cycle, and gives predictions of that mob and sometimes generalized predictions."
 		""
@@ -3856,6 +4662,13 @@
 		"An importer and an exporter set to fluid mode move fluids from and to tanks."
 	]
 	quest.480D5527A2908F48.title: "Fluids in the Network"
+	quest.4812FECE7A29CCE0.quest_desc: [
+		"This add-on calculates electricity like physics does: there are volts, amps and resistance. A circuit must be closed, so run two wires: from the plus of the accumulator to the bulb and back to the minus."
+		""
+		"You run wires with a spool between &6Connectors&r. Bulbs keep monsters from spawning even when they are off. Ponder scenes will show you the rest: hold &eW&r on an item."
+	]
+	quest.4812FECE7A29CCE0.quest_subtitle: "Create Electro Energetics, Age III"
+	quest.4812FECE7A29CCE0.title: "A Real Circuit"
 	quest.481CC55EF745E1AC.quest_desc: [
 		"Immersive Engineering is industry on a grand scale: machines built from many blocks, wires on poles and power from wind, water and fuel. Start with the &6Engineer's Hammer&r (iron, a stick and string) and the &6Engineer's Manual&r (a book and a lever)."
 		""
@@ -3982,6 +4795,12 @@
 		"The oven needs no fuel: it bakes &6coal into coke&r and collects &6creosote oil&r on the side. You can pour the creosote into a bucket in the oven's window or pump it out with a pipe."
 	]
 	quest.4A469D2C72882FB3.title: "Coke Oven"
+	quest.4A7A68910B1B0B57.quest_desc: [
+		"At the end of the road wait the Gravitational Modulating Unit of the &6MekaSuit&r (antimatter), the Ad Astra &6Jet Suit&r (calorite) and the flight modules of &6Draconic Evolution&r."
+		""
+		"Each has a chapter of its own. One of them is enough: tick this quest off when you take to the air."
+	]
+	quest.4A7A68910B1B0B57.title: "The Peak of Technology"
 	quest.4A83E50B3A6EA584.quest_desc: [
 		"You find &6Ambrosium Ore&r in Holystone at every height. Mine it with any pickaxe to get &6Ambrosium Shards&r. A Skyroot Pickaxe doubles the drop."
 		""
@@ -4057,9 +4876,9 @@
 	quest.4C9FC2A62A1F055C.quest_subtitle: "Needs a Precision Mechanism"
 	quest.4C9FC2A62A1F055C.title: "Inscription Table (Iron's Spells)"
 	quest.4CEC7EEA01C47414.quest_desc: [
-		"A gold backpack is made from an iron one and eight gold ingots, and a diamond one from a gold one and eight diamonds."
+		"From the gold backpack up, every tier also costs a mechanism. The gold one is an iron backpack, seven gold ingots and a &6Precision Mechanism&r. The diamond one is a gold backpack, seven diamonds and an &6Inductive Mechanism&r."
 		""
-		"At a smithing table you can add a netherite ingot: the &6Netherite Backpack&r has the most room of all backpacks."
+		"The &6Netherite Backpack&r has the most room of all backpacks. You make it from the diamond one at an ordinary crafting table: three netherite ingots, four steel plates and an Industrial Mechanism."
 		""
 		"You can also place a backpack on the ground (Shift and right-click on a block) and open it like a chest."
 	]
@@ -4090,6 +4909,18 @@
 	]
 	quest.4D2720E1C5A614A3.quest_subtitle: "Your first spell book, 5 slots"
 	quest.4D2720E1C5A614A3.title: "Flimsy Journal"
+	quest.4D3655576054DC91.quest_desc: [
+		"The Advanced AE &6Reaction Chamber&r makes eight Logic Mechanisms from six Industrial ones, six Calculation Processors and six Advanced Control Circuits."
+		""
+		"Instead of water it needs a bucket of &6Quantum Infusion&r. The &6Quantum Network&r chapter explains how to make it."
+	]
+	quest.4D3655576054DC91.title: "Logic Mechanisms from the Reaction Chamber"
+	quest.4D69620609EE96F3.quest_desc: [
+		"The Sonar draws the sea floor, rocks, other ships and mines around the submarine, even where you cannot see a thing. Its recipe has amethyst and a &6Precision Mechanism&r."
+		""
+		"On a submarine with an Onboard Computer it adds a map and an &6autopilot&r: the submarine stays 4 meters above the bottom, avoids slopes ahead of time and never goes deeper than the hull can take."
+	]
+	quest.4D69620609EE96F3.title: "Sonar"
 	quest.4DA1AF9240254D70.quest_desc: [
 		"The SAG Mill grinds ores and stones, often adding something extra. Build it from a Void Chassis, a piston, flint, gears, iron and obsidian, then insert a capacitor."
 		""
@@ -4370,12 +5201,24 @@
 	]
 	quest.5275B46659C27F34.quest_subtitle: "Applied Energistics 2"
 	quest.5275B46659C27F34.title: "ME Quantum Ring"
+	quest.527A0D3A900670E1.quest_desc: [
+		"Every mod makes its own plastic. A Create &6Mechanical Press&r turns Industrial Foregoing plastic or a PneumaticCraft sheet into an Oritech &6Plastic Sheet&r, one for one."
+		""
+		"This sheet fits Oritech, almost every Industrial Foregoing and PneumaticCraft recipe, and even Immersive Engineering. Only capacitors, transistors, empty PCBs and the Jackhammer want PneumaticCraft's own sheet."
+	]
+	quest.527A0D3A900670E1.title: "One Plastic for Many Mods"
 	quest.529202861ABF2803.quest_desc: [
 		"Ars Ocultas combines Ars Nouveau with Occultism. You trap an Occultism spirit in a &6Containment Jar&r (Archwood slabs and glass): it keeps working but does not weaken over time. A crusher in a jar collects ores from the area by itself."
 		""
 		"The add-on also gives a second route to the Spirit Attuned Gem (a Source Gem with essences in the Enchanting Apparatus) and the &6Sacrificial Altar&r made from the Occultism golden bowl."
 	]
 	quest.529202861ABF2803.title: "Ars Ocultas"
+	quest.529785CB712CBA58.quest_desc: [
+		"A Blast Furnace, a Propeller and a lever. Place the Boat Engine at the stern so that its propeller is in the water, then sneak and click it to add &6fuel&r. It burns the same things as a furnace."
+		""
+		"A plain click seats you at the tiller. Hold the right mouse button and move the mouse to set the speed limit from 0 to 15. Sneak to get up."
+	]
+	quest.529785CB712CBA58.title: "Outboard Motor"
 	quest.52A5DBE16FA28CC6.quest_desc: [
 		"An Electric Fence (steel, infused alloy and iron bars) powered with electricity deters anything that tries to get through it."
 		""
@@ -4412,6 +5255,12 @@
 		"Marid Essence opens the highest pentacles, in which you bind the Marid: the master miner, the iesnium anvil and the fourth-tier storage stabilizer."
 	]
 	quest.52E41868F5954E9B.title: "Marid"
+	quest.52EAEAEF019E3ED7.quest_desc: [
+		"The Ominous Hook takes one claw from each of nine kinds of crabs. &6Crab Pots&r are the fastest source, and you can find the rest on beaches and in trenches."
+		""
+		"You put the hooks of this mod on Starcatcher's Rod like any others: in the tackle box."
+	]
+	quest.52EAEAEF019E3ED7.title: "Nine Claws"
 	quest.531ADECC6816CD60.quest_desc: [
 		"Enchanting in this pack goes much deeper than in vanilla Minecraft. &6Apothic Enchanting&r lets you go past level 30, and some enchantments appear only higher up."
 		""
@@ -4421,10 +5270,25 @@
 	]
 	quest.531ADECC6816CD60.quest_subtitle: "Apothic Enchanting and Easy Magic"
 	quest.531ADECC6816CD60.title: "Enchanting Table"
+	quest.5345E6E300911EE0.quest_desc: [
+		"Eight glass panes and it is done. Pour in a fish from a bucket, cover the bottom with sand or another block, and add decorations: corals, kelp, a boat or even a sunken chest."
+		""
+		"Hold Shift and use an empty hand to take out a decoration you do not like."
+	]
+	quest.5345E6E300911EE0.title: "Aquarium"
 	quest.536F825C264565BC.quest_desc: [
-		"A redstone block covered with iron nuggets becomes a magnet. Magnets surround generator coils, and one goes into every inductive mechanism."
+		"A redstone block covered with iron nuggets becomes a magnet. Magnets surround generator coils, and one goes into every inductive mechanism. Once you have a Mekanism &6Metallurgic Infuser&r, it makes two magnets from one iron plate and redstone."
 	]
 	quest.536F825C264565BC.title: "Redstone Magnet"
+	quest.5371C22E3B58E952.quest_desc: [
+		"After dark the Overworld is no longer just zombies and skeletons. You will meet knights hiding behind doors, hounds hunting in packs, ghosts, giant spiders and skeleton summoners."
+		""
+		"Only the deep dark and mushroom fields are free of them. Everywhere else, light up your base and sleep in a bed."
+		""
+		"They are still worth fighting: these monsters carry &6dark metal&r, and it makes weapons better than diamond."
+	]
+	quest.5371C22E3B58E952.quest_subtitle: "Born in Chaos"
+	quest.5371C22E3B58E952.title: "Nights Get Worse"
 	quest.537DD3B6A7252278.quest_desc: [
 		"The Djinni is a stronger spirit, able to permanently infuse items. Make the &6Book of Binding: Djinni&r (like the foliot's book, but with purple dye) and bind it with the Dictionary of Spirits."
 		""
@@ -4496,6 +5360,12 @@
 	]
 	quest.5419EBB781FC3CE4.quest_subtitle: "The heart of the kitchen"
 	quest.5419EBB781FC3CE4.title: "Stove"
+	quest.541BF7000C61F19B.quest_desc: [
+		"Armored monsters drop them: the Door Knight, the Fallen Chaos Knight, the Skeleton Thrasher and the Zombie Bruiser. Some also lie in chests in the towers and farms of this mod."
+		""
+		"Nine pieces make one pile."
+	]
+	quest.541BF7000C61F19B.title: "Pieces of Dark Metal"
 	quest.5440CA0C20430E36.quest_desc: [
 		"Three Copper Dusts and a Tin Dust give Bronze Dust, which you smelt in a furnace. You make dusts from ingots with the Forge Hammer."
 		""
@@ -4595,6 +5465,12 @@
 		"You build it from four Atomic Alloys, two Ultimate Control Circuits, two Antimatter Pellets and a Steel Casing. You feed it antimatter as a gas."
 	]
 	quest.55256478600DE8D8.title: "Antiprotonic Nucleosynthesizer"
+	quest.5528242485A0C565.quest_desc: [
+		"You have a hull, ballast, a drive, oxygen and eyes. Take the submarine down to the ocean floor, stop above the sand and go for a walk through the airlock."
+		""
+		"On the way you will pass reefs, trenches and everything the chapter &6The Depths&r talks about. Take a wrench for the cracks and spare air for the way back."
+	]
+	quest.5528242485A0C565.title: "To the Bottom"
 	quest.5544FD1932609C11.quest_desc: [
 		"The hand is a part of the deployer. Make it from brass sheets and andesite alloy."
 	]
@@ -4690,12 +5566,26 @@
 		"Put an ingredient on the board and click it with a knife. One piece of meat gives you two slices, and cabbage gives leaves for sandwiches."
 	]
 	quest.55D793D0223EA79E.title: "Cutting Board"
+	quest.560F39F646A194DE.quest_desc: [
+		"The Amethyst Hook (amethyst and a diamond) can take the heat, so you can cast your line straight into &6lava&r. In the Nether and deep underground there are fish you will never meet in water."
+		""
+		"&6Cerberay&r, the legend of the Nether, lives there too."
+	]
+	quest.560F39F646A194DE.title: "Lava Fishing"
 	quest.561D33F1C9729032.quest_desc: [
 		"The &6Energy Laser Relay&r sends power by beam to another relay, without cables. You make the connection with the &6Laser Wrench&r: click one relay with it, then the other."
 		""
 		"Relays join into a network, so a single generator can power machines across the whole base."
 	]
 	quest.561D33F1C9729032.title: "Laser Relays"
+	quest.5622B2F043031EDC.quest_desc: [
+		"The &6Black Hole Pet&r attracts items from the area and slows time down for monsters. The &6Sun Pet&r does not let them spawn at all, and sends those already there into a fiery orbit."
+		""
+		"You can combine four legendary pets on a crafting table into a &6Meta Pet&r. Click it and it turns into a random other one."
+		""
+		"&8Age V: in this pack the recipe needs the &6Logic Mechanism&8."
+	]
+	quest.5622B2F043031EDC.title: "Black Hole and Sun"
 	quest.5639A376974E8CE2.quest_desc: [
 		"Place the wheel so that &6flowing&r water washes around it on one side. Still water does nothing."
 		""
@@ -4716,6 +5606,13 @@
 		"When you reach the End, you will mix &6Levitite Blend&r from End Stone Powder, zinc nuggets and water. It makes Levitite, a material that lifts the structure by itself."
 	]
 	quest.564FBAE47ADA1D57.title: "Hot Air Balloon"
+	quest.5661BD0DFBC0BC3F.quest_desc: [
+		"The biggest technical room needs a &6Fusion Mechanism&r. Thirteen blocks in every direction is almost 2200 blocks of space closed in one."
+		""
+		"You can even place a machine inside another machine. Just remember which one has the way out."
+	]
+	quest.5661BD0DFBC0BC3F.quest_subtitle: "A 13x13x13 room"
+	quest.5661BD0DFBC0BC3F.title: "Colossal Machine"
 	quest.568DAD5299F404C5.quest_desc: [
 		"Hostile Neural Networks farms monsters inside a computer. A data model carried in the &6Deep Learner&r learns while you fight the given mob."
 		""
@@ -4754,6 +5651,12 @@
 		"This bowl replaces the golden one and performs every ritual &6four times faster&r."
 	]
 	quest.5777D12E05FCB891.title: "Iesnium Ritual Bowl"
+	quest.57D421B086B8DF35.quest_desc: [
+		"Bone meal and a golden apple make four. Bone meal and one legendary fish make as many as sixteen."
+		""
+		"It cuts the waiting time by about half and attracts the rarest things. It also helps with golden fish."
+	]
+	quest.57D421B086B8DF35.title: "Legendary Bait"
 	quest.57DB9A605FBBD32D.quest_desc: [
 		"An ordinary bookshelf gives some &aEterna&r. Fifteen bookshelves are enough for level 30 enchantments, as in the vanilla game."
 		""
@@ -4769,6 +5672,13 @@
 	]
 	quest.5811E5F8C6C62971.quest_subtitle: "More room for expeditions"
 	quest.5811E5F8C6C62971.title: "Iron Backpack"
+	quest.582720F6461BF423.quest_desc: [
+		"A knife and a cutting board turn a fish into a fillet. Cook the fillet with rice in a pot to get &6nigiri&r, or add kelp for hosomaki, temaki and uramaki."
+		""
+		"The rarer the fish, the better the dish. Try &6taiyaki&r too: dough, fish and something sweet."
+	]
+	quest.582720F6461BF423.quest_subtitle: "Starcatcher's Delight"
+	quest.582720F6461BF423.title: "Sushi"
 	quest.58CF2D8F815C54B3.quest_desc: [
 		"&eJ&r opens the JourneyMap map with waypoints. &eM&r opens the FTB Chunks map, where you claim chunks."
 		""
@@ -4801,6 +5711,13 @@
 		"The Ultimate Laser Turret requires Atomic Alloy and ultimate circuits. It is the strongest Mekanism defense, worth placing next to your most important machines."
 	]
 	quest.594C791BD611C7E4.title: "Ultimate Turret"
+	quest.595CB7E7413A4F99.quest_desc: [
+		"This machine has an &5Arcane Mechanism&r in the middle, and its room has a grass floor: 21x21 blocks of ground and 11 blocks of height."
+		""
+		"It is a place for crops, an orchard or a pen, far from the neighbors. Add water, light and a Harvester Pylon, and the harvest will take care of itself."
+	]
+	quest.595CB7E7413A4F99.quest_subtitle: "A 21x11x21 room with grass"
+	quest.595CB7E7413A4F99.title: "Farming Machine"
 	quest.598986031F43A483.quest_desc: [
 		"Add a second ring of &616 runes&r, one block lower than the first. On top of the four pillars to the north, south, east and west, place &6Blood Stained Glass&r. The preview in the book shows the exact shape."
 		""
@@ -4842,6 +5759,8 @@
 		"The Torchmaster Mega Torch stops hostile mobs from spawning in a large radius around it. Place it in your base and near a village."
 		""
 		"The Dread Lamp does the same to animals. This way mobs spawn only where you want them: on your farm."
+		""
+		"&8Age II: in this pack the recipe needs the &6Precision Mechanism&8."
 	]
 	quest.5AB9959494A75896.title: "Mega Torch"
 	quest.5B0D0A02F1B11440.quest_desc: [
@@ -4862,6 +5781,12 @@
 		"You assemble the broom from three parts: a rod, a brush and a cap. Parts of different materials (copper, silver, ice, emeralds, wool) change its speed and maneuverability."
 	]
 	quest.5B3D79336B08C136.title: "Broom"
+	quest.5B69C67168CF815E.quest_desc: [
+		"Every night one star shines brighter than the others: that is the Fish of the Day. It bites five times more often and sells for &6ten times the price&r."
+		""
+		"You make the calendar from paper and any fish. It shows what to hunt for today."
+	]
+	quest.5B69C67168CF815E.title: "Fish of the Day"
 	quest.5B89FC07FFEDFC86.quest_desc: [
 		"The &6Gold Dungeon&r hides inside a separate, huge island. It is the rarest dungeon in the Aether, and you cannot break its Hellfire Stone walls while the Sun Spirit lives. Bring your best armor and plenty of food."
 		""
@@ -4891,6 +5816,12 @@
 		"A comparator next to a jar shows how full it is. You can break a jar and move it with its contents."
 	]
 	quest.5BE0480C38646BDD.title: "Source Jar"
+	quest.5BE74D3E17CD58A2.quest_desc: [
+		"Until now Neptunium from Aquaculture only turned up in fishing treasure. In this pack you can melt it as well: a netherite scrap, four &6Black Pearls&r and two prismarine crystals in a &6heated Mechanical Mixer&r from Create."
+		""
+		"Neptunium makes tools, weapons and armor built for life under water."
+	]
+	quest.5BE74D3E17CD58A2.title: "Neptunium from Pearls"
 	quest.5C111C6DD30A7693.quest_desc: [
 		"&6Functional Storage&r adds drawers: each holds a huge number of one item and shows it on the front. You click to insert, and left-click to take out."
 		""
@@ -4903,6 +5834,12 @@
 		"The unbound Afrit is hostile. Defeat it and it will leave an &6Afrit Essence&r. You make red chalk from it, for binding afrits."
 	]
 	quest.5C2C1622257F9907.title: "Afrit"
+	quest.5C3B4C39C25DF474.quest_desc: [
+		"An &6Inventory Access Port&r extends a chest or a machine by one block: you can attach a funnel, a pipe or an arm where there is usually no room."
+		""
+		"An &6Inventory Bridge&r stands between two storages and joins them into one. Filters on both sides decide what goes where."
+	]
+	quest.5C3B4C39C25DF474.title: "Ports and Bridges"
 	quest.5C5CB98FE059C769.quest_desc: [
 		"Three chains, four leather and two pieces of paper. The Ironbound Tome has &66 slots&r for spells and is almost as cheap as the journal."
 		""
@@ -4910,6 +5847,14 @@
 	]
 	quest.5C5CB98FE059C769.quest_subtitle: "6 slots"
 	quest.5C5CB98FE059C769.title: "Ironbound Tome"
+	quest.5CDCC2EA011B1BF9.quest_desc: [
+		"Every legend has its place. &6Joel&r swims in the ocean, &6Vesani&r in the cherry grove, &6Aurora&r at night among the ice spikes, and &6Ward&r only in an ancient city."
+		""
+		"&6Cloudfin&r bites above height 200, right in the clouds, and &6Voidbiter&r in the dark void of the End. Take a Cloudy Bobber for both."
+		""
+		"Before you start, pick a hook and a bobber for whatever troubles you: fish that escape, spots that move or spots that vanish."
+	]
+	quest.5CDCC2EA011B1BF9.title: "A Legend on the Hook"
 	quest.5D652177011EF5BC.quest_desc: [
 		"Put a filled Hohlraum into the controller, and in the reactor GUI set the fuel injection rate. Charge a Laser Amplifier with a huge amount of energy and fire it at the Laser Focus Matrix."
 		""
@@ -4925,7 +5870,7 @@
 	]
 	quest.5D660B3D7C8A322F.title: "Framed Blocks"
 	quest.5D816F3FA8399422.quest_desc: [
-		"Force fields run on &6fortron&r. The &6Coercion Deriver&r turns power into it, and the &6Fortron Capacitor&r stores it and wirelessly distributes it to machines in range."
+		"Force fields run on &6fortron&r. The &6Coercion Deriver&r turns power into it, and the &6Fortron Capacitor&r stores it and wirelessly distributes it to machines in range. In this pack the deriver needs a Logic Mechanism."
 		""
 		"Machines must broadcast on the same frequency. A &6Frequency Card&r (sneak-clicking randomizes a new one) will carry it from one machine to another."
 	]
@@ -4964,10 +5909,18 @@
 		"At the table you can also write a spell onto parchment: put it on the tabletop, set the spell in the book and click the table with the book while holding Shift."
 	]
 	quest.5DD2B91931631204.title: "Scribe's Table"
+	quest.5E25407BBBA5749F.quest_desc: [
+		"A &6Borehead Bearing&r spins a set of &6Rock Cutting Wheels&r. Unlike ordinary drills they break blocks around themselves, so a single pass makes a whole tunnel."
+		""
+		"Attach a chest to the head: the spoil goes there, and when it fills up, drilling stops. Mounted on a vehicle it turns it into a tunnel boring machine."
+	]
+	quest.5E25407BBBA5749F.title: "Borehead"
 	quest.5E3774C9B5FB6207.quest_desc: [
-		"A compact machine is a whole room enclosed in a single block. You make the walls from polished slate, and machines of different sizes by the recipes in JEI."
+		"A compact machine is a whole room enclosed in a single block. You make the walls from polished deepslate, and all the sizes, from 3x3x3 to 13x13x13, are described in a chapter of their own, &6Compact Machines&r."
 		""
 		"You enter with a &6Personal Shrinking Device&r. A whole production line will fit inside."
+		""
+		"&8Age IV: in this pack the recipe needs the &6Industrial Mechanism&8."
 	]
 	quest.5E3774C9B5FB6207.title: "Compact Machines"
 	quest.5E385C7FDAA80BF2.quest_desc: [
@@ -4982,8 +5935,16 @@
 		"It digs nonstop until the deposit runs out, and throws the yield onto a belt. It is the best source of ores that do not occur in your area."
 	]
 	quest.5E4F362272D3D70D.title: "Bucket Wheel Excavator"
+	quest.5EE02C32BB27760A.quest_desc: [
+		"Instead of turning the pump around by hand, put a &6Pump Controller&r into the pipe between the vent and the tanks and give it rotation. The &6Onboard Computer&r finds it by itself, without cables or links."
+		""
+		"Click the screen and set the depth and the speed. The computer fills the ballast, brakes in time and holds the submarine in place. More controllers or faster rotation mean quicker dives."
+		""
+		"The diagnostic page checks the strength of the hull and points out every leak."
+	]
+	quest.5EE02C32BB27760A.title: "Onboard Computer"
 	quest.5EE9C887AE3FF014.quest_desc: [
-		"The Assembler combines up to four ingredients into a finished part. It makes coils and motors more cheaply (two from one mechanism), machine plating, batteries, &6Processing Units&r and Flux Gates."
+		"The Assembler combines up to four ingredients into a finished part. It makes coils and motors more cheaply (two from one mechanism), machine plating, batteries, &6Processing Units&r and Flux Gates. In this pack it also turns two Precision Mechanisms, a Redstone Magnet and a Magnetic Coil into two Inductive Mechanisms."
 		""
 		"To build it you need copper, two crafters (automatic crafting tables), an adamant ingot, two motors and a blast furnace."
 	]
@@ -4994,6 +5955,14 @@
 		"With a Fluid Addon it also processes liquids, for example it makes plastic sheets from polymer resin and water. Instead of Oritech plastic, an IE duroplast plate will do."
 	]
 	quest.5EFD5720D2BBF255.title: "Centrifuge"
+	quest.5EFE09B7C2067AD5.quest_desc: [
+		"Use &6Bone Meal&r on farmland to dig up worms. Sometimes you get a better one: the &6Almighty Worm&r pulls out a live fish, and the &6Seeking Worm&r attracts species you do not have yet. Four of the same kind combine into a better one."
+		""
+		"Separate baits attract fish from one place: cherry groves, swamps, lush caves, dripstone caves or the deep dark."
+		""
+		"You can also use an &6empty bucket&r. The fish then comes to you in a bucket, ready for an aquarium."
+	]
+	quest.5EFE09B7C2067AD5.title: "Worms and Baits"
 	quest.5F00F1A9B23D7751.quest_desc: [
 		"Sourceberry bushes grow in taigas and Archwood forests. The berries speed up mana regeneration, and dishes made from them are the best fuel for the Mycelial Sourcelink."
 		""
@@ -5015,7 +5984,7 @@
 	quest.5F3AFED03C554644.quest_desc: [
 		"You have brass, precision mechanisms and steam engines. Time to turn rotation into energy."
 		""
-		"Open the &6Age III&r group. You will find trains and airships in the &6Railways, Steam and Airships&r chapter, and magic in the &5Magic&r group."
+		"Open the &6Age III&r group. You will find trains and airships in the &6Railways, Steam and Airships&r chapter, smaller add-ons in the &6Create Add-ons&r chapter, and magic in the &5Magic&r group."
 	]
 	quest.5F3AFED03C554644.title: "Toward Power"
 	quest.5F526397EE915FEA.quest_desc: [
@@ -5045,6 +6014,12 @@
 	]
 	quest.5FCA18F534BE89C1.quest_subtitle: "The Silver Dungeon"
 	quest.5FCA18F534BE89C1.title: "Victory Medals"
+	quest.600B8437C43A6148.quest_desc: [
+		"A fuse for Create networks. When there is not enough stress, the clutch uncouples everything behind it after a moment, and the other machines keep spinning."
+		""
+		"You reset it with a wrench. Put one in front of every big line, and a single greedy crusher will no longer stop your whole base."
+	]
+	quest.600B8437C43A6148.title: "Overstress Clutch"
 	quest.60496049E089281E.quest_desc: [
 		"You make a belt from dried kelp. Click two shafts in one line with it and a conveyor appears."
 		""
@@ -5131,6 +6106,12 @@
 		"Other modules block placing and breaking blocks, clicking on chests, mob spawning, or take items away from intruders."
 	]
 	quest.62485C9ABBFEF348.title: "Interdiction Matrix"
+	quest.62574712498B53C1.quest_desc: [
+		"The Seared Spirit wanders the plains at night. Use a Transmuting Elixir on it and it turns into the &cInfernal Spirit&r."
+		""
+		"It always leaves an Infernal Evil Pumpkin. Do not place it yet: you will need it in a moment."
+	]
+	quest.62574712498B53C1.title: "Infernal Spirit"
 	quest.6284E4FB1A30E132.quest_desc: [
 		"A &6Dislocator&r is Draconium Dust, Blaze Powder and an Eye of Ender. You save a location in it, and then with one use you return there from far away. It has a limited number of uses."
 		""
@@ -5214,6 +6195,12 @@
 		"Two interfaces facing each other move items between a moving contraption and a stationary chest. The mine will unload itself."
 	]
 	quest.638EBCA681A2693C.title: "Portable Storage Interface"
+	quest.639F07103ED54402.quest_desc: [
+		"An echo shard, a legendary fish and iron. The radar shows on your screen which species bite where you are standing."
+		""
+		"With it you will quickly find the gaps in your guide instead of trying every biome blindly."
+	]
+	quest.639F07103ED54402.title: "Fish Radar"
 	quest.63D3759778669726.quest_desc: [
 		"Magic in this pack is not a separate path, but the other half of technology. You enter every school through Create: the &6Kinetic Mechanism&r opens Ars Nouveau and the bees, while the altars of Occultism, Neo Vitae and Mystical Agriculture and the EvilCraft infuser require a &6Precision Mechanism&r."
 		""
@@ -5329,6 +6316,12 @@
 		"Make an empty Blaze Burner from iron sheets and netherrack. Take it to the fortress."
 	]
 	quest.6592F4DE51E59068.title: "Empty Blaze Burner"
+	quest.659B3E08E3D09312.quest_desc: [
+		"The &6Steady Bobber&r makes green spots bigger and is the best one to start with. The &6Clear Bobber&r makes vanishing spots fade much more slowly."
+		""
+		"The &6Slimey Bobber&r bounces back a fish that has almost escaped, once per fight. The &6Cloudy Bobber&r does not fall: handy when you want to fish in the clouds or in the void of the End."
+	]
+	quest.659B3E08E3D09312.title: "Bobbers"
 	quest.65FC99FB5797F89F.quest_desc: [
 		"The Leaf-Eating Generator eats leaves from the trees around it and turns them into power. Plant a forest around it and it will run on its own."
 	]
@@ -5345,6 +6338,12 @@
 		"&cThis is the most dangerous machine in the pack.&r When the field weakens or the core overheats, the explosion destroys a huge area. Control it with flux gates and redstone, test it in a creative world and build it far from your base."
 	]
 	quest.66438B3E7031BA9A.title: "Draconic Reactor"
+	quest.66507678953ACDE1.quest_desc: [
+		"Magic has a bulk version too. Put a Precision Mechanism on the Mystical Agriculture &6Infusion Altar&r, and on the eight pedestals: a Source Gem Block, a Spirit Attuned Crystal, two Arcane Ingots, two Tabula Robur, an Imperium Essence and a Dark Power Gem."
+		""
+		"One Precision Mechanism turns into two &5Arcane&r ones. The ingredients are stronger than in the Ars Nouveau apparatus, but you need no source in jars."
+	]
+	quest.66507678953ACDE1.title: "Arcane Mechanisms on the Altar"
 	quest.66763784CA1A748D.quest_desc: [
 		"Killed monsters briefly leave a purple aura: these are &5Vengeance Spirits&r. A &6Vengeance Ring&r made of Crushed Dark Gems and iron lets you see them, but they see you too and attack."
 		""
@@ -5373,6 +6372,14 @@
 		"To build it you need a machine frame, Soulium ingots and diamond scythes. A simpler way is the Create &6mechanical harvester&r on a moving contraption."
 	]
 	quest.67081C42540F6B25.title: "Harvester"
+	quest.671DF942A366AC7C.quest_desc: [
+		"The Spiders Mother calls her young into the fight. She leaves &6mandibles&r and plenty of string."
+		""
+		"Four mandibles, two Dark Metal Ingots and a handle make the &6Spider Bite&r sword. An enemy infected by it may release a baby spider when it dies, and the spider is tamed right away."
+		""
+		"In this pack one mandible also breaks down into two &6Chelicerae&r for Reliquary."
+	]
+	quest.671DF942A366AC7C.title: "Spiders Mother"
 	quest.671FC340BBE37F45.quest_desc: [
 		"Mystical Agriculture has a full set of tools and armor for every essence tier. You make each next one from the previous one plus ingots and crystals of that tier."
 		""
@@ -5429,6 +6436,24 @@
 	]
 	quest.67A2ECE791328805.quest_subtitle: "Ores x3"
 	quest.67A2ECE791328805.title: "Purification Chamber"
+	quest.67BBB9275DACFDD4.quest_desc: [
+		"A board does not have to go through the UV light box and acid. On a Create assembly line &6Deployers&r apply to an empty PCB in turn: a capacitor, a transistor, a capacitor, a transistor and a Basic Control Circuit, and at the end a press squeezes everything together."
+		""
+		"A line like this uses one transistor more than the crafting table, but no board goes to waste."
+	]
+	quest.67BBB9275DACFDD4.title: "Circuit Boards on a Belt"
+	quest.67ED22483A8BC0CB.quest_desc: [
+		"An &6Item Silo&r is a Create vault standing upright, and a &6Fluid Vessel&r is a fluid tank lying on its side. You can convert an ordinary vault and tank into them on a crafting table."
+		""
+		"Attach a &6Fluid Hatch&r from Dragons Plus to a tank: click it with a bucket and it empties or fills it at once."
+	]
+	quest.67ED22483A8BC0CB.title: "Silo and Lying Tank"
+	quest.6803C9E46C955E0B.quest_desc: [
+		"The battery stores stress for later. Without a redstone signal it charges from the shaft at its front, and with a signal it gives the stress back like a small engine. One craft (a brass casing, iron sheets, redstone and a &6Precision Mechanism&r) gives eight of them."
+		""
+		"You can pick up a charged battery and carry it: the charge stays. A comparator shows how much is left."
+	]
+	quest.6803C9E46C955E0B.title: "Kinetic Battery"
 	quest.6815927DEA2A0BE3.quest_desc: [
 		"First the &6Conduit Binder&r: gravel, sand and clay make a composite, which you fire in a furnace."
 		""
@@ -5471,6 +6496,8 @@
 		"The Mega Torch from Torchmaster blocks the natural spawning of hostile monsters in a radius of 64 blocks in every direction. Place it in the middle of your base or farm."
 		""
 		"It does not work on spawners. The &6Dread Lamp&r does the same for animals, and the &6Feral Flare Lantern&r places invisible lights in the area."
+		""
+		"&8Age II: in this pack the recipe needs the &6Precision Mechanism&8."
 	]
 	quest.68A0A95869EAFD2B.title: "Mega Torch"
 	quest.68A221EB10B20235.quest_desc: [
@@ -5479,6 +6506,12 @@
 		"Do not lose them. Once you have an Inscriber you can copy each one: the press on top, an &6iron block&r in the middle."
 	]
 	quest.68A221EB10B20235.title: "Inscriber Presses"
+	quest.68A6DBF84592B157.quest_desc: [
+		"You can fish up a crate as a treasure along with the fish of this mod, or dig one out of suspicious sand on a beach with a &6brush&r."
+		""
+		"Place it and break it with an &6axe&r. Wooden crates hold hooks, diving templates, iron, gold and diamonds, the Hybrid Crate has things to wear, and Crab Pots hold claws and seafood."
+	]
+	quest.68A6DBF84592B157.title: "Crates from the Sea"
 	quest.68BCB8ED270DDDC3.quest_desc: [
 		"The chemical infuser combines two gases into a third. &6Hydrogen&r from the separator and &6chlorine&r from brine make &6hydrogen chloride&r, which the chemical injection chamber needs."
 		""
@@ -5513,7 +6546,7 @@
 	]
 	quest.6940E38EC98BD53B.title: "Inventory Connector"
 	quest.696A7E9ED614219B.quest_desc: [
-		"A drone is four turbine rotors and a circuit board. In the &6Programmer&r you arrange a program for it from puzzle pieces: dig, gather, build, carry items, all within a marked area."
+		"A drone is four turbine rotors, a circuit board and an &6Industrial Mechanism&r. In the &6Programmer&r you arrange a program for it from puzzle pieces: dig, gather, build, carry items, all within a marked area."
 		""
 		"The drone flies on compressed air. You charge it at a Charging Station, and in the program you can tell it to return there on its own."
 	]
@@ -5524,16 +6557,31 @@
 		"In JEI, type the name of a wood, for example &efir&r, to see all of its variants."
 	]
 	quest.697ED448079A2B26.title: "Furniture from Every Wood"
+	quest.6990E79BC37B873A.quest_desc: [
+		"Every jetpack starts with a &6Leather Strap&r, and in this pack the strap costs an &6Inductive Mechanism&r. The rest is a cell, a capacitor and thrusters of the same material."
+		""
+		"You start with wood, stone and copper, and end with diamond and emerald: a better material means a bigger battery and faster flight. Elite and Ultimate Coils want &6Advanced&r and Elite Control Circuits from Mekanism."
+	]
+	quest.6990E79BC37B873A.quest_subtitle: "Age III: the first powered jetpack"
+	quest.6990E79BC37B873A.title: "Iron Jetpacks"
 	quest.699EA8FF4FD3197C.quest_desc: [
 		"The Ultimate Tier Installer (atomic alloys, ultimate circuits and diamonds) gives a factory with nine slots. One ultimate factory with speed upgrades will process more than you can mine."
 		""
 		"Upgrade the machines that are the bottleneck of your ore line one by one."
 	]
 	quest.699EA8FF4FD3197C.title: "Ultimate Tier Installer"
+	quest.69BD172E6BD8D571.quest_desc: [
+		"Not every diamond ore is real. Diamond termites jump out of the &cinfected&r one, and breaking one block also wakes those in the neighboring blocks."
+		""
+		"Every termite leaves a shard. Nine shards make a diamond, so in the end you still come out ahead."
+	]
+	quest.69BD172E6BD8D571.title: "Infected Diamonds"
 	quest.6A129B62603C9F46.quest_desc: [
 		"Easy Villagers lets you pick up a villager: crouch and click it. It becomes an item you carry in your pocket."
 		""
 		"Put it with its workstation into a &6Trader&r block and trade without building a village. Offers refresh like in an ordinary village."
+		""
+		"&8Age I: in this pack the recipe needs the &6Kinetic Mechanism&8."
 	]
 	quest.6A129B62603C9F46.title: "Villager in a Block"
 	quest.6A413FB90FADB749.quest_desc: [
@@ -5563,6 +6611,18 @@
 		"The list contains structures from all the mods in the pack, including boss arenas. The search takes a moment and has a limited range: when the compass finds nothing, walk a bit further and try again."
 	]
 	quest.6A7A1703E5236184.title: "Explorer's Compass"
+	quest.6A8F73354DE66C52.quest_desc: [
+		"Grind a Shattered Singularity into dust, then dissolve it in the Reaction Chamber in four buckets of water. You are left with a bucket of &6Quantum Infusion&r."
+		""
+		"This fluid goes into Quantum Alloy, and in this pack also into &6Logic Mechanisms in bulk&r: eight pieces from six Industrial ones."
+	]
+	quest.6A8F73354DE66C52.title: "Quantum Infusion"
+	quest.6AB18156E46C9209.quest_desc: [
+		"Thornshell Crabs live on beaches, along rivers and in swamps. Each one leaves a &6Spiny Shell&r."
+		""
+		"Five shells make a helmet and eight a chestplate that protects almost like diamond. A good set until you find your first diamonds."
+	]
+	quest.6AB18156E46C9209.title: "Spiny Shells"
 	quest.6AD61918F3A84284.quest_desc: [
 		"Ancient debris lies in the Nether, usually low down, between Y = 8 and 22. Mine it with a diamond pickaxe and smelt it in a furnace into netherite scrap."
 		""
@@ -5587,6 +6647,12 @@
 		"Treats with genes (genetic samples) pass traits on to bees, for example higher productivity. JEI will show you more about genes."
 	]
 	quest.6B1D8498A5D4080C.title: "Honey Treat"
+	quest.6B42DBA43799C1C8.quest_desc: [
+		"Things that escaped from Create factories swim here too: valves in rivers, screws in the ocean, snails on beaches and, far from the shore, an octopus made of cogwheels."
+		""
+		"In this pack &6Crushing Wheels&r take them apart into sheets, shafts, cogwheels, brass and, for the rarest, even electron tubes."
+	]
+	quest.6B42DBA43799C1C8.title: "Mechanical Fish"
 	quest.6BAA08348167A427.quest_desc: [
 		"You assemble the brass loader on a mechanical crafter from brass casings, glass, a respawn anchor and three &6Precision Mechanisms&r, and then you catch a ghast in it like in the andesite one."
 		""
@@ -5602,6 +6668,12 @@
 	]
 	quest.6BAEB7266FD07BDB.quest_subtitle: "The entrance to EvilCraft"
 	quest.6BAEB7266FD07BDB.title: "Dark Gem"
+	quest.6BC1B430A59AFC51.quest_desc: [
+		"Three sticks, a string, a &6hook&r and a &6bobber&r. The hook is made of iron, the bobber of planks, wool and sticks."
+		""
+		"Without a hook and a bobber the rod does nothing. The simplest ones will do at first, and you can swap in better ones later."
+	]
+	quest.6BC1B430A59AFC51.title: "Starcatcher's Rod"
 	quest.6BC44930656D8084.quest_desc: [
 		"Soul chains, Soularium Ingots and an &5Arcane Mechanism&r. The Ensouled Chassis is the casing of Ender IO machines that work on souls."
 		""
@@ -5625,6 +6697,13 @@
 		"Four wires on an empty spool. With the spool you connect connectors with a cable, like the cables of electric poles."
 	]
 	quest.6C3F605E1DE05F44.title: "Copper Spool"
+	quest.6C427430C67D7B30.quest_desc: [
+		"The receiver brings the energy of the whole sphere down to your base. It is three sails, a beam, iron blocks, smooth stone slabs and another &6Fusion Mechanism&r. Once placed it takes up 3x3 blocks and six upward."
+		""
+		"It gives power to the block below it: place it on a cable, an energy cube or a Flux Plug. It works during the day and without rain, so add an energy store for the night."
+	]
+	quest.6C427430C67D7B30.quest_subtitle: "The power comes back to earth"
+	quest.6C427430C67D7B30.title: "Ray Receiver"
 	quest.6C770C56FC06607C.quest_desc: [
 		"You charge the Fusion Mechanism in a Powah &6Energizing Orb&r. Put on it: a &6Logic Mechanism&r, a &6Polonium Pellet&r from the fission reactor, two &6Niotic Crystals&r, a &6Blutonium Ingot&r from Extreme Reactors and an &6Atomic Alloy&r. The orb has to pour 4,000,000 FE into them."
 		""
@@ -5639,9 +6718,15 @@
 	quest.6C947ACF5700BDDE.quest_desc: [
 		"The next gate is the &6Fusion Mechanism&r. You charge it in a Powah &6Energizing Orb&r from: a Logic Mechanism, a &6Polonium Pellet&r (fission reactor), two Powah &6Niotic Crystals&r, a &6Blutonium Ingot&r (Extreme Reactors) and an &6Atomic Alloy&r. The orb will use 4,000,000 FE for this."
 		""
-		"Open the &6Age VI • High Energy&r group. Before you go there, build a data network: AE2 or Refined Storage will make the rest of the game much easier."
+		"Open the &6Age VI • High Energy&r group. Before you go there, build a data network: AE2 or Refined Storage will make the rest of the game much easier. In &6Production Lines&r you will find bulk recipes for mechanisms."
 	]
 	quest.6C947ACF5700BDDE.title: "Toward Age VI"
+	quest.6CAE3F67EF08DE54.quest_desc: [
+		"While this disc plays, everyone within 8 blocks of the Jukebox can &6breathe under water&r, on land and on board."
+		""
+		"Very rarely it turns up in old chests, from shipwrecks to mineshafts. The surer way is prismarine and a Nautilus Shell on a crafting table."
+	]
+	quest.6CAE3F67EF08DE54.title: "Music to Breathe To"
 	quest.6CB177D31B208DE8.quest_desc: [
 		"A gold ingot and two redstone dusts under light pressure give a &6Turbine Blade&r. Three blades and a Compressed Iron Ingot make a rotor."
 		""
@@ -5688,6 +6773,18 @@
 		"For the recipe you need all three wireless versions and diamonds."
 	]
 	quest.6D462DA3656808E1.title: "Universal Grid"
+	quest.6D5CB7742EAB805D.quest_desc: [
+		"The Diamond Trophy goes to those who have caught &6every species&r, 500 fish in total and 50 different golden ones."
+		""
+		"And once you have the golden version of every fish, the last trophy bites: the Trophy Of The Older Angler."
+	]
+	quest.6D5CB7742EAB805D.title: "Master Angler"
+	quest.6D6DAD18E3A5AB51.quest_desc: [
+		"Grind an Entro Crystal into dust in an Inscriber, a millstone or a crusher. The dust, a gold ingot and lapis lazuli thrown into water turn into an &6Entro Infused Ingot&r."
+		""
+		"Four of these ingots, two copper, two iron and quartz glass make the &6frame&r that most machines of this mod are built on."
+	]
+	quest.6D6DAD18E3A5AB51.title: "Extended Machine Frame"
 	quest.6D8DA845FA8A6179.quest_desc: [
 		"The reconstructor laser turns an energy relay into a fluid relay, and that one into an &6Item Laser Relay&r. Each transformation costs a bit of power."
 		""
@@ -5706,6 +6803,12 @@
 		"The machines run on steam from the boiler. There are also steam versions of the furnace, the compressor and the cutting machine."
 	]
 	quest.6DA33C022F8453FC.title: "Steam Machines"
+	quest.6DCD533BC07F02F5.quest_desc: [
+		"The Anchor only takes a &6Steel Cable&r: a plain Rope Coupling, a Spring and four Iron Sheets. Use it to connect the Anchor to a &6Rope Winch&r on the deck."
+		""
+		"The Anchor weighs 20 kilograms, but once it touches the bottom it holds like a &6ton&r. Thanks to it the ship will wait where you left it."
+	]
+	quest.6DCD533BC07F02F5.title: "An Anchor on a Steel Cable"
 	quest.6DD023FE7B1C2DC8.quest_desc: [
 		"Autocrafting jobs are carried out by a &6crafting CPU&r: a cuboid of crafting units containing at least one &6Crafting Storage&r."
 		""
@@ -5744,6 +6847,12 @@
 		"&8Age V: in this pack the recipe needs the &6Logic Mechanism&8."
 	]
 	quest.6E10BD56BE938640.title: "Induction Matrix"
+	quest.6E488214837CDD76.quest_desc: [
+		"The Mekanism &6Metallurgic Infuser&r infuses one iron plate with redstone and gives two &6Redstone Magnets&r at once. Two redstone dusts are enough for a batch, and you need no blocks or nuggets at all."
+		""
+		"You go through a lot of magnets: for mechanisms and for the generator coils of Create: New Age."
+	]
+	quest.6E488214837CDD76.title: "Magnets from the Infuser"
 	quest.6E64FF9C8355A528.quest_desc: [
 		"&cEvoker forts&r stand in forests, hills, plains, deserts and savannas. The &cArchevoker&r waits in the tower of the fort, guarded by mage hunters."
 		""
@@ -5786,6 +6895,12 @@
 		"With a &6Shape Card (Quarry)&r (a shape card, a diamond pickaxe and a shovel) it turns into a mine: it digs out the chosen area and delivers the resources to a chest."
 	]
 	quest.6EC47911CE07D1FA.title: "Builder"
+	quest.6ED705EEC1E87DE1.quest_desc: [
+		"Fill an Empty Fan Catalyst (brass and iron bars) with a bucket of lava or water. Put it in front of a fan instead of real lava or a waterfall: it works the same, but sets nothing on fire and floods nothing."
+		""
+		"There are also catalysts for smoking and haunting. The &6Create: Dragons Plus&r add-on brings new streams: air blown through powder snow freezes items, and through liquid dye it colors them."
+	]
+	quest.6ED705EEC1E87DE1.title: "Fan Catalysts"
 	quest.6F0745F92B454721.quest_desc: [
 		"Put a Moa egg into the Incubator and wait for it to hatch. Feed the baby &6Aechor Petals&r until it grows up. Petals drop from Aechor Plants: carnivorous plants that spit poison."
 		""
@@ -5794,12 +6909,24 @@
 		"A &6Nature Staff&r, made from a Zanite Gemstone and a Skyroot Stick, tells a baby Moa to stay put."
 	]
 	quest.6F0745F92B454721.title: "Your Own Moa"
+	quest.6F09D3C253471BD2.quest_desc: [
+		"Dread Hounds hunt in packs. They are led by the &cDire Hound Leader&r, bigger than the rest and never alone."
+		""
+		"Its fangs go into the &6Hound Trap&r, and one added to a Chaos Component brews the Elixir of Rampage."
+	]
+	quest.6F09D3C253471BD2.title: "Leader of the Hounds"
 	quest.6F1235FD85D7DA4C.quest_desc: [
-		"An Advanced frame, two plastic, two netherite ingots, diamonds and a Diamond Gear, plus some &6ether gas&r."
+		"An Advanced frame, two plastic, two netherite ingots, a diamond, a Diamond Gear and, in this pack, a &6Vibrant Alloy Ingot&r from Ender IO. Plus some &6ether gas&r."
 		""
 		"It is the highest Industrial Foregoing frame. Build the Mycelial Reactor or the best versions of machines from it."
 	]
 	quest.6F1235FD85D7DA4C.title: "Supreme Machine Frame"
+	quest.6F1C18DDBFAA90FC.quest_desc: [
+		"On a server not everyone has to build a Sun of their own. In the window of another player's ejector or receiver click &6Subscribe to this sphere&r."
+		""
+		"The machines you place afterwards will work for that sphere: you will expand it together and draw power from it together. The other button takes you back to your own."
+	]
+	quest.6F1C18DDBFAA90FC.title: "A Shared Sphere"
 	quest.6F2C052F5E16F886.quest_desc: [
 		"Brass funnels and smart chutes have a filter: they let through only the chosen items and in chosen amounts."
 	]
@@ -5810,6 +6937,13 @@
 		"Placed and clicked, it opens its bottom and fills containers below it. A good blood storage to start with."
 	]
 	quest.6F367EAED1955E1F.title: "Dark Tank"
+	quest.6F5B9722DAFF8639.quest_desc: [
+		"A Logic Mechanism in the middle and four Powah &6Blocks Of Energized Steel&r in the corners."
+		""
+		"It fits many a multiblock that would take up half your base outside."
+	]
+	quest.6F5B9722DAFF8639.quest_subtitle: "An 11x11x11 room"
+	quest.6F5B9722DAFF8639.title: "Giant Machine"
 	quest.6F6400397D977E54.quest_desc: [
 		"Click a placed chest or barrel with a tier upgrade and you raise its tier without taking the items out: wood, copper, iron, gold, diamond, netherite."
 		""
@@ -5828,6 +6962,12 @@
 		"Ten blocks are enough to build a portal to the Nether. A &6blaze&r is waiting there, and without it you cannot smelt brass in Age II."
 	]
 	quest.6F8744274BD7B570.title: "Obsidian"
+	quest.6FC37D52636C809B.quest_desc: [
+		"The Cheetah speeds up mining and gives a huge burst of speed, and skeletons keep out of its way. It likes raw beef."
+		""
+		"&8Age IV: in this pack the recipe needs the &6Industrial Mechanism&8."
+	]
+	quest.6FC37D52636C809B.title: "Cheetah"
 	quest.6FDBFA349A080306.quest_desc: [
 		"Blood poured out in a dry place slowly dries up. Break the &6Hardened Blood&r with flint and steel and &6Hardened Blood Shards&r will drop."
 		""
@@ -5840,6 +6980,12 @@
 		"You can take any recorded enchantment out of it on a book. Points add up, so you can build a stronger book from many weak ones."
 	]
 	quest.6FE2750BF0CAAE53.title: "Enchantment Library"
+	quest.701DADD325177F86.quest_desc: [
+		"Catch &6every fish&r of Hybrid Aquatic with Starcatcher's Rod. There are over sixty of them, from river goldfish to the deep-sea coelacanth."
+		""
+		"When your guide is complete, the next cast pulls up the trophy."
+	]
+	quest.701DADD325177F86.title: "Master of the Depths"
 	quest.703570A4FA438BFC.quest_desc: [
 		"Pam's HarvestCraft 2 has hundreds of dishes made on an ordinary crafting table. Instead of machines it uses &6tools&r: a pot, a skillet, a saucepan, bakeware, a cutting board, a mixing bowl and a juicer. The tool stays in the grid after crafting."
 		""
@@ -5852,6 +6998,20 @@
 		"The Mage's book opens second-circle glyphs. With them and good armor you will be ready for the Wilden Chimera."
 	]
 	quest.70663425F8388A46.title: "Mage's Spell Book"
+	quest.7095C9DFE4281769.quest_desc: [
+		"Nine ingredients, from chorus fruit and a sculk catalyst to a candy and the decoction of a zombie clown. The base is a &6Chaos Component&r: a Seed of Chaos brewed in a water bottle."
+		""
+		"Use it on a block to turn it into another one: raw gold into &6ancient debris&r, amethyst into a block of diamond, iron into a Dark Metal Block."
+		""
+		"It works on monsters too. A plain skeleton, zombie or hound turns into a more dangerous cousin."
+	]
+	quest.7095C9DFE4281769.title: "Transmuting Elixir"
+	quest.70A9CCED27B4E612.quest_desc: [
+		"Coral dies without water. Blow air from a fan through the &6Conduit Cage&r of Create: Aquatic Ambitions at dead and bleached corals, and they come back to life."
+		""
+		"In this pack it also works for every species from Hybrid Aquatic. Dead corals and fans sometimes even give a second one."
+	]
+	quest.70A9CCED27B4E612.title: "Reviving the Reef"
 	quest.70DF57F84051ED27.quest_desc: [
 		"The Mob Masher kills mobs around itself. You build it from swords, diamonds, spikes, an iron block and a redstone block."
 		""
@@ -5935,6 +7095,15 @@
 		"A &6crafting&r pattern is a crafting table recipe. A &6processing&r pattern describes what to send to a machine and what will come back from it, for example the parts for an Inscriber or ores for a crusher."
 	]
 	quest.71A2FBDB7B8B41DB.title: "Patterns"
+	quest.71AD8A219C7967F0.quest_desc: [
+		"The &6Dark Warblade&r is two Dark Metal Blocks on a handle. It hits for 20 points, but it is so heavy that fighting without a &6potion of strength&r is hard."
+		""
+		"The &6Skullbreaker Hammer&r stuns an enemy when you hit while jumping."
+		""
+		"In this pack both weapons also need a &6Precision Mechanism&r."
+	]
+	quest.71AD8A219C7967F0.quest_subtitle: "Age II"
+	quest.71AD8A219C7967F0.title: "Heavy Weapons"
 	quest.72038E77B0EED66E.quest_desc: [
 		"Actually Additions is a big set of machines: lasers that turn resources into crystals, generators, farming and logistics. Start with &6Black Quartz&r: its ore lies underground, smelt it or crush it."
 		""
@@ -5981,12 +7150,18 @@
 		"In JEI you will also find Bass Stew, Fish Chorba, Rollmops and Tuna Spaghetti."
 	]
 	quest.728C509FA8D5DC2C.title: "Fish and Chips"
+	quest.729A5F1A32EBD9B1.quest_desc: [
+		"Six copper ingots, two Propellers and a &6Precision Mechanism&r. Hold the left mouse button under water and the Seaglide pulls you at about 9 blocks per second. It burns no fuel, only &6your hunger&r, so bring food."
+		""
+		"Break the surface at speed while looking up and you leap high above the waves. On land it makes your sprint jumps longer, and when you glide with an elytra it pulls you through the air."
+	]
+	quest.729A5F1A32EBD9B1.title: "Seaglide"
 	quest.7306F01D102DFF4B.quest_desc: [
-		"The &6Reaction Chamber&r with power and fluid quickly does what usually takes water and waiting: fluix, certus, and even a singularity from 64 matter balls."
+		"The &6Reaction Chamber&r with power and fluid quickly does what usually takes water and waiting: fluix, certus, and even a singularity from 64 matter balls. In this pack it also makes eight Logic Mechanisms at once."
 		""
-		"The most important part is the &6Quantum Computer&r: a huge crafting CPU with a core, accelerators and multi-threaders that runs many jobs at once. Its core consumes singularities."
+		"The most important part is the &6Quantum Computer&r: a huge crafting CPU with a core, accelerators and multi-threaders that runs many jobs at once. Its core uses up singularities and a Fusion Mechanism. The &6Quantum Network&r chapter explains how to build it."
 		""
-		"Advanced AE also has quantum cards and armor with modules, for example flight and regeneration."
+		"Advanced AE also has quantum cards and armor with modules, for example flight and regeneration. Every piece of the armor costs a Fusion Mechanism."
 	]
 	quest.7306F01D102DFF4B.quest_subtitle: "The Reaction Chamber and the quantum computer"
 	quest.7306F01D102DFF4B.title: "Advanced AE"
@@ -5996,6 +7171,12 @@
 		"Drop mobs onto the spikes from a spawner or a dark room, and the rest of the chapter will turn that into a full farm."
 	]
 	quest.7328B4E0129D712C.title: "Iron Spikes"
+	quest.733D198D53D209F1.quest_desc: [
+		"You fish for trophies as well. After &6ten different species&r the next cast pulls up the Copper Trophy."
+		""
+		"The Iron Trophy waits at 25 species, the gold one at 50 and the emerald one at 75. The last two also need legendary fish."
+	]
+	quest.733D198D53D209F1.title: "Copper Trophy"
 	quest.7360132DD2DAC735.quest_desc: [
 		"The &6Eye of Mech&r (redstone blocks, iron ingots and an Eye of Ender) leads to an ancient factory hidden underground."
 		""
@@ -6020,10 +7201,16 @@
 		"&8Age VI: in this pack the recipe needs the &6Fusion Mechanism&8."
 	]
 	quest.73779F97BC8F73CA.title: "Energy Core"
-	quest.73829BE8BC6EEF0E.quest_desc: [
-		"The &6Harvester Pylon&r harvests and replants crops around itself, and the &6Infusion Pylon&r gives you potion effects while you are in its range."
+	quest.737B8314D0EF0E9D.quest_desc: [
+		"Put a legendary fish into a brewing stand with an Awkward Potion. Drink the result before you cast your line."
 		""
-		"There are also protective pylons: one drives away unwanted players, and another stops chosen mobs from spawning."
+		"While it lasts, fish have 25% less strength and golden ones show up more often. Redstone makes it last longer."
+	]
+	quest.737B8314D0EF0E9D.title: "Older Angler's Might"
+	quest.73829BE8BC6EEF0E.quest_desc: [
+		"The &6Harvester Pylon&r harvests and replants crops around itself and needs an Inductive Mechanism. The &6Infusion Pylon&r gives you potion effects while you are in its range, and that is magic: it needs an &5Arcane Mechanism&r."
+		""
+		"There are also protective pylons: one drives away unwanted players, and another stops chosen mobs from spawning. Both cost an Industrial Mechanism."
 	]
 	quest.73829BE8BC6EEF0E.title: "Pylons"
 	quest.738C9C41E451F6A5.quest_desc: [
@@ -6049,6 +7236,26 @@
 		"Quests that ask for such materials accept any variant from the tag, for example &6any steel ingot&r. You do not have to look for steel from a specific mod."
 	]
 	quest.73C468579410631F.title: "One Material from Many Mods"
+	quest.7420991A6EB77469.quest_desc: [
+		"In the corners of the recipe, instead of walls, there are four &6Dark Steel Blocks&r from Ender IO, and in the middle an Industrial Mechanism again."
+		""
+		"Seven blocks each way is enough for a whole Create line: a press, a basin, belts and deployers."
+	]
+	quest.7420991A6EB77469.quest_subtitle: "A 7x7x7 room"
+	quest.7420991A6EB77469.title: "Normal Machine"
+	quest.743DC7EC6FC200B1.quest_desc: [
+		"The &6Assembler Matrix&r is a pattern provider and an assembler in one big structure. Build the edges from frames, the faces from matrix walls or glass, and fill the inside with cores, without empty spaces."
+		""
+		"A &6Pattern Core&r holds 36 patterns and a &6Craft Core&r runs eight jobs at once: you need at least one of each. A &6Speed Core&r speeds everything up, and more than five give nothing more."
+	]
+	quest.743DC7EC6FC200B1.title: "Assembler Matrix"
+	quest.7454960082F274D9.quest_desc: [
+		"In this pack the oceans have coral reefs, seagrass beds, deep trenches and sulfuric caves. Rivers and beaches came alive too."
+		""
+		"Most creatures are peaceful, but sharks, sea urchins and jellyfish are not. Start in the shallows: crabs, clams and oysters are enough for your first gear."
+	]
+	quest.7454960082F274D9.quest_subtitle: "Hybrid Aquatic"
+	quest.7454960082F274D9.title: "An Ocean That Lives"
 	quest.7475799B14F36843.quest_desc: [
 		"An Ender Core (an eye of ender, a casing and a tiny capacitor in the orb) enclosed in obsidian gives an &6Ender Cell&r. All your ender cells on the same channel share one energy storage, wherever they stand."
 		""
@@ -6074,6 +7281,12 @@
 		"Two &6preheaters&r at its sides, powered by electricity, will speed it up even more. Reinforced bricks will also be useful in the arc furnace."
 	]
 	quest.74BC7DED9EF3E0E8.title: "Improved Blast Furnace"
+	quest.74D6612C5DD618A4.quest_desc: [
+		"You make a &6Concurrent Processor&r like any other, only from an Entro Crystal. The Assembler puts together its press: an Inscriber Silicon Press, four Entro Crystals and three Eyes of Ender."
+		""
+		"The &6Circuit Slicer&r cuts whole blocks of material into printed circuits, up to nine times faster than an Inscriber. Building it uses up one press of every kind, so copy them first."
+	]
+	quest.74D6612C5DD618A4.title: "Concurrent Processors and the Slicer"
 	quest.750BC60F12FDE9B4.quest_desc: [
 		"A wyvern-tier fusion: the catalyst is &6four Draconium Blocks&r, and the injectors hold six Draconium Cores and a &6Dragon Heart&r. The result is four &6Awakened Draconium&r blocks, and the fusion uses 50 million FE."
 		""
@@ -6086,6 +7299,12 @@
 		"The blast furnace turns &6iron ingots into steel&r. As fuel it takes coke or charcoal, and next to the steel it leaves slag."
 	]
 	quest.7517CDB0A0B8C337.title: "Crude Blast Furnace"
+	quest.7532FFD713B04702.quest_desc: [
+		"The &6Quantum Crafter&r keeps repeating the chosen crafting recipes, taking ingredients straight from the network. Perfect for compacting ores, planks and everything you need in stock anyway."
+		""
+		"For every pattern you set how much of an ingredient must always stay in the network and at what number of finished pieces it should stop. Acceleration Cards push it to many crafts per tick."
+	]
+	quest.7532FFD713B04702.title: "Quantum Crafter"
 	quest.753A9180A7ACE3B3.quest_desc: [
 		"A cobweb surrounded by prismarine shards. In an anvil it removes &ccurses&r from an item, leaving the rest of the enchantments."
 		""
@@ -6104,6 +7323,18 @@
 		"The Inactive Dragon Egg is the hardest ingredient, check in JEI where to get it. Leave this quest for later."
 	]
 	quest.759A16AE894C44BE.title: "Heated Centrifuge"
+	quest.76452D1D12D233BD.quest_desc: [
+		"A slime ball and a glow ink sac make &6Glowslime&r. On a stick it turns into four Glowsticks, which do not go out under water."
+		""
+		"Use the same slime instead of a Black Pearl to get the glowing suit: weaker, but it shows you where you are swimming."
+	]
+	quest.76452D1D12D233BD.title: "Light in the Deep"
+	quest.7669D88597581945.quest_desc: [
+		"32 sail packages are 256 sails, that is more than &65K FE per tick&r, day after day. Eleven beam packages will carry them."
+		""
+		"Automate the whole chain: glass panes, panels, steel, packing and feeding the ejector. A second and third ejector work for the same sphere."
+	]
+	quest.7669D88597581945.title: "Sail Factory"
 	quest.7692E9EA34AD9EAD.quest_desc: [
 		"Neo Vitae is blood magic. The &6Ara Vitae&r turns blood into &4Essentia Vitae&r (EV), a liquid life force that powers orbs, runes and rituals."
 		""
@@ -6147,6 +7378,21 @@
 		"Every side of a machine has its role: input, output or energy. You set them with the configurator or in the machine's GUI, on the side configuration tab. There you also turn on &6auto-eject&r of products to an adjacent chest or pipe."
 	]
 	quest.76F8E416DFF9F035.title: "Configurator"
+	quest.76FB496E86EC7CDB.quest_desc: [
+		"On a smithing table combine a piece of netherite armor, a &6Dark Metal Armor Plate&r and a &6Dark Metal Upgrade template&r. The plate takes four Monster Skins, four ingots and, in this pack, a &6Precision Mechanism&r."
+		""
+		"The Fallen Chaos Knight sometimes carries the template, and it also lies in the chests of this mod. Copy it with seven Seeds of Chaos and a Dark Metal Ingot."
+		""
+		"The full set makes you immune to the &6Wither&r effect, and when you are low on health it sends you into a rampage."
+	]
+	quest.76FB496E86EC7CDB.title: "Dark Metal Armor"
+	quest.771774415A01C5AA.quest_desc: [
+		"The Cloud gives you fast flight, a soft landing and lightning on demand. It eats quartz and gets hungry in the air, so fill your Feed Bag."
+		""
+		"Legendary pets need a Nether star and a &6Logic Mechanism&r."
+	]
+	quest.771774415A01C5AA.quest_subtitle: "A legend from Age V"
+	quest.771774415A01C5AA.title: "Cloud"
 	quest.771A9497147EDBD9.quest_desc: [
 		"The cable connects devices to the controller. RS has no channels: you can connect as many machines to one network as you like, as long as there is enough power."
 		""
@@ -6195,7 +7441,7 @@
 	quest.77CFD6031A153E78.quest_desc: [
 		"Fusion Mechanisms are eaten by supercharged SPS coils, reactor controllers, EV hulls, Draconic fusion cores and rocket engines. Set up steady supplies: polonium from the activator, blutonium from the reprocessor, niotic crystals from a second orb and atomic alloys from the infuser."
 		""
-		"Collect eight Fusion Mechanisms. The Meow Star at the end of the pack needs two more."
+		"Collect eight Fusion Mechanisms. The Meow Star at the end of the pack needs two more. Draconic Evolution fusion crafting will make four at once, as the &6Production Lines&r chapter shows."
 	]
 	quest.77CFD6031A153E78.title: "Fusion Mechanism Factory"
 	quest.77ED7D4F538573A8.quest_desc: [
@@ -6252,7 +7498,7 @@
 	quest.787144F44A1B0424.quest_desc: [
 		"You have steel, alloys and the Industrial Mechanism behind you. In this age machines start to compute: AE2 processors, digital storage, reactors run by controllers and the first rockets."
 		""
-		"The key is the &6Logic Mechanism&r. It is pressed by the AE2 &6Inscriber&r from three parts: the AE2 &6Calculation Processor&r, an &6Industrial Mechanism&r and a Mekanism &6Advanced Control Circuit&r (which needs a Create nixie tube)."
+		"The key is the &6Logic Mechanism&r. It is pressed by the AE2 &6Inscriber&r from three parts: the AE2 &6Calculation Processor&r, an &6Industrial Mechanism&r and a Mekanism &6Advanced Control Circuit&r (which needs a Create Electron Tube)."
 		""
 		"Start with the &6Applied Energistics 2&r chapter: find a meteorite, get the presses and build an Inscriber. The same machine will later print the processors and the mechanism itself."
 	]
@@ -6270,6 +7516,12 @@
 		"A charged certus crystal is an ingredient of fluix and many AE2 parts. In the charger you also make a &6Meteorite Compass&r from an ordinary compass."
 	]
 	quest.78DD3C15370DBEE5.title: "Charger and Crank"
+	quest.78DE75D332438D78.quest_desc: [
+		"On reefs and seagrass beds lie &6Giant Clams&r, and oysters grow in the shallows of every ocean. Click an open shell: usually you get a plain pearl, one time in four a &6Black Pearl&r, and sometimes an Ender Pearl."
+		""
+		"The shell closes and opens again after a while, so do not break it. Mark the place on your map and come back."
+	]
+	quest.78DE75D332438D78.title: "Pearls, White and Black"
 	quest.78F56E4310EEDCF7.quest_desc: [
 		"Throw a Demon's Dream fruit on the ground and light it with flint and steel. This makes &6Spirit Fire&r: it does not hurt creatures, but it transforms items thrown into it. A &6Spirit Campfire&r made of fruit, sticks and logs gives you a permanent flame."
 		""
@@ -6281,9 +7533,15 @@
 	quest.7901730EA89F9ED4.quest_desc: [
 		"Every machine of this age eats a mechanism, and the Mekanism Steel Casing is one mechanism for every machine. Crafting by hand gets boring fast."
 		""
-		"Set up Inductive Mechanism assembly side by side with a press for plates, an infuser for alloys and circuits, and let arms feed everything into the crafters. Stock up sixteen mechanisms."
+		"Set up Inductive Mechanism assembly side by side with a press for plates, an infuser for alloys and circuits, and let arms feed everything into the crafters. Stock up sixteen mechanisms. In Age V you will make them cheaper, eight at a time: see the &6Production Lines&r chapter."
 	]
 	quest.7901730EA89F9ED4.title: "Mechanism Line"
+	quest.79031E1EDE72D00A.quest_desc: [
+		"The Decorator Crab carries pieces of the reef on its back. Shear it to get &6Coral Chunks&r."
+		""
+		"Coral tools repair themselves under water, and the ones made of nautilus shells mine faster there."
+	]
+	quest.79031E1EDE72D00A.title: "Coral Tools"
 	quest.791D0A63C11E7B10.quest_desc: [
 		"The diesel generator is a biodiesel power plant: generator blocks, radiators, heavy engineering and pipes. In this pack the &6Generator Block&r has an &6inductive mechanism&r in its recipe. One craft gives four blocks."
 		""
@@ -6299,7 +7557,7 @@
 	]
 	quest.7932E57E3777F7E1.title: "Thermal Evaporation Plant"
 	quest.79345428C6E15391.quest_desc: [
-		"Two Double-Layer Capacitors, Vibrant Alloy and glowstone. It is the best machine capacitor you can make at the workbench."
+		"Two Double-Layer Capacitors, Vibrant Alloy and, in this pack, &6Reinforced Alloy&r from Mekanism instead of glowstone. It is the best machine capacitor you can make at the workbench."
 		""
 		"With it you will build the &6Vibrant Capacitor Bank&r, the biggest energy store in Ender IO."
 	]
@@ -6358,6 +7616,14 @@
 		"Powah cables connect generators, cells and machines. One craft gives 12 cables, and better tiers carry more power."
 	]
 	quest.79C76758F2FCB19D.title: "Energy Cables"
+	quest.79C8CC9CE44FC961.quest_desc: [
+		"The &6Chest Pet&r opens straight from your hand and carries things along with you, and the &6Crafting Table Pet&r gives you a 3x3 grid anywhere. Both eat oak planks."
+		""
+		"Want to stop feeding it? Eight Diamond Nuggets around a Chest Pet turn it into a version that is never hungry."
+		""
+		"&8Age II: in this pack the recipe needs the &6Precision Mechanism&8."
+	]
+	quest.79C8CC9CE44FC961.title: "Furniture on Your Hotbar"
 	quest.79E0867958B727FE.quest_desc: [
 		"Four iron ingots in the corners, dielectric rods on the sides, and an &6inductive mechanism&r in the middle. This is what the dielectric casing looks like in this pack."
 		""
@@ -6371,12 +7637,24 @@
 		"A lens placed in the reconstructor changes its laser: it dyes blocks, explodes or, in the miner version, turns stone into ores."
 	]
 	quest.79F794E95E805B5B.title: "Lenses"
+	quest.79F88E2ADF017C31.quest_desc: [
+		"The giant shell, two barrels, a chest, a furnace, wool, iron and Glowslime make an &6underwater vehicle&r."
+		""
+		"It burns the same fuel as a furnace and has nine slots for your finds. Diving in the trenches gets a lot calmer."
+	]
+	quest.79F88E2ADF017C31.title: "The Argonaut"
 	quest.7A1839E322DA9CDE.quest_desc: [
 		"A &6train door&r (a wooden door and a train casing) fits Create carriages: it is locked while traveling, so nobody falls out on the way."
 		""
 		"Create Train Parts adds the rest of the equipment: steps, sliding windows, bellows between carriages and crossing gates for level crossings."
 	]
 	quest.7A1839E322DA9CDE.title: "Doors and Carriage Parts"
+	quest.7A6136BCF42FC6CE.quest_desc: [
+		"Copper, iron, chain and a dye that gives it its color. This is where you swap the &6hook, bobber and bait&r: place the box, put the rod in and change the parts."
+		""
+		"The box also stores your gear, and one separate slot holds practically any number of fish. Combined with a boat, it sails along with you."
+	]
+	quest.7A6136BCF42FC6CE.title: "Tackle Box"
 	quest.7A6217C65ACBA75E.quest_desc: [
 		"You can swap blank runes for better ones. The &6Speed Rune&r (Tabula Rasa and sugar) speeds up altar crafting by 20% per rune. The &6Rune of Sacrifice&r (Tabula Robur, gold and a Discipulus Orb) gives 10% more EV from creatures killed at the altar."
 		""
@@ -6395,6 +7673,19 @@
 		"This is a good chance to automate the spout and the deployer from the earlier ages."
 	]
 	quest.7A8061AB7F55C37E.title: "Garnished Nuts"
+	quest.7A86A3660B36C170.quest_desc: [
+		"Copper, leather and a glass pane. Once you dive in, the helmet gives you &6half a minute of water breathing&r and a clearer view, and in the boots you step onto higher ledges of the sea floor without jumping."
+		""
+		"The full suit also weakens the poison of the brine you will find at the bottom of the trenches."
+	]
+	quest.7A86A3660B36C170.title: "Diving Suit"
+	quest.7A8CF472F0C13C06.quest_desc: [
+		"&6Prismarine Alloy&r is prismarine and copper nuggets. From its rods and a &6Conduit&r you build a cage that replaces the whole prismarine frame. You awaken it by pumping a fluid in from below."
+		""
+		"With water it gives everyone around Conduit Power, and other fluids give other effects. A stream of air blown through the cage also processes items: JEI will show the list."
+	]
+	quest.7A8CF472F0C13C06.quest_subtitle: "Create Aquatic Ambitions"
+	quest.7A8CF472F0C13C06.title: "Conduit Cage"
 	quest.7B0AD756DAE5F009.quest_desc: [
 		"Create Train Parts lets you electrify a line. The &6Catenary Generator&r powers the wires strung above the track, and the &6pantograph&r on the carriage roof collects power from them."
 		""
@@ -6421,12 +7712,30 @@
 		"Out of the water the Leviathan is invulnerable, so you fight underwater. Bring water breathing potions and boots with &6Depth Strider&r. It drops the &6Tidal Claws&r and the &6Abyssal Egg&r."
 	]
 	quest.7B386E4220F73CE8.title: "The Leviathan"
+	quest.7B388553A1D73FDA.quest_desc: [
+		"Sulfur lies in &6Sulfuric Caves&r and drops from the thermal vents that stand there and in the trenches. A vent can also give raw copper, iron and even gold."
+		""
+		"In this pack it counts as any other sulfur dust. It works for the sulfuric acid of Mekanism, the fertilizer of Immersive Engineering, the rubber of Modern Industrialization and for gunpowder."
+	]
+	quest.7B388553A1D73FDA.title: "Sulfur from the Sea Floor"
 	quest.7B4A318B168C9C1B.quest_desc: [
 		"Restonia is the most used crystal of the mod: it goes into coils, batteries, laser relays and the Empowerer."
 		""
 		"Place a redstone block in front of the reconstructor and you get a whole crystal block at once. A hopper underneath collects the transformed items."
 	]
 	quest.7B4A318B168C9C1B.title: "Restonia Crystal"
+	quest.7B5FD92DB6C8F0EA.quest_desc: [
+		"&cKrampus&r only comes for the truly naughty. He freezes you, summons a snowstorm and breaks through blocks, so fight him in the open."
+		""
+		"He leaves a bag of rare loot, Permafrost Shards and a horn. In this pack the horn turns into two &5Wilden Horns&r for Ars Nouveau, and a Permafrost Shard works in Iron's Spells like a Frozen Bone."
+	]
+	quest.7B5FD92DB6C8F0EA.title: "Krampus"
+	quest.7B8F661B3B8129EE.quest_desc: [
+		"Beams are the skeleton of the sphere. Three &6steel blocks&r, iron bars and four iron nuggets give two of them."
+		""
+		"One beam carries &6six sails&r. When the skeleton has no room, the ejector will not launch a single one, so always send beams first."
+	]
+	quest.7B8F661B3B8129EE.title: "Beams"
 	quest.7BC15DAA7B31F9A0.quest_desc: [
 		"The arm moves items between designated places: a chest, a depot, a belt and a machine. Click the targets with it before you place it."
 	]
@@ -6550,6 +7859,26 @@
 		"Look for &6ostrum ore&r: it is the metal of the next rocket. On Mars there are also diamonds, iron and ice."
 	]
 	quest.7E1F30F4C9572AA2.title: "Mars"
+	quest.7E3BB4AE591A655C.quest_desc: [
+		"Pets are items with a character. They work only when they lie on your &6hotbar&r and are well fed. The tooltip of each one lists its abilities, keys and favorite food."
+		""
+		"They eat what you carry on their own. The stronger the pet, the higher the mechanism in its recipe: ordinary ones need a &6Precision&r one, stronger ones an Industrial or an &5Arcane&r one, and the legendary ones a Logic one and a Nether star."
+	]
+	quest.7E3BB4AE591A655C.quest_subtitle: "Inventory Pets, from Age II"
+	quest.7E3BB4AE591A655C.title: "A Pet in Your Pocket"
+	quest.7E49ECBFD0FB93CE.quest_desc: [
+		"Six walls and both modules again, but in the middle there is now a &6Logic Mechanism&r from Age V."
+		""
+		"It is a good size for a server room: the ME Controller, drives, a crafting CPU and assemblers, all in one block."
+	]
+	quest.7E49ECBFD0FB93CE.quest_subtitle: "A 9x9x9 room"
+	quest.7E49ECBFD0FB93CE.title: "Large Machine"
+	quest.7E6578F0FF9B5BE8.quest_desc: [
+		"Use it to show off your best fish or your signed guide."
+		""
+		"Place a lightning rod next to it. When &elightning strikes&r nearby, the fish on display comes back to life."
+	]
+	quest.7E6578F0FF9B5BE8.title: "Display"
 	quest.7EA70ACFC5167C07.quest_desc: [
 		"A &6funnel&r puts items into chests and machines or takes them out. A &6tunnel&r on a belt splits goods to the sides."
 		""
@@ -6557,11 +7886,17 @@
 	]
 	quest.7EA70ACFC5167C07.title: "Funnels and Tunnels"
 	quest.7EAA50E5733CA59F.quest_desc: [
-		"The &6Infinity Range Booster&r put into a wireless transmitter makes grids work across the whole dimension. It needs a Nether star, netherite and range upgrades."
+		"The &6Infinity Range Booster&r put into a wireless transmitter makes grids work across the whole dimension. It needs a Nether star, netherite, range upgrades and a Logic Mechanism."
 		""
-		"The &6Dimension Card&r goes further: the network responds even from the Nether, the End and other planets."
+		"The &6Dimension Card&r goes further: the network responds even from the Nether, the End and other planets. That one needs an Arcane Mechanism."
 	]
 	quest.7EAA50E5733CA59F.title: "RS Infinity Booster"
+	quest.7EBF887C0158B61A.quest_desc: [
+		"A sail is a Mekanism &6Solar Panel&r, four glass panes, two copper ingots and two lapis lazuli."
+		""
+		"The sphere needs hundreds of them, and later thousands. Save the recipe as a pattern and hand it over to your ME or RS network."
+	]
+	quest.7EBF887C0158B61A.title: "Solar Sails"
 	quest.7F5FCF7124FAEC13.quest_desc: [
 		"Steel from the infuser is made in two steps. An &6iron ingot&r and 10 units of coal give &6enriched iron&r, and enriched iron with another portion of coal gives &6steel dust&r. Smelt it in a furnace."
 		""
@@ -6578,6 +7913,13 @@
 	]
 	quest.7F7FE4BACD9D7FDE.quest_subtitle: "Flux Networks"
 	quest.7F7FE4BACD9D7FDE.title: "Flux Core"
+	quest.7FE24FA437DDB545.quest_desc: [
+		"A &6Dyson Sphere&r is a swarm of sails circling the Sun. You launch them from your base one after another, and each adds &620 FE per tick&r forever. No fuel, no water, no smoke."
+		""
+		"At first it is small change, but the sphere never shrinks. The sooner you start, the more power will be waiting in Age VII, when the Meow Star asks for it."
+	]
+	quest.7FE24FA437DDB545.quest_subtitle: "Power that never runs out"
+	quest.7FE24FA437DDB545.title: "Stealing the Sun"
 	quest.7FE3DD407E744B02.quest_desc: [
 		"The forge creates scrolls with spells you have not found. You make it from three polished deepslate, a &6Precision Mechanism&r and four crying obsidian."
 		""
@@ -6587,17 +7929,35 @@
 	]
 	quest.7FE3DD407E744B02.quest_subtitle: "Needs a Precision Mechanism"
 	quest.7FE3DD407E744B02.title: "Scroll Forge"
+	quest.7FE5675910495FFF.quest_desc: [
+		"Four TNT and four Blocks of Industrial Iron. In this pack you can use four &6Depth Charges&r from Hybrid Aquatic instead of the TNT."
+		""
+		"An Underwater Mine mounted on a physics contraption goes off when someone or a boat gets too close. The Sonar shows it on the map. &cDo not leave mines in shared waters.&r"
+	]
+	quest.7FE5675910495FFF.title: "Sea Mine"
+	quest.7FFF9E4C56185507.quest_desc: [
+		"Put a jet boots upgrade into &6Pneumatic Boots&r. Hold jump and you fly where you are looking, as long as the compressed air lasts."
+		""
+		"The first tier needs an Industrial Mechanism, the third a &6Logic&r one and the fifth a &6Fusion&r one. Higher tiers give you hovering and almost creative-like flight."
+	]
+	quest.7FFF9E4C56185507.quest_subtitle: "PneumaticCraft, three thresholds"
+	quest.7FFF9E4C56185507.title: "Jet Boots"
 	task.15616852620F6EBB.title: "Copper Wire (any mod)"
 	task.159F24B5C976AA0F.title: "Uranium Ingot (any mod)"
 	task.207A8C6CA1F7E5A7.title: "Steel Plate (any mod)"
 	task.20940912D84820E6.title: "Steel Rod (any mod)"
+	task.216BDBFDCCC0834B.title: "Any legendary fish"
 	task.216E6E1F5B72B17D.title: "Block of Steel (any mod)"
+	task.2213FEAFD275BC21.title: "Any Starcatcher fish"
 	task.284E1FFAE276A1EB.title: "Blutonium Ingot (any mod)"
 	task.2AF3EADB4549B972.title: "Iron Sheet (any mod)"
 	task.2C135880BF613929.title: "Steel Ingot (any mod)"
 	task.4272CD75B98BEB3B.title: "Steel Ingot (any mod)"
+	task.5B7FF980E65CCCF3.title: "Any Starcatcher tackle box"
 	task.5C15BAF886F4CAF1.title: "Block of Steel (any mod)"
 	task.5EB5D59A9F3F0C03.title: "Yellorium Ingot (any mod)"
 	task.651904F3C58B89F5.title: "Nickel Ingot (any mod)"
+	task.6611ACDC247EA589.title: "Plastic Sheet (any mod)"
 	task.7B2FA0BD250EE7EB.title: "Bronze Ingot (any mod)"
+	task.7B3BB281FE55AD5C.title: "Any fisherman hat"
 }

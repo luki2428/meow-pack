@@ -1,7 +1,7 @@
 {
 	id: "1DCA4F66A9C2A042"
 	group: "1BA6F5E98B7D5A75"
-	order_index: 25
+	order_index: 28
 	filename: "automation"
 	icon: { id: "hostilenetworks:sim_chamber" }
 	default_hide_dependency_lines: false
@@ -118,7 +118,7 @@
 			x: 6.00d
 			y: 1.60d
 			optional: true
-			dependencies: ["1B1BDD0BC5C93ED8"]
+			dependencies: ["1B1BDD0BC5C93ED8", "1671340A5ACA245D"]
 			tasks: [{ id: "685BF0E012FA209E", type: "item", item: { count: 1, id: "pylons:harvester_pylon" }, count: 1L }, { id: "11B08AE7E68B3B1D", type: "item", item: { count: 1, id: "pylons:infusion_pylon" }, count: 1L }]
 			icon: { id: "pylons:infusion_pylon" }
 			rewards: [{ id: "278742E838458F56", type: "xp", xp: 25 }]

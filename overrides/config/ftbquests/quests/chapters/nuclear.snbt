@@ -1,7 +1,7 @@
 {
 	id: "27E034A55B11E324"
 	group: "79124BE20F43D124"
-	order_index: 27
+	order_index: 32
 	filename: "nuclear"
 	icon: { id: "mekanismgenerators:fission_reactor_casing" }
 	default_hide_dependency_lines: false
@@ -211,7 +211,7 @@
 			x: 12.50d
 			y: 5.00d
 			optional: true
-			dependencies: ["79E0867958B727FE"]
+			dependencies: ["79E0867958B727FE", "23D99A1B7599ED32"]
 			tasks: [{ id: "7725B20EC61B052A", type: "item", item: { count: 1, id: "powah:uraninite" }, count: 16L }, { id: "295C080DBD89BC6B", type: "item", item: { count: 1, id: "powah:reactor_starter" }, count: 36L }]
 			icon: { id: "powah:reactor_starter" }
 			rewards: [{ id: "2D001AFD44B5C90F", type: "xp", xp: 50 }]

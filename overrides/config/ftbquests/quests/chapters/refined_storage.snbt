@@ -1,7 +1,7 @@
 {
 	id: "4C6E436D832CC943"
 	group: "1BA6F5E98B7D5A75"
-	order_index: 23
+	order_index: 26
 	filename: "refined_storage"
 	icon: { id: "refinedstorage:controller" }
 	default_hide_dependency_lines: false

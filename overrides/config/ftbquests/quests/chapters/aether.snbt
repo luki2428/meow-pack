@@ -1,7 +1,7 @@
 {
 	id: "46CC931DDE370F26"
 	group: "6F8DDA68FC978434"
-	order_index: 46
+	order_index: 52
 	filename: "aether"
 	icon: { id: "aether:aether_grass_block" }
 	default_hide_dependency_lines: false

@@ -1,0 +1,219 @@
+{
+	id: "69A9ADFF0D5C87A1"
+	group: "6F8DDA68FC978434"
+	order_index: 54
+	filename: "hybrid_aquatic"
+	icon: { id: "hybrid_aquatic:diving_helmet" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "51B041F055FEE509", image: "meowsmp:textures/quests/banner_adventure.png", x: 7.60d, y: -6.00d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "362C616C3C4475EB", image: "hybrid_aquatic:item/anglerfish", x: 11.20d, y: -2.40d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+		{ id: "152F9D91256ACB98", image: "hybrid_aquatic:item/coelacanth", x: 0.00d, y: 2.60d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "7454960082F274D9"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["2B7008D5D604CE8F"]
+			tasks: [{ id: "460D6CAFBE70B1EF", type: "checkmark" }]
+			icon: { id: "hybrid_aquatic:starfish" }
+			rewards: [{ id: "4A5FB7C402AAF722", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 8 }, { id: "5C17E9D2CE55A79E", type: "xp", xp: 25 }]
+		}
+		{
+			id: "7A86A3660B36C170"
+			x: 2.20d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["7454960082F274D9"]
+			tasks: [{ id: "2474810D7BE756A8", type: "item", item: { count: 1, id: "hybrid_aquatic:diving_helmet" }, count: 1L }, { id: "4A4A45A4677BE1D8", type: "item", item: { count: 1, id: "hybrid_aquatic:diving_suit" }, count: 1L }, { id: "6FAF182D5ACD16F8", type: "item", item: { count: 1, id: "hybrid_aquatic:diving_leggings" }, count: 1L }, { id: "21666014E6D3AA70", type: "item", item: { count: 1, id: "hybrid_aquatic:diving_boots" }, count: 1L }]
+			icon: { id: "hybrid_aquatic:diving_suit" }
+			rewards: [{ id: "283EC780F9248FC6", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 16 }, { id: "15D0EF832DBE49A5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "47036038C69D84FF"
+			x: 2.20d
+			y: 2.20d
+			optional: true
+			dependencies: ["7A86A3660B36C170"]
+			tasks: [{ id: "59E033EEC83DCEFE", type: "item", item: { count: 1, id: "hybrid_aquatic:diving_weight" }, count: 1L }]
+			rewards: [{ id: "76DD8F21AB65932B", type: "xp", xp: 25 }]
+		}
+		{
+			id: "78DE75D332438D78"
+			x: 4.60d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["7A86A3660B36C170"]
+			tasks: [{ id: "4FD271CD558D33E2", type: "item", item: { count: 1, id: "hybrid_aquatic:pearl" }, count: 4L }, { id: "45FC8A4A7E53E7CA", type: "item", item: { count: 1, id: "hybrid_aquatic:black_pearl" }, count: 1L }]
+			icon: { id: "hybrid_aquatic:black_pearl" }
+			rewards: [{ id: "7B52C0C45CAA1BDB", type: "item", item: { count: 1, id: "hybrid_aquatic:black_pearl" }, count: 1 }, { id: "195CAEBAB4DCECB6", type: "xp", xp: 50 }]
+		}
+		{
+			id: "79031E1EDE72D00A"
+			x: 0.00d
+			y: -2.40d
+			dependencies: ["7454960082F274D9"]
+			tasks: [{ id: "10FE6A7F92ED6AF6", type: "item", item: { count: 1, id: "hybrid_aquatic:coral_chunk" }, count: 4L }, { id: "6A6781C805699268", type: "item", item: { count: 1, id: "hybrid_aquatic:coral_pickaxe" }, count: 1L }]
+			icon: { id: "hybrid_aquatic:coral_pickaxe" }
+			rewards: [{ id: "1CDDD3798994FA84", type: "item", item: { count: 1, id: "minecraft:nautilus_shell" }, count: 2 }, { id: "6BBAD61219D15D8E", type: "xp", xp: 50 }]
+		}
+		{
+			id: "68A6DBF84592B157"
+			x: 2.40d
+			y: -2.20d
+			dependencies: ["7454960082F274D9"]
+			tasks: [{ id: "2F53DF904664CECE", type: "checkmark" }]
+			icon: { id: "hybrid_aquatic:oak_crate" }
+			rewards: [{ id: "499C292CAE537FCD", type: "item", item: { count: 1, id: "minecraft:brush" }, count: 1 }, { id: "5BD7B3F01D33C318", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2631918ADA1C3237"
+			x: 7.00d
+			y: -1.40d
+			dependencies: ["78DE75D332438D78", "68A6DBF84592B157"]
+			tasks: [{ id: "3A997052A4812171", type: "item", item: { count: 1, id: "hybrid_aquatic:diving_armor_upgrade_template" }, count: 1L }]
+			rewards: [{ id: "12FBB3A14AD959CC", type: "item", item: { count: 1, id: "minecraft:prismarine_shard" }, count: 14 }, { id: "2F2F5AB4517242F7", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3C4C84F0FAE002F4"
+			x: 9.40d
+			y: -1.40d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["2631918ADA1C3237"]
+			tasks: [{ id: "3C4016348506B6F6", type: "item", item: { count: 1, id: "hybrid_aquatic:reinforced_diving_helmet" }, count: 1L }, { id: "7BE4E3D83D2DBAAB", type: "item", item: { count: 1, id: "hybrid_aquatic:reinforced_diving_suit" }, count: 1L }, { id: "6DF42F74D6492A32", type: "item", item: { count: 1, id: "hybrid_aquatic:reinforced_diving_leggings" }, count: 1L }, { id: "44CDCDCC611AB776", type: "item", item: { count: 1, id: "hybrid_aquatic:reinforced_diving_boots" }, count: 1L }]
+			icon: { id: "hybrid_aquatic:reinforced_diving_helmet" }
+			rewards: [{ id: "4A968CF013493C9F", type: "item", item: { count: 1, id: "minecraft:prismarine_crystals" }, count: 8 }, { id: "23A874F204278F62", type: "xp", xp: 100 }]
+		}
+		{
+			id: "76452D1D12D233BD"
+			x: 9.40d
+			y: -3.20d
+			optional: true
+			dependencies: ["2631918ADA1C3237"]
+			tasks: [{ id: "7D830442494AD880", type: "item", item: { count: 1, id: "hybrid_aquatic:glowstick" }, count: 8L }, { id: "27BFAE8BF2D5CEC9", type: "item", item: { count: 1, id: "hybrid_aquatic:glowing_diving_helmet" }, count: 1L }]
+			icon: { id: "hybrid_aquatic:glowstick" }
+			rewards: [{ id: "622F7B95E55F3EC3", type: "item", item: { count: 1, id: "hybrid_aquatic:glowslime" }, count: 4 }, { id: "254C1CC1A7C9CE03", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5BE74D3E17CD58A2"
+			x: 7.00d
+			y: -3.20d
+			dependencies: ["78DE75D332438D78", "783379A759249E6B"]
+			tasks: [{ id: "55A32B81A0C8D7EA", type: "item", item: { count: 1, id: "aquaculture:neptunium_ingot" }, count: 1L }]
+			rewards: [{ id: "3B0AD020253282DE", type: "item", item: { count: 1, id: "hybrid_aquatic:black_pearl" }, count: 2 }, { id: "1DEBBBCA68EF0A59", type: "xp", xp: 100 }]
+		}
+		{
+			id: "7B388553A1D73FDA"
+			x: 4.60d
+			y: 2.20d
+			dependencies: ["7A86A3660B36C170"]
+			tasks: [{ id: "44A40FA1D1522F04", type: "item", item: { count: 1, id: "hybrid_aquatic:sulfur" }, count: 16L }]
+			rewards: [{ id: "5329E522DF8CD4F4", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 8 }, { id: "46F7979EA68B0738", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1CFF44AB088907B4"
+			x: 4.60d
+			y: 4.20d
+			optional: true
+			dependencies: ["7B388553A1D73FDA"]
+			tasks: [{ id: "21F2805C47C0D3C2", type: "item", item: { count: 1, id: "hybrid_aquatic:depth_charge" }, count: 4L }]
+			rewards: [{ id: "5C356C760EADC72C", type: "item", item: { count: 1, id: "hybrid_aquatic:sulfur" }, count: 8 }, { id: "7D61B87B3ABE32B7", type: "xp", xp: 25 }]
+		}
+		{
+			id: "41BFB5EB5BF5EFB8"
+			x: 7.00d
+			y: 2.20d
+			dependencies: ["7A86A3660B36C170"]
+			tasks: [{ id: "25675D6075A9003D", type: "item", item: { count: 1, id: "hybrid_aquatic:shark_tooth" }, count: 3L }, { id: "144AC2D8F9ED949F", type: "item", item: { count: 1, id: "minecraft:trident" }, count: 1L }]
+			icon: { id: "hybrid_aquatic:shark_tooth" }
+			rewards: [{ id: "149270F8DE6F446A", type: "item", item: { count: 1, id: "minecraft:prismarine_shard" }, count: 16 }, { id: "349F87B9CBEB4D92", type: "xp", xp: 100 }]
+		}
+		{
+			id: "2FD5837BFBB7898B"
+			x: 4.60d
+			y: -4.00d
+			optional: true
+			dependencies: ["68A6DBF84592B157"]
+			tasks: [{ id: "11ACB0BA725486FD", type: "item", item: { count: 1, id: "hybrid_aquatic:cooked_lobster_tail" }, count: 2L }, { id: "38F2184363592E4A", type: "item", item: { count: 1, id: "hybrid_aquatic:cooked_crab" }, count: 2L }]
+			icon: { id: "hybrid_aquatic:cooked_lobster" }
+			rewards: [{ id: "225C01004B3E130A", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 8 }, { id: "5C455B8C9DC79C41", type: "xp", xp: 25 }]
+		}
+		{
+			id: "28E679CBB22D4221"
+			x: 11.80d
+			y: 0.00d
+			dependencies: ["3C4C84F0FAE002F4"]
+			tasks: [{ id: "2E1CF18A4845B1D8", type: "item", item: { count: 1, id: "hybrid_aquatic:ominous_conch" }, count: 1L }]
+			rewards: [{ id: "5AEE3C4860926B24", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }, { id: "6944628386F9C8FC", type: "xp", xp: 75 }]
+		}
+		{
+			id: "11E0E7E4C727F1DE"
+			x: 14.20d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.60d
+			dependencies: ["28E679CBB22D4221"]
+			tasks: [{ id: "63F4A363DF73C164", type: "kill", entity: "hybrid_aquatic:shell_beast", value: 1L }]
+			icon: { id: "hybrid_aquatic:comically_large_nautilus_shell" }
+			rewards: [{ id: "1FE9E3C53456D230", type: "xp_levels", xp_levels: 5 }, { id: "2D23E9D2A63829BB", type: "xp", xp: 200 }]
+		}
+		{
+			id: "79F88E2ADF017C31"
+			x: 16.60d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["11E0E7E4C727F1DE"]
+			tasks: [{ id: "2963ABED403188BC", type: "item", item: { count: 1, id: "hybrid_aquatic:argonaut" }, count: 1L }]
+			rewards: [{ id: "7D4E93339A288E35", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 4 }, { id: "1588EC2453056490", type: "xp", xp: 150 }]
+		}
+		{
+			id: "52EAEAEF019E3ED7"
+			x: 11.80d
+			y: 2.20d
+			dependencies: ["68A6DBF84592B157", "3C4C84F0FAE002F4", "7A6136BCF42FC6CE"]
+			tasks: [{ id: "3C4B23A3FFF83640", type: "item", item: { count: 1, id: "hybrid_aquatic:ominous_hook" }, count: 1L }]
+			rewards: [{ id: "37E8FF3F53CEBFE5", type: "xp", xp: 75 }]
+		}
+		{
+			id: "3DB0FEE4E7057971"
+			x: 14.20d
+			y: 2.20d
+			shape: "hexagon"
+			size: 1.60d
+			dependencies: ["52EAEAEF019E3ED7"]
+			tasks: [{ id: "4408925DFFAA1513", type: "kill", entity: "hybrid_aquatic:karkinos", value: 1L }]
+			icon: { id: "hybrid_aquatic:karkinos_claw" }
+			rewards: [{ id: "20055588719F6B39", type: "xp_levels", xp_levels: 5 }, { id: "20D812C7E9EFE158", type: "xp", xp: 200 }]
+		}
+		{
+			id: "70A9CCED27B4E612"
+			x: 2.40d
+			y: -4.00d
+			optional: true
+			dependencies: ["79031E1EDE72D00A", "7A8CF472F0C13C06"]
+			tasks: [{ id: "5BB5448CE7B48A35", type: "checkmark" }]
+			icon: { id: "hybrid_aquatic:rose_coral" }
+			rewards: [{ id: "578DAE15CDFA6646", type: "xp", xp: 50 }]
+		}
+		{
+			id: "701DADD325177F86"
+			x: 16.60d
+			y: 2.20d
+			shape: "hexagon"
+			size: 1.40d
+			optional: true
+			dependencies: ["3DB0FEE4E7057971", "5CDCC2EA011B1BF9"]
+			tasks: [{ id: "467CD8ABB2AF1FD5", type: "item", item: { count: 1, id: "hybrid_aquatic_starcatcher_compat:trophy_hybridaquatic" }, count: 1L }]
+			rewards: [{ id: "264DA644943DD3AF", type: "xp_levels", xp_levels: 8 }, { id: "556E5E23431C4B76", type: "xp", xp: 300 }]
+		}
+	]
+}

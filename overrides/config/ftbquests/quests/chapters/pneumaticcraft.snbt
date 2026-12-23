@@ -1,7 +1,7 @@
 {
 	id: "6C68DD2D394DCFE9"
 	group: "38885BDA2FBCB3BE"
-	order_index: 18
+	order_index: 20
 	filename: "pneumaticcraft"
 	icon: { id: "pneumaticcraft:air_compressor" }
 	default_hide_dependency_lines: false
@@ -139,7 +139,7 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.30d
-			dependencies: ["44446EF81C0BA8F0"]
+			dependencies: ["44446EF81C0BA8F0", "713B4EF38CA945D1"]
 			tasks: [{ id: "2FA0D1C26BF32B82", type: "item", item: { count: 1, id: "pneumaticcraft:printed_circuit_board" }, count: 2L }]
 			rewards: [{ id: "695035D5499A5C0D", type: "item", item: { count: 1, id: "pneumaticcraft:plastic" }, count: 8 }, { id: "3154A50259641080", type: "xp", xp: 100 }]
 		}
@@ -147,7 +147,7 @@
 			id: "696A7E9ED614219B"
 			x: 14.00d
 			y: -1.60d
-			dependencies: ["3F8DD9EEE696C57E"]
+			dependencies: ["3F8DD9EEE696C57E", "23D99A1B7599ED32"]
 			tasks: [{ id: "10AF187D4A3EF8EB", type: "item", item: { count: 1, id: "pneumaticcraft:drone" }, count: 1L }, { id: "7F5818776F99DABA", type: "item", item: { count: 1, id: "pneumaticcraft:programmer" }, count: 1L }]
 			icon: { id: "pneumaticcraft:drone" }
 			rewards: [{ id: "57D3CBA4868A05CE", type: "xp", xp: 75 }]

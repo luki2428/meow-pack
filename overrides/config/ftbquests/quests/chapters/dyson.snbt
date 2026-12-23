@@ -1,0 +1,113 @@
+{
+	id: "5E55003D29251BFF"
+	group: "79124BE20F43D124"
+	order_index: 36
+	filename: "dyson"
+	icon: { id: "dysoncubeproject:solar_sail" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "4DFC6D427A87CD63", image: "meowsmp:textures/quests/banner_age6.png", x: 5.00d, y: -4.20d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "35C89A81D0801828", image: "dysoncubeproject:item/solar_sail", x: 4.00d, y: -1.80d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+		{ id: "4C384C2FEFA847E2", image: "kubejs:item/fusion_mechanism", x: 6.00d, y: -1.80d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "7FE24FA437DDB545"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["6C770C56FC06607C"]
+			tasks: [{ id: "1B24ADAF6FD767F7", type: "checkmark" }]
+			icon: { id: "dysoncubeproject:solar_sail" }
+			rewards: [{ id: "41584B6E8FC905F2", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7B8F661B3B8129EE"
+			x: 2.00d
+			y: 1.10d
+			dependencies: ["7FE24FA437DDB545"]
+			tasks: [{ id: "413491D2A9C2EBA1", type: "item", item: { count: 1, id: "dysoncubeproject:beam" }, count: 4L }]
+			rewards: [{ id: "295BE5BBA0717B53", type: "item", item: { count: 1, id: "minecraft:iron_block" }, count: 4 }, { id: "39D9433241F0AA06", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7EBF887C0158B61A"
+			x: 2.00d
+			y: -1.10d
+			dependencies: ["7FE24FA437DDB545"]
+			tasks: [{ id: "6A0BCA3F57A2A336", type: "item", item: { count: 1, id: "dysoncubeproject:solar_sail" }, count: 16L }]
+			rewards: [{ id: "47F240FB746A3A57", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16 }, { id: "26557F2426DDBDF7", type: "xp", xp: 50 }]
+		}
+		{
+			id: "19668C43B7D7C146"
+			x: 4.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["7B8F661B3B8129EE", "7EBF887C0158B61A"]
+			tasks: [{ id: "1CD4D39D71F76DC4", type: "item", item: { count: 1, id: "dysoncubeproject:em_railejector_controller" }, count: 1L }]
+			rewards: [{ id: "5D9AA116F5BC2EBF", type: "xp_levels", xp_levels: 3 }, { id: "5319672A12F17580", type: "xp", xp: 100 }]
+		}
+		{
+			id: "3F2ECD223A910F77"
+			x: 6.00d
+			y: 0.00d
+			dependencies: ["19668C43B7D7C146"]
+			tasks: [{ id: "4A3F6053D1E13AED", type: "checkmark" }]
+			icon: { id: "dysoncubeproject:em_railejector_controller" }
+			rewards: [{ id: "7E591F37750E12BA", type: "item", item: { count: 1, id: "dysoncubeproject:solar_sail" }, count: 6 }, { id: "46BD53F72CA86E60", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2761B96747AFAB1F"
+			x: 8.00d
+			y: 1.10d
+			dependencies: ["3F2ECD223A910F77"]
+			tasks: [{ id: "69D1147310283DE8", type: "item", item: { count: 1, id: "dysoncubeproject:beam_package" }, count: 2L }, { id: "7ABB3C0970A62F4F", type: "item", item: { count: 1, id: "dysoncubeproject:solar_sail_package" }, count: 6L }]
+			icon: { id: "dysoncubeproject:solar_sail_package" }
+			rewards: [{ id: "53B66EFC889F46F1", type: "xp", xp: 75 }]
+		}
+		{
+			id: "17BD65E15D08A1D8"
+			x: 10.00d
+			y: 1.10d
+			optional: true
+			dependencies: ["2761B96747AFAB1F"]
+			tasks: [{ id: "2C73F3F7B5B69163", type: "checkmark" }]
+			icon: { id: "mekanism:ultimate_energy_cube" }
+			rewards: [{ id: "40D8C6DF9C2229A7", type: "xp", xp: 75 }]
+		}
+		{
+			id: "6C427430C67D7B30"
+			x: 8.00d
+			y: -1.10d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["3F2ECD223A910F77"]
+			tasks: [{ id: "13F63179AE322DBF", type: "item", item: { count: 1, id: "dysoncubeproject:ray_receiver_controller" }, count: 1L }]
+			rewards: [{ id: "32C17957A3A6BA0D", type: "xp_levels", xp_levels: 3 }, { id: "54152ADD59B4D613", type: "xp", xp: 100 }]
+		}
+		{
+			id: "6F1C18DDBFAA90FC"
+			x: 10.00d
+			y: -1.10d
+			optional: true
+			dependencies: ["6C427430C67D7B30"]
+			tasks: [{ id: "345CBD22C2173597", type: "checkmark" }]
+			icon: { id: "minecraft:player_head" }
+			rewards: [{ id: "13D25DEC6FF557AA", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7669D88597581945"
+			x: 12.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["2761B96747AFAB1F", "6C427430C67D7B30"]
+			tasks: [{ id: "13AB857DA495F528", type: "item", item: { count: 1, id: "dysoncubeproject:beam_package" }, count: 11L }, { id: "362A1A0741231C9E", type: "item", item: { count: 1, id: "dysoncubeproject:solar_sail_package" }, count: 32L }]
+			icon: { id: "dysoncubeproject:beam_package" }
+			rewards: [{ id: "50E434C968C547B6", type: "xp_levels", xp_levels: 5 }, { id: "61299422044BC13B", type: "xp", xp: 200 }]
+		}
+	]
+}

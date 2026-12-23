@@ -1,7 +1,7 @@
 {
 	id: "69BB8F8E4E7E6154"
 	group: "2CD8268861E0B958"
-	order_index: 40
+	order_index: 46
 	filename: "enchanting"
 	icon: { id: "minecraft:enchanting_table" }
 	default_hide_dependency_lines: false

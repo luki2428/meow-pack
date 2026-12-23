@@ -1,0 +1,28 @@
+{
+  "entity": "born_in_chaos_v1:fallen_chaos_knight",
+  "variants": [],
+  "name_color": "#8C7B94",
+  "display": {},
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meowsmp.fallen_chaos_knight",
+  "fabricator_drops": [
+    {
+      "id": "born_in_chaos_v1:pieceofdarkmetal",
+      "count": 24
+    },
+    {
+      "id": "born_in_chaos_v1:seedof_chaos",
+      "count": 4
+    },
+    {
+      "id": "born_in_chaos_v1:dark_upgrade",
+      "count": 1
+    }
+  ]
+}

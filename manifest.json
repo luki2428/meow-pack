@@ -1,5 +1,5 @@
 {
-  "version": "0.2.2",
+  "version": "1.0.0",
   "minecraft": "1.21.1",
   "java": {
     "majorVersion": 21,
@@ -50,6 +50,18 @@
       "id": "entity-culling",
       "name": "Entity Culling",
       "description": "Nie rysuje mobów i bloków ukrytych za ścianami, co poprawia wydajność w dużych bazach.",
+      "default": false
+    },
+    {
+      "id": "shine",
+      "name": "Shine: VFX",
+      "description": "Poświata wokół świecących bloków, kolorowe światło i inne efekty wizualne bez shaderów. Gdy w Iris działa paczka shaderów, Shine sam wyłącza poświatę.",
+      "default": false
+    },
+    {
+      "id": "spatial-gui",
+      "name": "Spatial GUI",
+      "description": "Pokazuje ekwipunek i okna pojemników jako płaszczyznę 3D zamiast płaskiego ekranu.",
       "default": false
     }
   ],
@@ -1383,6 +1395,105 @@
       "sha512": "ddbcc16052cf1ae9868b771cecce043a85714a09ad37ceb283c40c0901445fcd4ec19bf8e07356bd199e758d4eea527b1de4b9f4a7d448a276f20097ad0d436f",
       "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
       "size": 152516392
+    },
+    {
+      "path": "mods/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+      "sha512": "3f88a8f19e52bfb5a2be4a05209836ec796443354b939d45c3b5ba2d6659a514a633923d9e678fea5b43aae37f9ff1e437caf4e331b56d21f0c88504887407cd",
+      "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/KM1ZKFXI/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+      "size": 223299
+    },
+    {
+      "path": "mods/born_in_chaos__Neoforge__1.21.1_1.7.6.jar",
+      "sha512": "69310fffb1d60f27c75ece2bf2f6feb06f9b364cd772917544fad06cacf24b195f838c6fc3807ca8d5ae84675fb08db59179ced4d18de71b9b7d8ddabe4b0fe7",
+      "url": "https://cdn.modrinth.com/data/1kcHy4de/versions/ttcWWp3r/born_in_chaos_%5BNeoforge%5D_1.21.1_1.7.6.jar",
+      "size": 11842184
+    },
+    {
+      "path": "mods/fancytabsections-7.0-NEOFORGE-1.21.1.jar",
+      "sha512": "9908f91c279f1014e04e2492b1b978087dcc567b4f26628bd40190a44827ebf8e576ff3cf297679c16536b15dc06871c5354c197a399d43b28ca27eef78d61bd",
+      "url": "https://cdn.modrinth.com/data/K0NYarUG/versions/eYkZTDV9/fancytabsections-7.0-NEOFORGE-1.21.1.jar",
+      "size": 117791
+    },
+    {
+      "path": "mods/hapi-neoforge-1.21.1-1.2.1.jar",
+      "sha512": "0ad22b66609299ccad59b46ee983af5d1e613fe142646cfcaa3b88952f179422c6a39e068007e65d692f92c5c6c392a51626f62b79ad1d92a2f8f1f160d9f167",
+      "url": "https://cdn.modrinth.com/data/yv9f5EAG/versions/OtU8hJkr/hapi-neoforge-1.21.1-1.2.1.jar",
+      "size": 725135
+    },
+    {
+      "path": "mods/hybrid_aquatic-neoforge-1.21.1-1.7.5.jar",
+      "sha512": "f4a1df076705d13fe94ef584633ec904d3ddf4df636a6fbb758bc70c47f9fa4ec70ede94f3eebe5639552c3126befb834c51fd700c757d5a74c63f5317e6cd76",
+      "url": "https://cdn.modrinth.com/data/HH4FjUqN/versions/pcVzvhyp/hybrid_aquatic-neoforge-1.21.1-1.7.5.jar",
+      "size": 7388926
+    },
+    {
+      "path": "mods/hybrid_aquatic_starcatcher_compat-0.6.7.jar",
+      "sha512": "0bfbaa4578d067c178b2bbc6d830d9fe1a10284f35a38ed6b57c73bc468416774d0b1cd34aca379237cdd4898565fb42f4a4d8e78cf9c106c671b2faaa9b156c",
+      "url": "https://cdn.modrinth.com/data/onrvj8TH/versions/uqyLRJ7g/hybrid_aquatic_starcatcher_compat-0.6.7.jar",
+      "size": 459762
+    },
+    {
+      "path": "mods/libtooltips-4.0-NEOFORGE-1.21.1.jar",
+      "sha512": "efb55fabc2a0a8ecaa3600e1b8057c555b0a0baa2f2e3e2835672ec815cb10f8ce7a50d6be76c5a4b22b35765af03aad98704eaa4e0cbd035c1e68a021b01c5a",
+      "url": "https://cdn.modrinth.com/data/L95W3cqk/versions/I0DS6GN6/libtooltips-4.0-NEOFORGE-1.21.1.jar",
+      "size": 99033
+    },
+    {
+      "path": "mods/selling_bin-2.0-NEOFORGE-1.21.1.jar",
+      "sha512": "01c77922d1da33620771586a56996f5e762698276c1cc1dacdd40422c7e2916272d162a1f148129ce7bd148b6c41a32ef5ef2c2398423b72ca5cb01a8cc93a34",
+      "url": "https://cdn.modrinth.com/data/niDbB1Li/versions/lJNLVw8K/selling_bin-2.0-NEOFORGE-1.21.1.jar",
+      "size": 1101262
+    },
+    {
+      "path": "mods/shine-2.0.2+1.21.1-neoforge.jar",
+      "sha512": "ae41aaf9ba7c899db9bd101c6b4775f0f3b0168246252e8f47b5503918264730c964ecd3fd586e1874a65722dd85523e1e8f10974c14be51f19a6a3763cbff03",
+      "url": "https://cdn.modrinth.com/data/uQgWIE6A/versions/NIs6Jbhy/shine-2.0.2%2B1.21.1-neoforge.jar",
+      "size": 421603,
+      "optional": "shine"
+    },
+    {
+      "path": "mods/spatial-gui-1.13.3+1.21.1-neoforge.jar",
+      "sha512": "b27faef2b91780d741cc1a4ff43f96ce7845772361695c4f54074f3433e39099bfcdd96838b4f4233d5a9d221852bdb29514480df6a53dd282e866274cb551f1",
+      "url": "https://cdn.modrinth.com/data/zLBn2IE4/versions/NxKe9bTc/spatial-gui-1.13.3%2B1.21.1-neoforge.jar",
+      "size": 317239,
+      "optional": "spatial-gui"
+    },
+    {
+      "path": "mods/starcatcher-5.4-NEOFORGE-1.21.1.jar",
+      "sha512": "5e7714d37e6c4ac2936bf0bcabb99044e2ffd6e20dbb1b824fcea2fd04c93572040acd07a93f35ad671e3fb2964be0008701e6dcecadfc2805cc89b42cb0ff2d",
+      "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/F3Muk6Sw/starcatcher-5.4-NEOFORGE-1.21.1.jar",
+      "size": 6279169
+    },
+    {
+      "path": "mods/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
+      "sha512": "9e1b7100fba1fac7ecd0b41cc00578ef3d4ab22a8feb339c5cb9a94ef2b0943998ee03442d03720ec49f7aad2c4a489f1e9affc827e8ad22f1c16189dcce6b10",
+      "url": "https://cdn.modrinth.com/data/NCXwQVxD/versions/OZ6csWct/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
+      "size": 943331
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "size": 1118651,
+      "optional": "spatial-gui"
+    },
+    {
+      "path": "mods/create_submarine-3.4.8.jar",
+      "sha512": "5e573aee265da263ddf183dc809c5ccb4fdd2b9d66663ba1edde17df8152ee3cae65d7c89f756282bdf4bdce4d87c607df8eeccd20354a069aef95ca3ee2e6c7",
+      "url": "https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar",
+      "size": 12435647
+    },
+    {
+      "path": "mods/trashcans-1.1.3-neoforge-mc1.21.jar",
+      "sha512": "77a3e59ae187093c4b61449ea9f7dd7408f477a7d351388d571a4b658bd6b4613acae66601e9e31f5c42692d3f285344ed8de67b2e950ef6e97ec84aee50d75f",
+      "url": "https://cdn.modrinth.com/data/4QrnfueM/versions/IxjpMV65/trashcans-1.1.3-neoforge-mc1.21.jar",
+      "size": 173358
+    },
+    {
+      "path": "mods/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "sha512": "4791dddc6932a74c28a5e58b51865c09a6be0715bf235eb4d95a050a9130b4013cf4883d35f7c7ccea6997534a0e3cd0e5ec59b79acc8ce01f52d230d476a889",
+      "url": "https://cdn.modrinth.com/data/wQfMUdZT/versions/us0gze50/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "size": 156588
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
 	id: "10F8FEFAF304962D"
 	group: "38885BDA2FBCB3BE"
-	order_index: 15
+	order_index: 17
 	filename: "enderio"
 	icon: { id: "enderio:alloy_smelter" }
 	default_hide_dependency_lines: false

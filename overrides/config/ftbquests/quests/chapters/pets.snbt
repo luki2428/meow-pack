@@ -1,0 +1,164 @@
+{
+	id: "114CC0E7C3C1F42C"
+	group: "1F87C288DC34E475"
+	order_index: 59
+	filename: "pets"
+	icon: { id: "inventorypets:pet_wolf" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "1810A84C9C35EFB8", image: "meowsmp:textures/quests/banner_home.png", x: 6.00d, y: -5.40d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "2EC437F383BFAEFC", image: "inventorypets:item/chest_new", x: 0.00d, y: -2.00d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "2862AB24C799BA73", image: "inventorypets:item/cloud_new", x: 12.40d, y: -1.60d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "7E3BB4AE591A655C"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["27DFAA1C45847DAB"]
+			tasks: [{ id: "62749426F72E97FD", type: "checkmark" }]
+			icon: { id: "inventorypets:pet_wolf" }
+			rewards: [{ id: "29535E558E99F9D0", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 1 }, { id: "10E09E67D3BB2084", type: "xp", xp: 25 }]
+		}
+		{
+			id: "2F1DF6558D653EE8"
+			x: 2.00d
+			y: -3.20d
+			dependencies: ["7E3BB4AE591A655C"]
+			tasks: [{ id: "2054CF1F48248516", type: "item", item: { count: 1, id: "inventorypets:feed_bag" }, count: 1L }]
+			rewards: [{ id: "5AE101EFA8DB18EC", type: "item", item: { count: 1, id: "minecraft:leather" }, count: 4 }, { id: "170CF3D31CE13015", type: "xp", xp: 25 }]
+		}
+		{
+			id: "157C296384AC2B6E"
+			x: 2.00d
+			y: -1.60d
+			dependencies: ["7E3BB4AE591A655C"]
+			tasks: [{ id: "2F0455E32F3B666E", type: "item", item: { count: 1, id: "inventorypets:pet_wolf" }, count: 1L }, { id: "24C74365399244E4", type: "item", item: { count: 1, id: "inventorypets:pet_ocelot" }, count: 1L }]
+			icon: { id: "inventorypets:pet_wolf" }
+			rewards: [{ id: "7693E05872919674", type: "item", item: { count: 1, id: "minecraft:bone" }, count: 16 }, { id: "289BD8A1DB7FA409", type: "xp", xp: 50 }]
+		}
+		{
+			id: "134FD885CAA7CC10"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["7E3BB4AE591A655C"]
+			tasks: [{ id: "4F6F3D52832FD8BC", type: "item", item: { count: 1, id: "inventorypets:pet_squid" }, count: 1L }, { id: "74FD4DE7F4A1C8D0", type: "item", item: { count: 1, id: "inventorypets:pet_magma_cube" }, count: 1L }]
+			icon: { id: "inventorypets:pet_magma_cube" }
+			rewards: [{ id: "7C6FE8C2C888E68F", type: "item", item: { count: 1, id: "minecraft:quartz" }, count: 16 }, { id: "21926AFEE316F5B0", type: "xp", xp: 50 }]
+		}
+		{
+			id: "79C8CC9CE44FC961"
+			x: 2.00d
+			y: 1.60d
+			dependencies: ["7E3BB4AE591A655C"]
+			tasks: [{ id: "5C2B59C9EEA2731E", type: "item", item: { count: 1, id: "inventorypets:pet_chest" }, count: 1L }, { id: "5041CD391A6E3AE4", type: "item", item: { count: 1, id: "inventorypets:pet_crafting_table" }, count: 1L }]
+			icon: { id: "inventorypets:pet_chest" }
+			rewards: [{ id: "5116FDC87C09A65E", type: "item", item: { count: 1, id: "minecraft:oak_planks" }, count: 32 }, { id: "79FCCDA547434806", type: "xp", xp: 50 }]
+		}
+		{
+			id: "17162AE84E8A5E85"
+			x: 2.00d
+			y: 3.20d
+			optional: true
+			dependencies: ["7E3BB4AE591A655C"]
+			tasks: [{ id: "174C69DEF7C647EE", type: "item", item: { count: 1, id: "inventorypets:pet_cow" }, count: 1L }, { id: "54A83CA4B3947B62", type: "item", item: { count: 1, id: "inventorypets:pet_chicken" }, count: 1L }]
+			icon: { id: "inventorypets:pet_cow" }
+			rewards: [{ id: "7C4B71DDFE9B26DF", type: "item", item: { count: 1, id: "minecraft:wheat" }, count: 16 }, { id: "3EDE8BD4939EEC9A", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1105D0542A77A128"
+			x: 4.60d
+			y: -1.60d
+			dependencies: ["134FD885CAA7CC10", "23D99A1B7599ED32"]
+			tasks: [{ id: "79279325BF4C8B21", type: "item", item: { count: 1, id: "inventorypets:pet_pingot" }, count: 1L }]
+			rewards: [{ id: "179F3D359C16AD50", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16 }, { id: "1972EB689AFF066A", type: "xp", xp: 75 }]
+		}
+		{
+			id: "283BDB92AD18E0D4"
+			x: 4.60d
+			y: 0.00d
+			dependencies: ["134FD885CAA7CC10", "23D99A1B7599ED32"]
+			tasks: [{ id: "1F55EB3C842BD404", type: "item", item: { count: 1, id: "inventorypets:pet_loot" }, count: 1L }, { id: "10CCFA499CF0710A", type: "item", item: { count: 1, id: "inventorypets:pet_anvil" }, count: 1L }]
+			icon: { id: "inventorypets:pet_loot" }
+			rewards: [{ id: "14243E23AB45E206", type: "item", item: { count: 1, id: "minecraft:gold_nugget" }, count: 18 }, { id: "39EA4A1938A41261", type: "xp", xp: 75 }]
+		}
+		{
+			id: "6FC37D52636C809B"
+			x: 4.60d
+			y: 1.60d
+			optional: true
+			dependencies: ["134FD885CAA7CC10", "23D99A1B7599ED32"]
+			tasks: [{ id: "1FE78C7FE31002AE", type: "item", item: { count: 1, id: "inventorypets:pet_cheetah" }, count: 1L }]
+			rewards: [{ id: "6286184A9E7B5E2D", type: "item", item: { count: 1, id: "minecraft:beef" }, count: 16 }, { id: "3E6D094C08A468C2", type: "xp", xp: 50 }]
+		}
+		{
+			id: "29178D2BE4F31B9C"
+			x: 7.20d
+			y: -1.60d
+			dependencies: ["283BDB92AD18E0D4", "1671340A5ACA245D"]
+			tasks: [{ id: "47280568DCE241C4", type: "item", item: { count: 1, id: "inventorypets:pet_house" }, count: 1L }]
+			rewards: [{ id: "65C41F4DEF31BB0C", type: "xp", xp: 75 }]
+		}
+		{
+			id: "468C49D78C801357"
+			x: 7.20d
+			y: 1.60d
+			dependencies: ["283BDB92AD18E0D4", "1671340A5ACA245D"]
+			tasks: [{ id: "1BF6C2A387DE00BA", type: "item", item: { count: 1, id: "inventorypets:pet_nether_portal" }, count: 1L }, { id: "1F4CF196E74D462A", type: "item", item: { count: 1, id: "inventorypets:pet_end_portal" }, count: 1L }]
+			icon: { id: "inventorypets:pet_nether_portal" }
+			rewards: [{ id: "20824A34AABEAB53", type: "item", item: { count: 1, id: "minecraft:obsidian" }, count: 8 }, { id: "407175BD619D1418", type: "xp", xp: 75 }]
+		}
+		{
+			id: "23A8527ABC565222"
+			x: 7.20d
+			y: -3.20d
+			optional: true
+			dependencies: ["1105D0542A77A128"]
+			tasks: [{ id: "7E7FC9432C349540", type: "item", item: { count: 1, id: "inventorypets:pet_dingot" }, count: 1L }]
+			rewards: [{ id: "6BCBD817F9C47EA0", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 16 }, { id: "7D69B8048619EDC3", type: "xp", xp: 75 }]
+		}
+		{
+			id: "771774415A01C5AA"
+			x: 9.80d
+			y: -1.60d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["283BDB92AD18E0D4", "4E59EBEBF833162D", "2ACE9475D7105FED"]
+			tasks: [{ id: "190AB8C6C985AF12", type: "item", item: { count: 1, id: "inventorypets:pet_cloud" }, count: 1L }]
+			rewards: [{ id: "446185F62FD230ED", type: "item", item: { count: 1, id: "minecraft:quartz" }, count: 32 }, { id: "3926CA1007AE5648", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "392A685E14A6FFA6"
+			x: 9.80d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["283BDB92AD18E0D4", "4E59EBEBF833162D", "2ACE9475D7105FED"]
+			tasks: [{ id: "58416635825CCDD0", type: "item", item: { count: 1, id: "inventorypets:pet_slime" }, count: 1L }]
+			rewards: [{ id: "1736502C242162EA", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }, { id: "3504F3209171FCA4", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "5622B2F043031EDC"
+			x: 12.40d
+			y: 0.00d
+			optional: true
+			dependencies: ["771774415A01C5AA", "392A685E14A6FFA6"]
+			tasks: [{ id: "4AA831BAE0AFEF99", type: "item", item: { count: 1, id: "inventorypets:pet_black_hole" }, count: 1L }, { id: "13BF1B431E316D30", type: "item", item: { count: 1, id: "inventorypets:pet_sun" }, count: 1L }]
+			icon: { id: "inventorypets:pet_black_hole" }
+			rewards: [{ id: "1668C078BA1B06E7", type: "xp_levels", xp_levels: 5 }, { id: "76B53CF3462A7734", type: "xp", xp: 150 }]
+		}
+		{
+			id: "3F341EA539C07C76"
+			x: 12.40d
+			y: -3.20d
+			optional: true
+			dependencies: ["771774415A01C5AA"]
+			tasks: [{ id: "2A10DBA6EA64645F", type: "item", item: { count: 1, id: "inventorypets:pet_flying_saddle" }, count: 1L }]
+			rewards: [{ id: "74F7F8E6C4B796CD", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 2 }, { id: "7B974AF1943A7261", type: "xp", xp: 100 }]
+		}
+	]
+}

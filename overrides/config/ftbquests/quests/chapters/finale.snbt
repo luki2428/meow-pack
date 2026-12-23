@@ -1,7 +1,7 @@
 {
 	id: "6040B4B0632254C0"
 	group: "5EB5D9AB5BA7941E"
-	order_index: 33
+	order_index: 39
 	filename: "finale"
 	icon: { id: "kubejs:meow_star" }
 	default_hide_dependency_lines: false

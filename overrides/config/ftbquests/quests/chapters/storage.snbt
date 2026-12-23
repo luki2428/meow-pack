@@ -1,7 +1,7 @@
 {
 	id: "2EC1578C3B4C18D3"
 	group: "1F87C288DC34E475"
-	order_index: 48
+	order_index: 57
 	filename: "storage"
 	icon: { id: "sophisticatedbackpacks:diamond_backpack" }
 	default_hide_dependency_lines: false
@@ -27,7 +27,7 @@
 			id: "4CEC7EEA01C47414"
 			x: 0.00d
 			y: -2.60d
-			dependencies: ["5811E5F8C6C62971"]
+			dependencies: ["5811E5F8C6C62971", "4D19A9ECF1A7B1F4"]
 			tasks: [{ id: "5BBB56F13EBF601D", type: "item", item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }, count: 1L }]
 			rewards: [{ id: "7EC7FB5D8B449A98", type: "xp", xp: 50 }]
 		}

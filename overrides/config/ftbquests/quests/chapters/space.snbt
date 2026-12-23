@@ -1,7 +1,7 @@
 {
 	id: "745D435B19BEC3A8"
 	group: "79124BE20F43D124"
-	order_index: 29
+	order_index: 34
 	filename: "space"
 	icon: { id: "ad_astra:tier_1_rocket" }
 	default_hide_dependency_lines: false

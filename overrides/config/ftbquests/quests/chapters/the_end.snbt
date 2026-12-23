@@ -1,7 +1,7 @@
 {
 	id: "339D620B5FC53D66"
 	group: "5EB5D9AB5BA7941E"
-	order_index: 31
+	order_index: 37
 	filename: "the_end"
 	icon: { id: "minecraft:dragon_head" }
 	default_hide_dependency_lines: false

@@ -1,5 +1,11 @@
 [
   {
+    "id": "1.0.0",
+    "date": "2026-12-23",
+    "title": "Nowe mody w paczce",
+    "body": "- Nowe mody: Baubley Heart Canisters, Born in Chaos, Colorful Hearts, Create Deep Seas [BETA], Extreme sound muffler, Fancy Tab Sections i 9 innych\n- Nowe mody opcjonalne do włączenia w zakładce Paczka: Shine: VFX, Spatial GUI\n- Zmiany w questach\n- Zmiany w skryptach KubeJS\n- Zmiany w konfiguracji modów (10 plików)"
+  },
+  {
     "id": "0.2.2",
     "date": "2026-12-21",
     "title": "Nowe mody w paczce",

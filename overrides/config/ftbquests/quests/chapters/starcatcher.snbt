@@ -1,0 +1,248 @@
+{
+	id: "7E774801B0B3CB3F"
+	group: "1F87C288DC34E475"
+	order_index: 60
+	filename: "starcatcher"
+	icon: { id: "starcatcher:starcatcher_rod" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "2E6503ACF1D52A08", image: "meowsmp:textures/quests/banner_home.png", x: 7.20d, y: -6.80d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "74658223D0B5F870", image: "starcatcher:item/vesani", x: 11.60d, y: 3.00d, width: 1.30d, height: 1.30d, rotation: 0.0d }
+		{ id: "2443930B0DB6D6DC", image: "starcatcher:item/aurora", x: 0.00d, y: -2.40d, width: 1.30d, height: 1.30d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "19F80EF6138A0621"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["5419EBB781FC3CE4"]
+			tasks: [{ id: "7108D5014D56B8D8", type: "checkmark" }]
+			icon: { id: "starcatcher:starcatcher_guide" }
+			rewards: [{ id: "2C2C4902D0426622", type: "item", item: { count: 1, id: "minecraft:string" }, count: 4 }, { id: "157558CC8FB6DEC1", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6BC1B430A59AFC51"
+			x: 2.20d
+			y: 0.00d
+			dependencies: ["19F80EF6138A0621"]
+			tasks: [{ id: "15C749A90B80CEA8", type: "item", item: { count: 1, id: "starcatcher:starcatcher_rod" }, count: 1L }]
+			rewards: [{ id: "7EDAF22B280C6D89", type: "item", item: { count: 1, id: "starcatcher:worm" }, count: 8 }, { id: "3A00B2B15F088E62", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1E52BA32E7B42F18"
+			x: 4.40d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["6BC1B430A59AFC51"]
+			tasks: [{ id: "2213FEAFD275BC21", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(starcatcher:starcaught_fishable)" } }, count: 5L }]
+			icon: { id: "starcatcher:silverfin_pike" }
+			rewards: [{ id: "4446E29284F5DF76", type: "item", item: { count: 1, id: "starcatcher:worm" }, count: 8 }, { id: "159DF0D927184BB9", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1D33DBB5FF885A26"
+			x: 4.40d
+			y: -2.40d
+			optional: true
+			dependencies: ["1E52BA32E7B42F18"]
+			tasks: [{ id: "7A8A687F9649C218", type: "advancement", advancement: "starcatcher:perfect_catch", criterion: "" }]
+			icon: { id: "starcatcher:gold_hook" }
+			rewards: [{ id: "390CA553265730B1", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 4 }, { id: "4E193918A8836CFE", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7A6136BCF42FC6CE"
+			x: 6.80d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["1E52BA32E7B42F18"]
+			tasks: [{ id: "5B7FF980E65CCCF3", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(starcatcher:tackle_boxes)" } }, count: 1L }]
+			icon: { id: "starcatcher:tackle_box_blue" }
+			rewards: [{ id: "378C688D55643C8E", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 8 }, { id: "167A7F6BB9C4E38D", type: "xp", xp: 50 }]
+		}
+		{
+			id: "1876C4D15A5EF2F8"
+			x: 9.20d
+			y: -2.60d
+			dependencies: ["7A6136BCF42FC6CE"]
+			tasks: [{ id: "67F40A679C23197B", type: "item", item: { count: 1, id: "starcatcher:mossy_hook" }, count: 1L }, { id: "19769FF1DD299990", type: "item", item: { count: 1, id: "starcatcher:split_hook" }, count: 1L }]
+			icon: { id: "starcatcher:mossy_hook" }
+			rewards: [{ id: "161AF79D064065AC", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }, { id: "75FEB614FD64B1DD", type: "xp", xp: 25 }]
+		}
+		{
+			id: "659B3E08E3D09312"
+			x: 9.20d
+			y: -1.00d
+			dependencies: ["7A6136BCF42FC6CE"]
+			tasks: [{ id: "2DC128382B971963", type: "item", item: { count: 1, id: "starcatcher:steady_bobber" }, count: 1L }, { id: "1B0B5A6CC5D7D09D", type: "item", item: { count: 1, id: "starcatcher:clear_bobber" }, count: 1L }]
+			icon: { id: "starcatcher:steady_bobber" }
+			rewards: [{ id: "684A989A4BC53235", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 8 }, { id: "58891BF286F2C418", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5EFE09B7C2067AD5"
+			x: 9.20d
+			y: 0.60d
+			dependencies: ["7A6136BCF42FC6CE"]
+			tasks: [{ id: "7D11836E64D47015", type: "item", item: { count: 1, id: "starcatcher:worm" }, count: 16L }]
+			rewards: [{ id: "7883D8140C4EC98A", type: "item", item: { count: 1, id: "minecraft:bone_meal" }, count: 16 }, { id: "173DB63EEDF69C40", type: "xp", xp: 25 }]
+		}
+		{
+			id: "560F39F646A194DE"
+			x: 11.60d
+			y: -2.60d
+			dependencies: ["1876C4D15A5EF2F8", "3EB2523BC2404AAD"]
+			tasks: [{ id: "1D0D6F72BDB54D9C", type: "item", item: { count: 1, id: "starcatcher:amethyst_hook" }, count: 1L }]
+			rewards: [{ id: "134400EE7A69B61C", type: "item", item: { count: 1, id: "minecraft:magma_cream" }, count: 4 }, { id: "306473537EB69291", type: "xp", xp: 50 }]
+		}
+		{
+			id: "28E8D0E6EC10663C"
+			x: 14.00d
+			y: -2.60d
+			optional: true
+			dependencies: ["560F39F646A194DE"]
+			tasks: [{ id: "690BB2A4D0CF5FB0", type: "checkmark" }]
+			icon: { id: "minecraft:netherite_upgrade_smithing_template" }
+			rewards: [{ id: "193D11B1EA475B20", type: "xp", xp: 75 }]
+		}
+		{
+			id: "57D421B086B8DF35"
+			x: 11.60d
+			y: 0.60d
+			dependencies: ["5EFE09B7C2067AD5"]
+			tasks: [{ id: "24924EFC909F5F9A", type: "item", item: { count: 1, id: "starcatcher:legendary_bait" }, count: 4L }]
+			rewards: [{ id: "43DD314979D39066", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 1 }, { id: "7A90400D127E0746", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5CDCC2EA011B1BF9"
+			x: 14.00d
+			y: 0.60d
+			shape: "hexagon"
+			size: 1.60d
+			dependencies: ["57D421B086B8DF35"]
+			tasks: [{ id: "216BDBFDCCC0834B", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(starcatcher:legendary_fishes)" } }, count: 1L }]
+			icon: { id: "starcatcher:joel" }
+			rewards: [{ id: "120586F56A4A4E2D", type: "xp_levels", xp_levels: 3 }, { id: "436F80B42B7ABA8A", type: "xp", xp: 100 }]
+		}
+		{
+			id: "639F07103ED54402"
+			x: 16.40d
+			y: -0.40d
+			dependencies: ["5CDCC2EA011B1BF9"]
+			tasks: [{ id: "14C9BCEBCFAFCEC5", type: "item", item: { count: 1, id: "starcatcher:fish_radar" }, count: 1L }]
+			rewards: [{ id: "53E5E55BA411A5DC", type: "xp", xp: 75 }]
+		}
+		{
+			id: "737B8314D0EF0E9D"
+			x: 16.40d
+			y: 1.60d
+			optional: true
+			dependencies: ["5CDCC2EA011B1BF9"]
+			tasks: [{ id: "7C3BFDBD9212C439", type: "advancement", advancement: "starcatcher:anglers_might_effect", criterion: "" }]
+			icon: { id: "minecraft:brewing_stand" }
+			rewards: [{ id: "1A1767700825F90C", type: "xp", xp: 75 }]
+		}
+		{
+			id: "20F95F83FB4A3C80"
+			x: 2.20d
+			y: 4.40d
+			dependencies: ["1E52BA32E7B42F18"]
+			tasks: [{ id: "2AB5C31B983CF81E", type: "item", item: { count: 1, id: "starcatcher:pearl" }, count: 2L }]
+			rewards: [{ id: "787F225113DE83AA", type: "item", item: { count: 1, id: "minecraft:sand" }, count: 16 }, { id: "2A844410BDBC8DD5", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1817D5C26ACCFA79"
+			x: 0.00d
+			y: 4.40d
+			dependencies: ["20F95F83FB4A3C80"]
+			tasks: [{ id: "7B3BB281FE55AD5C", type: "item", item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "item_tag(starcatcher:hats)" } }, count: 1L }]
+			icon: { id: "starcatcher:fisherman_hat_yellow" }
+			rewards: [{ id: "4D543CEA442F7734", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 8 }, { id: "2A5571A6939C64DD", type: "xp", xp: 25 }]
+		}
+		{
+			id: "19372CC76AB43647"
+			x: 4.40d
+			y: 2.40d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["1E52BA32E7B42F18"]
+			tasks: [{ id: "49A588B6F91EDDAD", type: "item", item: { count: 1, id: "selling_bin:selling_bin" }, count: 1L }]
+			rewards: [{ id: "3A6F8F3708A0C86A", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 2 }, { id: "68AF41DE667B4B03", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5B69C67168CF815E"
+			x: 4.40d
+			y: 4.40d
+			optional: true
+			dependencies: ["19372CC76AB43647"]
+			tasks: [{ id: "76AFABDCC8BFE56A", type: "item", item: { count: 1, id: "starcatcher:fish_of_the_day_calendar" }, count: 1L }]
+			rewards: [{ id: "7FBB80C970BF97DA", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 2 }, { id: "7032EE8C96F6FF92", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5345E6E300911EE0"
+			x: 6.80d
+			y: 2.40d
+			dependencies: ["7A6136BCF42FC6CE"]
+			tasks: [{ id: "51F9361F5D1F0630", type: "item", item: { count: 1, id: "starcatcher:aquarium" }, count: 1L }]
+			rewards: [{ id: "48E12CC7F8A6DACE", type: "item", item: { count: 1, id: "minecraft:kelp" }, count: 8 }, { id: "24B508CD40595DD7", type: "xp", xp: 50 }]
+		}
+		{
+			id: "7E6578F0FF9B5BE8"
+			x: 6.80d
+			y: 4.40d
+			optional: true
+			dependencies: ["5345E6E300911EE0"]
+			tasks: [{ id: "4308666C0CBEBC2E", type: "item", item: { count: 1, id: "starcatcher:display" }, count: 1L }]
+			rewards: [{ id: "750DA70473CD5BD6", type: "xp", xp: 25 }]
+		}
+		{
+			id: "582720F6461BF423"
+			x: 2.20d
+			y: 2.40d
+			dependencies: ["1E52BA32E7B42F18", "31A088F6A7F7880E"]
+			tasks: [{ id: "34DFB81CEDE79E1D", type: "item", item: { count: 1, id: "starcatcher_delight:nigiri_common" }, count: 4L }, { id: "1EA41D7723EE3318", type: "item", item: { count: 1, id: "starcatcher_delight:hosomaki_common" }, count: 4L }]
+			icon: { id: "starcatcher_delight:nigiri_common" }
+			rewards: [{ id: "4D053B4056184F88", type: "item", item: { count: 1, id: "farmersdelight:rice" }, count: 16 }, { id: "265759F327A94D72", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6B42DBA43799C1C8"
+			x: 2.20d
+			y: -2.40d
+			dependencies: ["1E52BA32E7B42F18", "45BB5D3EBF82A9E4"]
+			tasks: [{ id: "55E0993A18103C37", type: "item", item: { count: 1, id: "starcatcher:phillipsfish" }, count: 1L }, { id: "5B72534F8732D201", type: "item", item: { count: 1, id: "starcatcher:valve" }, count: 1L }]
+			icon: { id: "starcatcher:cogtopus" }
+			rewards: [{ id: "46621EAB9FE16B59", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 8 }, { id: "6241AF7A14DF3F9A", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2140305A66FBED41"
+			x: 0.00d
+			y: 2.40d
+			optional: true
+			dependencies: ["1E52BA32E7B42F18"]
+			tasks: [{ id: "51619D36A3049993", type: "item", item: { count: 1, id: "starcatcher:tournament_stand" }, count: 1L }]
+			rewards: [{ id: "61A605BE8E05BA33", type: "item", item: { count: 1, id: "starcatcher:legendary_bait" }, count: 4 }, { id: "49BEF08A21F87A79", type: "xp", xp: 50 }]
+		}
+		{
+			id: "733D198D53D209F1"
+			x: 6.80d
+			y: -2.60d
+			dependencies: ["1E52BA32E7B42F18"]
+			tasks: [{ id: "6B959737B2AD9BDC", type: "item", item: { count: 1, id: "starcatcher:trophy_copper" }, count: 1L }]
+			rewards: [{ id: "192EDB9AF4A676F9", type: "item", item: { count: 1, id: "starcatcher:legendary_bait" }, count: 4 }, { id: "6DF482C49DB9C518", type: "xp", xp: 100 }]
+		}
+		{
+			id: "6D5CB7742EAB805D"
+			x: 11.60d
+			y: -4.40d
+			shape: "hexagon"
+			size: 1.40d
+			optional: true
+			dependencies: ["733D198D53D209F1", "5CDCC2EA011B1BF9"]
+			tasks: [{ id: "3EDAA955B1067F02", type: "item", item: { count: 1, id: "starcatcher:trophy_diamond" }, count: 1L }]
+			rewards: [{ id: "6D4DCE5532093AC9", type: "xp_levels", xp_levels: 10 }, { id: "31AD56E5E371C59B", type: "xp", xp: 300 }]
+		}
+	]
+}

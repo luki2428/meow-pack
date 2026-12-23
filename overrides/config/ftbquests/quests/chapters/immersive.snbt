@@ -1,7 +1,7 @@
 {
 	id: "4AFA7E8B2F313E47"
 	group: "3EC4F57E1C5A360B"
-	order_index: 8
+	order_index: 10
 	filename: "immersive"
 	icon: { id: "immersiveengineering:hammer" }
 	default_hide_dependency_lines: false

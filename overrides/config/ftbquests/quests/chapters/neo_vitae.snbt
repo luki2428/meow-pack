@@ -1,7 +1,7 @@
 {
 	id: "2CC7A02C273830A0"
 	group: "2CD8268861E0B958"
-	order_index: 37
+	order_index: 43
 	filename: "neo_vitae"
 	icon: { id: "neovitae:ara_vitae" }
 	default_hide_dependency_lines: false

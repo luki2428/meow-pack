@@ -1,0 +1,30 @@
+{
+  "entity": "born_in_chaos_v1:nightmare_stalker",
+  "variants": [],
+  "name_color": "#5B4B8A",
+  "display": {
+    "scale": 0.75
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meowsmp.nightmare_stalker",
+  "fabricator_drops": [
+    {
+      "id": "born_in_chaos_v1:nightmare_claw",
+      "count": 4
+    },
+    {
+      "id": "born_in_chaos_v1:monster_skin",
+      "count": 12
+    },
+    {
+      "id": "born_in_chaos_v1:pieceofdarkmetal",
+      "count": 12
+    }
+  ]
+}

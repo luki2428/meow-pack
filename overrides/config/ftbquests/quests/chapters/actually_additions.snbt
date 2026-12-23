@@ -1,7 +1,7 @@
 {
 	id: "26B7B934629FB04B"
 	group: "3EC4F57E1C5A360B"
-	order_index: 11
+	order_index: 13
 	filename: "actually_additions"
 	icon: { id: "actuallyadditions:atomic_reconstructor" }
 	default_hide_dependency_lines: false

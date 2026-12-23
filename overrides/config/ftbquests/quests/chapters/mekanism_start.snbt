@@ -1,7 +1,7 @@
 {
 	id: "10F14348D71B682B"
 	group: "3EC4F57E1C5A360B"
-	order_index: 9
+	order_index: 11
 	filename: "mekanism_start"
 	icon: { id: "mekanism:metallurgic_infuser" }
 	default_hide_dependency_lines: false
@@ -150,7 +150,7 @@
 			x: 7.50d
 			y: 3.60d
 			optional: true
-			dependencies: ["1E315BA14EA2C014"]
+			dependencies: ["1E315BA14EA2C014", "23D99A1B7599ED32"]
 			tasks: [{ id: "6996A0A3AB143147", type: "item", item: { count: 1, id: "mekanism:free_runners" }, count: 1L }]
 			rewards: [{ id: "527145205CEC961F", type: "xp", xp: 25 }]
 		}

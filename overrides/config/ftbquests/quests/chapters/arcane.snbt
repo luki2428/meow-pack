@@ -1,7 +1,7 @@
 {
 	id: "288AA7F7B19FBA27"
 	group: "2CD8268861E0B958"
-	order_index: 34
+	order_index: 40
 	filename: "arcane"
 	icon: { id: "kubejs:arcane_mechanism" }
 	default_hide_dependency_lines: false

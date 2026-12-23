@@ -1,7 +1,7 @@
 {
 	id: "6E7D1F8CBA13181E"
 	group: "2CD8268861E0B958"
-	order_index: 39
+	order_index: 45
 	filename: "productive_bees"
 	icon: { id: "productivebees:centrifuge" }
 	default_hide_dependency_lines: false

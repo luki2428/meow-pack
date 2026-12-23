@@ -1,7 +1,7 @@
 {
 	id: "37EB7CF65238EE92"
 	group: "38885BDA2FBCB3BE"
-	order_index: 13
+	order_index: 15
 	filename: "industrial"
 	icon: { id: "kubejs:industrial_mechanism" }
 	default_hide_dependency_lines: false

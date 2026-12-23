@@ -1,0 +1,114 @@
+{
+	id: "2A7E8B23ACA1549F"
+	group: "38885BDA2FBCB3BE"
+	order_index: 23
+	filename: "compact_machines"
+	icon: { id: "compactmachines:personal_shrinking_device" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "175380234DCE3826", image: "meowsmp:textures/quests/banner_age4.png", x: 8.00d, y: -4.20d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "2E0288AA3B5627E0", image: "kubejs:item/industrial_mechanism", x: 6.00d, y: -1.70d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "2135D14EBF3E220B", image: "kubejs:item/fusion_mechanism", x: 16.00d, y: -1.80d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "465D23EBAAF3C364"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["23D99A1B7599ED32"]
+			tasks: [{ id: "612AA2B747A8AD0A", type: "item", item: { count: 1, id: "compactmachines:wall" }, count: 16L }]
+			rewards: [{ id: "36C91BB7B76927ED", type: "item", item: { count: 1, id: "minecraft:polished_deepslate" }, count: 16 }, { id: "78B965C26E03CC42", type: "xp", xp: 25 }]
+		}
+		{
+			id: "41D65EE0A58A96BF"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["465D23EBAAF3C364"]
+			tasks: [{ id: "677A25A4965578C9", type: "item", item: { count: 1, id: "compactmachines:enlarging_module" }, count: 2L }, { id: "2B230D075B60047B", type: "item", item: { count: 1, id: "compactmachines:shrinking_module" }, count: 2L }]
+			icon: { id: "compactmachines:enlarging_module" }
+			rewards: [{ id: "55C0630862389501", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }, { id: "6458D319C428EF48", type: "xp", xp: 25 }]
+		}
+		{
+			id: "297D0E3C50864F82"
+			x: 4.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["41D65EE0A58A96BF"]
+			tasks: [{ id: "67BFAEA3282903F0", type: "item", item: { count: 1, id: "compactmachines:personal_shrinking_device" }, count: 1L }]
+			rewards: [{ id: "37E29B6E08207BF0", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3ECA888BA0D40D3A"
+			x: 6.00d
+			y: 0.00d
+			dependencies: ["297D0E3C50864F82"]
+			tasks: [{ id: "2F5E61C929CBD360", type: "item", item: { count: 1, id: "compactmachines:new_machine", components: { "compactmachines:room_template": "compactmachines:tiny", "compactmachines:machine_color": "#C95B13" } }, count: 1L, match_components: "fuzzy" }]
+			rewards: [{ id: "4A2868DB2D20956B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "418B24015FB9B4D3"
+			x: 8.00d
+			y: 0.00d
+			dependencies: ["3ECA888BA0D40D3A"]
+			tasks: [{ id: "3CA29364E20BD7E5", type: "item", item: { count: 1, id: "compactmachines:new_machine", components: { "compactmachines:room_template": "compactmachines:small", "compactmachines:machine_color": "#D4D2D2" } }, count: 1L, match_components: "fuzzy" }]
+			rewards: [{ id: "3A97C24D7FCCF7DB", type: "xp", xp: 50 }]
+		}
+		{
+			id: "286CF102CCFCD5CB"
+			x: 8.00d
+			y: -1.80d
+			dependencies: ["418B24015FB9B4D3"]
+			tasks: [{ id: "6F43C334CFFC0B99", type: "checkmark" }]
+			icon: { id: "fluxnetworks:flux_point" }
+			rewards: [{ id: "4CD310C81C917B64", type: "xp", xp: 25 }]
+		}
+		{
+			id: "7420991A6EB77469"
+			x: 10.00d
+			y: 0.00d
+			dependencies: ["418B24015FB9B4D3", "4084D5B3D0F7647F"]
+			tasks: [{ id: "5F09F5FDA9EF6B04", type: "item", item: { count: 1, id: "compactmachines:new_machine", components: { "compactmachines:room_template": "compactmachines:normal", "compactmachines:machine_color": "#FBF236" } }, count: 1L, match_components: "fuzzy" }]
+			rewards: [{ id: "1644E17406DD573C", type: "xp", xp: 75 }]
+		}
+		{
+			id: "595CB7E7413A4F99"
+			x: 10.00d
+			y: 1.80d
+			optional: true
+			dependencies: ["418B24015FB9B4D3", "1671340A5ACA245D"]
+			tasks: [{ id: "724B7A64C9B614CD", type: "item", item: { count: 1, id: "compactmachines:new_machine", components: { "compactmachines:room_template": "compactmachines:farming", "compactmachines:machine_color": "#00FF00" } }, count: 1L, match_components: "fuzzy" }]
+			rewards: [{ id: "5046292E2AF096A4", type: "item", item: { count: 1, id: "minecraft:bone_meal" }, count: 16 }, { id: "280A6F9900CB2622", type: "xp", xp: 75 }]
+		}
+		{
+			id: "7E49ECBFD0FB93CE"
+			x: 12.00d
+			y: 0.00d
+			dependencies: ["7420991A6EB77469", "4E59EBEBF833162D"]
+			tasks: [{ id: "275A4B4BAAEAC8AC", type: "item", item: { count: 1, id: "compactmachines:new_machine", components: { "compactmachines:room_template": "compactmachines:large", "compactmachines:machine_color": "#211B2E" } }, count: 1L, match_components: "fuzzy" }]
+			rewards: [{ id: "58B1A4F7186EE56F", type: "xp", xp: 75 }]
+		}
+		{
+			id: "6F5B9722DAFF8639"
+			x: 14.00d
+			y: 0.00d
+			dependencies: ["7E49ECBFD0FB93CE", "2614F154E0255B1F"]
+			tasks: [{ id: "23D19035A7FB5EB3", type: "item", item: { count: 1, id: "compactmachines:new_machine", components: { "compactmachines:room_template": "compactmachines:giant", "compactmachines:machine_color": "#43D6CD" } }, count: 1L, match_components: "fuzzy" }]
+			rewards: [{ id: "32812C2560980325", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5661BD0DFBC0BC3F"
+			x: 16.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["6F5B9722DAFF8639", "6C770C56FC06607C"]
+			tasks: [{ id: "4177115F392247F8", type: "item", item: { count: 1, id: "compactmachines:new_machine", components: { "compactmachines:room_template": "compactmachines:colossal", "compactmachines:machine_color": "#423F42" } }, count: 1L, match_components: "fuzzy" }]
+			rewards: [{ id: "403650E53A98F5FF", type: "xp_levels", xp_levels: 3 }, { id: "47A4A701EA5C9EAE", type: "xp", xp: 100 }]
+		}
+	]
+}

@@ -1,7 +1,7 @@
 {
 	id: "29EB764BB7659664"
 	group: "79124BE20F43D124"
-	order_index: 28
+	order_index: 33
 	filename: "fusion_power"
 	icon: { id: "mekanismgenerators:fusion_reactor_controller" }
 	default_hide_dependency_lines: false

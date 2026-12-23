@@ -7,6 +7,10 @@
 		"Stopy, kondensatory, przewody i maszyny dusz"
 	]
 	chapter.10F8FEFAF304962D.title: "Ender IO"
+	chapter.114CC0E7C3C1F42C.chapter_subtitle: [
+		"Mali pomocnicy na pasku szybkiego wyboru"
+	]
+	chapter.114CC0E7C3C1F42C.title: "Zwierzaki kieszonkowe"
 	chapter.12BEDA82D0A0E2AD.chapter_subtitle: [
 		"Źródło, glify, aparatura zaklinająca i Chimera Wildenów"
 	]
@@ -23,6 +27,10 @@
 		"Era cyfrowa: procesory, sieci danych, reaktory i pierwsze rakiety"
 	]
 	chapter.2061AB0D256FA464.title: "Mechanizm logiczny"
+	chapter.2628543C7F9EACAA.chapter_subtitle: [
+		"Od lotni do grawitacji: czym i kiedy polecisz"
+	]
+	chapter.2628543C7F9EACAA.title: "Latanie przez epoki"
 	chapter.26B7B934629FB04B.chapter_subtitle: [
 		"Czarny kwarc, laserowe kryształy i maszyny na każdą okazję"
 	]
@@ -59,6 +67,10 @@
 		"Reaktor fuzyjny, matryca indukcyjna, SPS i MekaPancerz"
 	]
 	chapter.29EB764BB7659664.title: "Fuzja i antymateria"
+	chapter.2A7E8B23ACA1549F.chapter_subtitle: [
+		"Całe hale schowane w jednym bloku"
+	]
+	chapter.2A7E8B23ACA1549F.title: "Kompaktowe maszyny"
 	chapter.2B2C657E3697B8B4.chapter_subtitle: [
 		"Create: mosiądz, lampy, aplikatory i montaż sekwencyjny"
 	]
@@ -107,6 +119,10 @@
 		"Meteoryty, procesory, sieć ME i autocrafting"
 	]
 	chapter.430D4F6CF76FEBEE.title: "Applied Energistics 2"
+	chapter.4526CF6DC7E3FBF1.chapter_subtitle: [
+		"Create Deep Seas: żagle, nurkowanie i suchy pokład pod wodą"
+	]
+	chapter.4526CF6DC7E3FBF1.title: "Statki i okręty podwodne"
 	chapter.46CC931DDE370F26.chapter_subtitle: [
 		"Portal z jasnogłazu, trzy lochy, Deep Aether i cytadela"
 	]
@@ -115,6 +131,10 @@
 		"Wither, Strażnik, potwory z Cataclysm i Najeźdźcy Apotheosis"
 	]
 	chapter.4A377D6E8AC0DF74.title: "Bossowie"
+	chapter.4A4E6F9D40FA8631.chapter_subtitle: [
+		"Baterie obrotów, pojazdy terenowe, kolejki górskie i organy"
+	]
+	chapter.4A4E6F9D40FA8631.title: "Dodatki do Create"
 	chapter.4AFA7E8B2F313E47.chapter_subtitle: [
 		"Koks, stal, druty wysokiego napięcia i wielkie maszyny"
 	]
@@ -135,10 +155,18 @@
 		"Drakonium, fuzja, rdzeń smoczy i chaos"
 	]
 	chapter.5691A5588D2BE8CB.title: "Draconic Evolution"
+	chapter.59E80437BDF013B8.chapter_subtitle: [
+		"ExtendedAE i AdvancedAE: większe maszyny i komputer kwantowy"
+	]
+	chapter.59E80437BDF013B8.title: "Sieć kwantowa"
 	chapter.5BB17144846B4149.chapter_subtitle: [
 		"Narzędzia, jedzenie i żelazo"
 	]
 	chapter.5BB17144846B4149.title: "Pierwsze dni"
+	chapter.5E55003D29251BFF.chapter_subtitle: [
+		"Żagle, belki i prąd prosto ze Słońca"
+	]
+	chapter.5E55003D29251BFF.title: "Sfera Dysona"
 	chapter.5F84CCB7F8B9E5C4.chapter_subtitle: [
 		"Kompasy, budowle z modów i bezpieczny powrót"
 	]
@@ -151,6 +179,10 @@
 		"Płomyki, kwarc i płomienny palnik"
 	]
 	chapter.629A2309BB30BE3D.title: "Wyprawa do Netheru"
+	chapter.62A71A3519F853A9.chapter_subtitle: [
+		"Mechanizmy hurtem i sprytniejsze receptury"
+	]
+	chapter.62A71A3519F853A9.title: "Linie produkcyjne"
 	chapter.642FD9ACD663E34F.chapter_subtitle: [
 		"Krew, duchy zemsty i relikwie z potworów"
 	]
@@ -159,6 +191,10 @@
 		"Create: koła, wały, prasa i pierwszy mechanizm"
 	]
 	chapter.686CC523D1C65110.title: "Pierwsze obroty"
+	chapter.69A9ADFF0D5C87A1.chapter_subtitle: [
+		"Hybrid Aquatic: rafy, rowy i to, co w nich mieszka"
+	]
+	chapter.69A9ADFF0D5C87A1.title: "Głębiny"
 	chapter.69BB8F8E4E7E6154.chapter_subtitle: [
 		"Apotheosis, Apothic Enchanting, Easy Magic i Create Enchantment Industry"
 	]
@@ -199,6 +235,14 @@
 		"Wieżyczki, pola siłowe i lasery"
 	]
 	chapter.7A08F80899072908.title: "Obrona bazy"
+	chapter.7E774801B0B3CB3F.chapter_subtitle: [
+		"Starcatcher: łowienie, w którym liczy się refleks"
+	]
+	chapter.7E774801B0B3CB3F.title: "Łowca gwiazd"
+	chapter.7F76DBA4579B5D34.chapter_subtitle: [
+		"Born in Chaos: potwory, mroczny metal i broń z ich kości"
+	]
+	chapter.7F76DBA4579B5D34.title: "Zrodzone w chaosie"
 	chapter_group.14808EF627CDB701.title: "Epoka I • Mechanika"
 	chapter_group.1BA6F5E98B7D5A75.title: "Epoka V • Era cyfrowa"
 	chapter_group.1F87C288DC34E475.title: "Dom i farma"
@@ -221,11 +265,14 @@
 	image.138B9681EDA215AB.title: "Oko Kresu prowadzi do twierdzy"
 	image.14287981F9115CD2.title: "Harmonogram kolejowy"
 	image.144619A0EF678328.title: "Stal golemów: składnik Gwiazdy Meow"
+	image.152F9D91256ACB98.title: "Latimeria, żywa skamielina z głębin"
 	image.1636648B581AC8DF.title: "Mechanizm indukcyjny"
+	image.17562CCD44C91F88.title: "Mechanizm fuzyjny: lot bez ograniczeń"
 	image.17EE66CCD711EF60.title: "Ostateczny układ sterowania: kryształy niotyczne Powah"
 	image.183B543CE6F3B8C5.title: "Super Chip AI: owoc kuźni atomowej"
 	image.18D15B0FEB8C786F.title: "Płynne doświadczenie: paliwo maszyn Create Enchantment Industry"
 	image.197628CCB6757A98.title: "Moduł nadawczy Mk3"
+	image.1A2172F1175C9F47.title: "Dwa mechanizmy arkanowe z jednego precyzyjnego"
 	image.1B10FE36D7C7D43E.title: "Mechanizm logiczny: kadłuby MV i HV"
 	image.1B619FF62BFC6D3D.title: "Mechanizm fuzyjny: 4 mln FE w kuli energetyzującej"
 	image.1BB56C6648BFD097.title: "x5: kryształ z krystalizatora chemicznego"
@@ -237,23 +284,34 @@
 	image.1FB1260B109A0DB2.title: "Nasiona żelaza: przykład nasion surowca z ołtarza infuzji"
 	image.20680FEEDDA95A30.title: "Zużyty notatnik: dokumentacja Ars Nouveau z przepisami, glifami i rytuałami"
 	image.20B5DB18D6748ED5.title: "Infuzowany stop: trafi do mechanizmu przemysłowego"
+	image.2135D14EBF3E220B.title: "Mechanizm fuzyjny: w kolosalnym pokoju"
 	image.21427D86490990E7.title: "Moduł chemiczny"
 	image.22685C11FC03EA3E.title: "Dysk pamięci: liczy przedmioty, nie typy"
 	image.230EE722F993E139.title: "Kulka antymaterii: składnik Gwiazdy Meow"
 	image.2364B5A38665CC92.title: "Rdzeń chaosu"
 	image.2389AB34919E338F.title: "Mechanizm kinetyczny: serce pierwszej sprężarki"
 	image.23BFD4A92244E4AF.title: "Kulka polonu z reaktora rozszczepienia Mekanism"
+	image.2443930B0DB6D6DC.title: "Aurora bierze tylko nocą, wśród lodowych kolców"
+	image.26810B6D99CB7F2C.title: "W tych goglach widać, które bloki pękną pierwsze"
 	image.26CA20B7EE3F6003.title: "Osobliwość: składnik Gwiazdy Meow"
 	image.27913D39F1E78CC4.title: "Słownik duchów: nasiono snu demona i książka. Pokazuje każdy pentakl."
 	image.27A74BDE05378B49.title: "Mechanizm przemysłowy: w każdym silniku Oritech"
 	image.2840A197D746B992.title: "Matryca skupiająca"
+	image.2862AB24C799BA73.title: "Zwierzak chmura: szybki lot od Epoki V"
 	image.28CAF2D1123B447F.title: "Ulepszenia poziomu podnoszą skrzynię bez wyjmowania przedmiotów"
 	image.2A5A7792641401D7.title: "Kondensatory: bez nich maszyny Ender IO nie ruszą"
 	image.2ADAA6766B5177B9.title: "Elytry ze statku Kresu"
 	image.2D8E1FC0DE2E0074.title: "Ulepszenie magnesu: koniec z ganianiem za przedmiotami"
+	image.2DCA62CA471B0942.title: "Eliksir przemiany zmienia bloki i potwory"
+	image.2DDB3ECD43938180.title: "Tor kolejki górskiej"
+	image.2E0288AA3B5627E0.title: "Mechanizm przemysłowy: w urządzeniu zmniejszającym, małym i średnim pokoju"
 	image.2E24F8DF029CD3EB.title: "Mechanizm indukcyjny: w dynamie pneumatycznym"
 	image.2E89828E46256F74.title: "Kryształy Kresu leczą smoka: zniszcz je najpierw"
+	image.2EC437F383BFAEFC.title: "Zwierzak skrzynia nosi rzeczy za ciebie"
+	image.30B4E456A35297C1.title: "Wiadro tlenu: 20 sekund oddychania w całym okręcie"
 	image.348A2069D12DF7DA.title: "Sztabka stali"
+	image.35C89A81D0801828.title: "Jeden żagiel to 20 FE na tick, na zawsze"
+	image.362C616C3C4475EB.title: "Żabnica wabi ofiary światłem. Ty też możesz się nabrać"
 	image.375F6CC400661940.title: "Procesor obliczeniowy AE2: górna część mechanizmu logicznego"
 	image.37EDBB4371212A12.title: "Nekronomikon: łup Umarłego Króla z katakumb"
 	image.38122F19F7EDB715.title: "Płytka drukowana: mózg dronów i linii montażowej"
@@ -271,12 +329,15 @@
 	image.4216A276118560F1.title: "Amunicja do wieżyczek"
 	image.4228D98CF20CE4DF.title: "Esencja Insanium: szósty poziom z Mystical Agradditions"
 	image.422BE788700878CD.title: "Kulka polonu: do mechanizmu fuzyjnego i MekaPancerza"
+	image.43D7729CF785D418.title: "Zguba Dusz: nagroda za Lorda Dyniogłowego"
 	image.442C06B666CD8E1E.title: "Fiolka dusz: złap moba i przenieś jego duszę"
 	image.44CA555D1449CB6D.title: "Wzmocniony kryształ restonii"
 	image.465EB1B14C0B2940.title: "Origins of Darkness: dziennik EvilCraft z opisem każdej maszyny"
 	image.46F7DAD55E9E62AE.title: "Latarnia na łańcuchu z Macaw's Lights"
 	image.4781AD4632A3C8F1.title: "Złoty klucz otwiera skarbiec Ducha Słońca"
 	image.48CCFC9320D6A207.title: "Gwiazda Netheru budzi Prekursora"
+	image.4ABDC2B176ABCB19.title: "Osiem mechanizmów logicznych z jednej partii"
+	image.4C384C2FEFA847E2.title: "Mechanizm fuzyjny: w wyrzutni i w odbiorniku"
 	image.4C9878B2B1F8945D.title: "Rdzeń drakonium"
 	image.4D3BA2D0FD56440C.title: "Burzowy miecz z mosiężnego lochu odrzuca wrogów"
 	image.4D51BF19A6349BBC.title: "Elitarny układ sterowania: procesory obliczeniowe AE2"
@@ -289,11 +350,15 @@
 	image.56A2DAB7DA719A1D.title: "x3: bryłka z komory oczyszczającej"
 	image.5B81A8B452FD3C4D.title: "Stalowa część mechaniczna"
 	image.5BB6914B9368F933.title: "Kryształ niotyczny"
+	image.5BD198697013C476.title: "Mechanizm fuzyjny: w rdzeniu komputera i w zbroi kwantowej"
 	image.5C5A7A6153A7A805.title: "Pizza łączy składniki z kilku modów"
 	image.5CD6ABEC627D5ABB.title: "Stalowa część mechaniczna z Immersive Engineering"
+	image.5F52FF777D6AAECF.title: "Sterujący Procesor z montażu sekwencyjnego"
+	image.6372D2C10637594A.title: "Elytry otwierają plecak Create i kilka skrzydeł z innych modów"
 	image.673590F431159F15.title: "Fluksyt: kryształ energii z ametystu albo platyny"
 	image.687414618E090D3C.title: "Scriptura Vitae: przewodnik magii krwi z podglądem każdego poziomu ołtarza"
 	image.68E7A78477FCA2A0.title: "Wszystko, co zagina przestrzeń, przechodzi przez magię"
+	image.69B15EF14DC71761.title: "Procesor kwantowy: serce AdvancedAE"
 	image.6A17249CBEB2326E.title: "Matryca krzemowa z tajemniczej kostki"
 	image.6A39A9D45524575E.title: "Porcja pieczonego kurczaka: Odżywienie dla całej drużyny"
 	image.6BD9CC22218935F4.title: "Płomienna sztabka: jeden ze składników Gwiazdy Meow"
@@ -306,6 +371,7 @@
 	image.731EAAF64D227439.title: "Różowy szlam: z niego powstaje zaawansowana rama"
 	image.737E96AAF17D4284.title: "Silnik stalowy: serce pierwszej rakiety"
 	image.7402DD0CE50B7355.title: "Klucz prób otwiera skarbiec w komnatach prób"
+	image.74658223D0B5F870.title: "Vesani, legenda wiśniowych gajów"
 	image.7530744B7313AA7E.title: "Kryształ fluix: krew sieci ME"
 	image.75A1FAE058B6F1AB.title: "Mechanizm precyzyjny: w brązowym kotle"
 	image.772EE52A52415DB3.title: "Hołd Wildena: trofeum z Chimery, potrzebny aż do Gwiazdy Meow"
@@ -347,6 +413,12 @@
 		"Rakieta poziomu 4 to jedyna droga poza Układ Słoneczny: do gwiazdy &6Proxima Centauri&r."
 	]
 	quest.1044310F4EEDC234.title: "Rakieta poziomu 4"
+	quest.10669C4BA78B2F40.quest_desc: [
+		"Cztery białe i cztery czerwone wełny. Boja zawsze wraca na powierzchnię, a w środku jest miejsce dla jednej osoby."
+		""
+		"Kliknij ją liną i przyczep do szybkiej łodzi. Holowana boja odbija się od wody nawet &6trzy razy&r z rzędu. Najlepsza zabawa, gdy za sterem siedzi ktoś znajomy."
+	]
+	quest.10669C4BA78B2F40.title: "Koło za łodzią"
 	quest.1084C9A16FEE96C8.quest_desc: [
 		"Ser to garnek, mleko i sól. Trafia do kanapek, burgerów i zapiekanek."
 		""
@@ -415,6 +487,8 @@
 		"Podstawa lasera płynów działa jak ta do rud, ale wydobywa płyny. Z &6fioletową soczewką&r i Witherem pod sobą zbiera z niego &6gaz eteryczny&r."
 		""
 		"Withera unieruchomi &6Bańka Paraliżująca&r. Gaz eteryczny jest potrzebny do doskonałej ramy i reaktora grzybniowego."
+		""
+		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
 	]
 	quest.10E5ADAFAC457AC9.title: "Gaz eteryczny"
 	quest.11010E98B3C09C51.quest_desc: [
@@ -423,6 +497,15 @@
 		"Cyjanit jest potrzebny do obudów turbiny i przetwórni, a w przetwórni zrobisz z niego blutonium."
 	]
 	quest.11010E98B3C09C51.title: "Cyjanit"
+	quest.1105D0542A77A128.quest_desc: [
+		"Pingot wskazuje najbliższą rudę albo loch tego moda, a na życzenie sam wyciąga rudę ze skały. Je bryłki diamentu."
+		""
+		"Od niego zaczynają się zwierzaki z &6mechanizmem przemysłowym&r: pilnuj, które naprawdę ci się przydadzą."
+		""
+		"&8Epoka IV: receptura w tej paczce wymaga &6mechanizmu przemysłowego&8."
+	]
+	quest.1105D0542A77A128.quest_subtitle: "Epoka IV: nos do rud"
+	quest.1105D0542A77A128.title: "Pingot"
 	quest.11186023E0753465.quest_desc: [
 		"Magnes przyciąga przedmioty z okolicy, a nawet kulki doświadczenia. Zrobisz go z ulepszenia podnoszenia, pereł Kresu, żelaza, czerwonego pyłu i lazurytu."
 		""
@@ -451,6 +534,21 @@
 	]
 	quest.119B92B0FE32ADCF.quest_subtitle: "Cyfrowy magazyn Mekanism (w grze: KOP)"
 	quest.119B92B0FE32ADCF.title: "System QIO"
+	quest.11CA991DAF3E0CD5.quest_desc: [
+		"Lata tu prawie każdy mod, ale nie od razu. Epoki I i II dają szybowanie, balony i krótkie skoki, a prawdziwy plecak odrzutowy przychodzi z prądem."
+		""
+		"Lot bez ograniczeń, taki jak w trybie kreatywnym, to nagroda za Epokę V i VI albo za magię. Ten rozdział zbiera drogi w jednym miejscu, a osobno czekają sterowce, miotła EvilCraft i zwierzak chmura."
+	]
+	quest.11CA991DAF3E0CD5.quest_subtitle: "Latanie rośnie razem z epokami"
+	quest.11CA991DAF3E0CD5.title: "Skrzydła trzeba zdobyć"
+	quest.11E0E7E4C727F1DE.quest_desc: [
+		"Zanurz się w głębokim oceanie albo w rowie i zadmij w konchę &6pod wodą&r. Po kilku sekundach przypłynie &cBestia z muszli&r razem ze swoimi młodymi."
+		""
+		"Koncha działa tylko raz, więc przyjdź z trójzębem, miksturami oddychania pod wodą i drogą ucieczki na powierzchnię."
+		""
+		"Po walce zostaje &6ogromna muszla łodzika&r."
+	]
+	quest.11E0E7E4C727F1DE.title: "Bestia z muszli"
 	quest.11F29F72D73BF89A.quest_desc: [
 		"Wszystkie maszyny RFTools stoją na tej ramie: żelazo, bryłki złota, niebieski barwnik i &6mechanizm przemysłowy&r w środku."
 		""
@@ -556,6 +654,22 @@
 		"Lawa, woda, miód i czekolada: wszystko popłynie. Duży zbiornik z palnikami zamieni się później w &6kocioł parowy&r."
 	]
 	quest.12F873EDBC1F6303.title: "Pompa i rury"
+	quest.13103A9D970FCD1F.quest_desc: [
+		"Śmigło, blok przemysłowego żelaza i wał. &6Śruba okrętowa&r pcha świetnie w wodzie, a poza nią wcale."
+		""
+		"Cztery śruby ustawione w kwadrat 2x2 i skierowane w tę samą stronę łączą się w jedną wielką."
+		""
+		"Druga droga to &6pędnik wodny&r (Water Thruster): pcha strumieniem, więc oprócz obrotów potrzebuje wody ze zbiornika."
+	]
+	quest.13103A9D970FCD1F.title: "Śruba okrętowa"
+	quest.134FD885CAA7CC10.quest_desc: [
+		"&6Kałamarnica&r pozwala oddychać pod wodą, widzieć w niej i pływać dużo szybciej. Lubi dorsza."
+		""
+		"&6Kostka magmy&r chroni przed ogniem i pozwala chodzić po lawie. W Netherze to najlepszy kompan, a wystarczy jej kwarc."
+		""
+		"&8Epoka II: receptura w tej paczce wymaga &6mechanizmu precyzyjnego&8."
+	]
+	quest.134FD885CAA7CC10.title: "Pod wodą i na lawie"
 	quest.1353EB66A2E50ECD.quest_desc: [
 		"Moduły potrafią też działać na świecie: &6stawiający&r kładzie bloki, &6niszczący&r je wykopuje, a &6odkurzający&r zbiera leżące przedmioty z okolicy, także doświadczenie z odpowiednim ulepszeniem."
 		""
@@ -601,6 +715,12 @@
 		"Gdy będziesz gotowy na Nether, przejdź do &6Epoki II&r."
 	]
 	quest.13C4C671D7A2A83E.title: "Co dalej?"
+	quest.13CCB3A08754230F.quest_desc: [
+		"&6Żyroskop&r trzyma pojazd prosto: im więcej ma obrotów, tym trudniej go przechylić. Przyda się w każdym sterowcu i w ciężarówce, która lubi leżeć na boku."
+		""
+		"&6Serwo mechaniczne&r obraca wał o kąt zależny od siły sygnału. To gotowy ster, klapa albo zwrotnica."
+	]
+	quest.13CCB3A08754230F.title: "Żyroskop i serwo"
 	quest.13D04255EAD03FCF.quest_desc: [
 		"Kocioł spala paliwo stałe i zamienia wodę w parę. W tej paczce zamiast pieca jest w nim &6mechanizm precyzyjny&r, obok płyt brązu, zbiornika z brązu i bloków szamotowych."
 		""
@@ -628,6 +748,8 @@
 		"Podstawa drugiego poziomu (szyna IO, żelazo i lepszy czujnik) uniesie &6wieżyczkę karabinową&r. Strzela szybko pociskami z żelaza, prochu i redstone."
 		""
 		"Do podstawy włożysz też ulepszenia: zasięg, szybkostrzelność, celność i oszczędność energii."
+		""
+		"&8Epoka IV: receptura w tej paczce wymaga &6mechanizmu przemysłowego&8."
 	]
 	quest.13F763030E25442C.title: "Wieżyczka karabinowa"
 	quest.14034E19C7386BDC.quest_desc: [
@@ -652,7 +774,7 @@
 	quest.14597A3249E7C42E.quest_desc: [
 		"Przy niektórych miastach Kresu unosi się &6statek Kresu&r. Na pokładzie, w ramce na przedmiot, wiszą &6elytry&r, obok czekają skrzynie ze skarbami, a dziób zdobi smocza głowa."
 		""
-		"Załóż elytry zamiast napierśnika, skocz z wysoka i naciśnij spację, aby szybować. &6Fajerwerki&r w ręce dają przyspieszenie. Elytry naprawisz błoną fantoma albo zaklęciem naprawy."
+		"Załóż elytry zamiast napierśnika, skocz z wysoka i naciśnij spację, aby szybować. &6Fajerwerki&r w ręce dają przyspieszenie. Elytry naprawisz błoną fantoma albo zaklęciem naprawy. Inne sposoby na latanie zebrał rozdział &6Latanie przez epoki&r."
 	]
 	quest.14597A3249E7C42E.title: "Elytry"
 	quest.1478E964E765B924.quest_desc: [
@@ -693,6 +815,12 @@
 		"Do przywołania Withera potrzebujesz trzech czaszek i czterech bloków piasku dusz ułożonych w literę T."
 	]
 	quest.14C10524FCBF1D7F.title: "Czaszki witherowych szkieletów"
+	quest.14C31E92B6E5FD27.quest_desc: [
+		"&6Stop kwantowy&r to cztery sztabki miedzi, cztery osobliwości, cztery roztrzaskane osobliwości i wiadro infuzji kwantowej."
+		""
+		"Matrycę kwantową wytłoczysz z matrycy inżynieryjnej, roztrzaskanej osobliwości i matrycy logicznej, ale obie matryce przy tym znikną. Odciśnięty nią stop, redstone i wydrukowany krzem to &6procesor kwantowy&r."
+	]
+	quest.14C31E92B6E5FD27.title: "Stop i procesor kwantowy"
 	quest.14D2C82918179495.quest_desc: [
 		"KOP (QIO) to cyfrowy magazyn Mekanism: dyski w macierzy i dostęp z każdego miejsca. Ta receptura jest bardzo droga: poza &6mechanizmem logicznym&r potrzebuje dwóch &6ostatecznych układów sterowania&r (z kryształami niotycznymi Powah) i czterech &6rdzeni teleportacyjnych&r, a każdy z nich wymaga &5mechanizmu arkanowego&r."
 		""
@@ -713,9 +841,7 @@
 		""
 		"Addon &6AE2 Wireless Terminals&r łączy terminale (rzemieślniczy, kodowania i dostępu do wzorów) w jeden &6uniwersalny terminal bezprzewodowy&r: połącz dwa terminale bezprzewodowe na stole."
 		""
-		"&6AEInfinityBooster&r dodaje kartę nieskończonego zasięgu i kartę wymiarów: z nią terminal działa z każdego miejsca, nawet z innego wymiaru."
-		""
-		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
+		"&6AEInfinityBooster&r dodaje kartę nieskończonego zasięgu i kartę wymiarów: z nią terminal działa z każdego miejsca, nawet z innego wymiaru. Pierwsza wymaga mechanizmu logicznego, druga arkanowego."
 	]
 	quest.14E4D415BEB9C19A.title: "Sieć bezprzewodowa"
 	quest.14EF1B55E6240ADA.quest_desc: [
@@ -725,6 +851,14 @@
 	]
 	quest.14EF1B55E6240ADA.quest_subtitle: "Miedź i redstone"
 	quest.14EF1B55E6240ADA.title: "Infuzowany stop"
+	quest.1500761057427BE3.quest_desc: [
+		"Śluza to mała, szczelna komora z dwojgiem drzwi: jedne prowadzą do okrętu, drugie do morza. Jedna &6komora dekompresyjna&r otwiera się na śluzę, druga na morze, a między nimi są rury i pompa."
+		""
+		"Gdy wychodzisz, zalej śluzę i dopiero wtedy otwórz drzwi do morza. Gdy wracasz, zamknij je, odwróć pompę i poczekaj, aż będzie sucho."
+		""
+		"&cNie otwieraj drzwi do morza, gdy w śluzie jest powietrze.&r Na dużej głębokości woda ją zgniecie."
+	]
+	quest.1500761057427BE3.title: "Śluza"
 	quest.1513D9899D86D53F.quest_desc: [
 		"Turbina zamienia parę z kotłów w energię MI. Postaw ją przy kotłach, a kablami cynowymi zasil maszyny LV."
 		""
@@ -749,6 +883,14 @@
 		"Pilnują ich &6shulkery&r: ich pociski unoszą cię w powietrze, a upadek z wysoka boli. Miej przy sobie wiadro wody albo mikstury powolnego opadania."
 	]
 	quest.15693CE6C29BAD40.title: "Miasto Kresu"
+	quest.157C296384AC2B6E.quest_desc: [
+		"&6Wilk&r przyzywa prawdziwego wilka do walki, ostrzega o potworach w pobliżu i odstrasza szkielety. Lubi kości."
+		""
+		"&6Ocelot&r daje widzenie w ciemności, odstrasza creepery, a nad wodą sam łowi ryby. Lubi pieczonego dorsza."
+		""
+		"&8Epoka II: receptura w tej paczce wymaga &6mechanizmu precyzyjnego&8."
+	]
+	quest.157C296384AC2B6E.title: "Wilk i ocelot"
 	quest.15AA83CEC18EA747.quest_desc: [
 		"Prasa rzepaku (cewka zaawansowana, kryształ enori i rzepak) wyciska z rzepaku &6olej rzepakowy&r. Nasiona rzepaku kupisz na targu Farming for Blockheads. Zasadź pole obok prasy, a farmer zbierze je za ciebie."
 		""
@@ -833,6 +975,14 @@
 		"Z oleju i etanolu rafineria zrobi później biodiesel. Wyciskarka zrobi też &6pył grafitowy&r z ośmiu pyłów koksowych."
 	]
 	quest.1706DF81A399A516.title: "Wyciskarka i fermentor"
+	quest.17162AE84E8A5E85.quest_desc: [
+		"&6Krowa&r zdejmuje złe efekty, na przykład truciznę, i napełnia puste wiadra mlekiem. &6Kurczak&r przyspiesza bieg i znosi ci jajka."
+		""
+		"Zwykłych zwierzaków jest znacznie więcej: owca hamuje upadek, pająk wspina się po ścianach, a grzybowa krowa działa jak mączka kostna. Wszystkie znajdziesz w JEI."
+		""
+		"&8Epoka II: receptura w tej paczce wymaga &6mechanizmu precyzyjnego&8."
+	]
+	quest.17162AE84E8A5E85.title: "Krowa i kurczak"
 	quest.1716C26550A88745.quest_desc: [
 		"&6Siewnik&r sadzi nasiona i sadzonki na obszarze przed sobą, a &6Zbieracz Roślin&r zbiera dojrzałe plony i ścina całe drzewa. Przycisk w okienku maszyny pokazuje jej obszar."
 		""
@@ -846,6 +996,15 @@
 	]
 	quest.173DFD30214602C1.quest_subtitle: "Pierwszy poziom ram"
 	quest.173DFD30214602C1.title: "Prymitywna Rama Maszyny"
+	quest.1742E1E26A28B934.quest_desc: [
+		"Na ołtarzu infuzji połącz niedostrojone ulepszenie z gwiazdami Netheru, esencją Supremium i &5mechanizmem arkanowym&r."
+		""
+		"Na stole do majsterkowania włóż je do &6napierśnika z Supremium&r, a polecisz jak w trybie kreatywnym. Bez prądu, paliwa i ładowania."
+		""
+		"&8Magia: receptura w tej paczce wymaga &6mechanizmu arkanowego&8."
+	]
+	quest.1742E1E26A28B934.quest_subtitle: "Mystical Agriculture"
+	quest.1742E1E26A28B934.title: "Magiczne ulepszenie lotu"
 	quest.175B1D0BFF6E07F5.quest_desc: [
 		"Szuflada kompaktująca sama zamienia bryłki w sztabki, a sztabki w bloki. Wkładasz żelazo, a wyjmujesz, co chcesz: bryłki, sztabki albo bloki."
 		""
@@ -873,6 +1032,12 @@
 	]
 	quest.17BAEF9F0B3138C8.quest_subtitle: "Ukoronowanie Industrial Foregoing"
 	quest.17BAEF9F0B3138C8.title: "Reaktor Grzybniowy"
+	quest.17BD65E15D08A1D8.quest_desc: [
+		"Bez prądu wyrzutnia wysyła jedną sztukę na strzał, mniej więcej co siedem sekund. Z prądem każdy kolejny strzał zabiera o jedną sztukę więcej, aż do &664 naraz&r."
+		""
+		"Pobór rośnie z kwadratem: od 40 FE na tick przy jednej sztuce do prawie 164 tys. przy sześćdziesięciu czterech. Gdy zabraknie prądu albo sztuk na pełną salwę, liczenie zaczyna się od nowa."
+	]
+	quest.17BD65E15D08A1D8.title: "Rozpędzona wyrzutnia"
 	quest.17DC6F00689FF3E2.quest_desc: [
 		"Dungeon Crawl buduje ogromne, wielopiętrowe lochy. Na powierzchni widać tylko małe wejście, a pod spodem są dziesiątki korytarzy, pułapek i spawnerów."
 		""
@@ -891,12 +1056,27 @@
 		"Z dodatkami prędkości pracuje jeszcze szybciej."
 	]
 	quest.180567663070B618.title: "Piec Zasilany"
+	quest.1817D5C26ACCFA79.quest_desc: [
+		"Perła, dwie wełny i dywan w jednym kolorze. Nosisz go w slocie na głowę z Curios, więc hełm zostaje na miejscu."
+		""
+		"Kolor ma znaczenie. &6Biały&r trafia większe sztuki, &6różowy&r łagodzi kary za pudła, &6błękitny&r spowalnia ucieczkę ryb, a &6brązowy&r wydłuża rzut."
+		""
+		"Szary i czarny dają po kilka ryb naraz, ale nie widać, co bierze, a pudła bolą dużo bardziej."
+	]
+	quest.1817D5C26ACCFA79.title: "Kapelusz rybaka"
 	quest.1832EC83E0F8CE1A.quest_desc: [
 		"Przenośny teleporter (rdzeń teleportacyjny, akumulatory i podstawowe układy) skacze do dowolnego teleportera na wybranej częstotliwości, prosto z ręki."
 		""
 		"Naładuj go przed wyprawą: każdy skok zjada sporo energii."
 	]
 	quest.1832EC83E0F8CE1A.title: "Przenośny teleporter"
+	quest.1846FB9AE41FF88C.quest_desc: [
+		"Tabliczka z kłody Archwood, skrzydeł Wildena, diamentów i perły Kresu. Włóż ją do &6kotła rytualnego&r w bazie, a każdy w pobliżu, kto podskoczy, będzie mógł przez chwilę latać."
+		""
+		"Rytuał odnawia efekt, dopóki jesteś blisko, i za każdym razem zużywa źródło. Idealny na plac budowy."
+	]
+	quest.1846FB9AE41FF88C.quest_subtitle: "Magiczna droga"
+	quest.1846FB9AE41FF88C.title: "Rytuał lotu"
 	quest.184FD1A8AC1F1282.quest_desc: [
 		"&6Create: Power Loader&r trzyma chunki załadowane, gdy ciebie nie ma: farmy i linie produkcyjne pracują dalej. Najpierw zrób &6pustą ładowarkę&r: szkło, kotwica odrodzenia, wał, andezytowa obudowa, a w tej paczce także &6mechanizm kinetyczny&r."
 		""
@@ -905,6 +1085,13 @@
 		"Za wolne obroty nie wystarczą. Po zaniku napędu chunk wyładuje się dopiero po krótkiej chwili, więc chwilowe przerwy nie szkodzą."
 	]
 	quest.184FD1A8AC1F1282.title: "Andezytowa ładowarka chunków"
+	quest.1870246949DB0949.quest_desc: [
+		"&6Komorę reakcji&r zbudujesz z kondensatora materii, komory wibracyjnej, wiadra, pyłu fluixu i jasnopyłu. Podłącz prąd, wlej płyn i włóż składniki."
+		""
+		"Robi hurtowo to, co zwykle pływa w wodzie: fluix, certus i kryształy entro. Z 64 kul materii zrobi też osobliwość, a na osobliwościach stoi cała reszta AdvancedAE."
+	]
+	quest.1870246949DB0949.quest_subtitle: "Początek AdvancedAE"
+	quest.1870246949DB0949.title: "Komora reakcji"
 	quest.18756CE38BF8159D.quest_desc: [
 		"Buty zasilane prądem chronią przed obrażeniami od upadku i same wchodzą na stopnie wysokie na jeden blok."
 		""
@@ -913,6 +1100,14 @@
 		"&8Epoka IV: receptura w tej paczce wymaga &6mechanizmu przemysłowego&8."
 	]
 	quest.18756CE38BF8159D.title: "Buty swobody"
+	quest.1876C4D15A5EF2F8.quest_desc: [
+		"Haczyk zmienia zasady walki. &6Omszały&r (blok mchu) daje 20% szans na skarb za bezbłędny połów, a &6podwójny&r (łańcuchy) dorzuca wtedy drugą rybę."
+		""
+		"&6Ciężki&r spowalnia ruchome pola, a &6złoty&r częściej ściąga złote ryby. Miedziane zmieniają szybkość wskazówki: świeża miedź ją przyspiesza, zaśniedziała zwalnia."
+		""
+		"Pasują tu też haczyki z Hybrid Aquatic, na przykład &6magnetyczny&r na skarby."
+	]
+	quest.1876C4D15A5EF2F8.title: "Haczyki"
 	quest.18BF03B33C781135.quest_desc: [
 		"Rakieta poziomu 1 potrzebuje czterech &6stateczników&r (jedna receptura daje cztery), &6stożka&r z piorunochronem na czubku i dwóch &6stalowych zbiorników&r: to zbiorniki gazu obudowane stalą."
 		""
@@ -933,6 +1128,20 @@
 		"Walka ma kilka faz i z każdą Ignis jest groźniejszy. Odporność na ogień bardzo pomaga, ale nie chroni przed jego ciosami."
 	]
 	quest.18D3CD2F5EB262D8.title: "Ignis, płomienny rycerz"
+	quest.18D6D5E20438B816.quest_desc: [
+		"&6Barometr&r pokazuje ciśnienie i granicę, którą wyznacza najsłabszy blok kadłuba. Nadajnik wyświetlacza prześle odczyt na tablicę."
+		""
+		"&6Alarm&r odzywa się sam, gdy okręt zejdzie za głęboko. &6Gogle ciśnieniowe&r kolorują kadłub: czerwone bloki pękną pierwsze. Kucnij i kliknij, żeby zmienić tryb."
+		""
+		"Alarm mocno &cmiga na czerwono&r. Jeśli źle znosisz błyski, włącz w ustawieniach moda tryb dla osób wrażliwych na światło (Photosensitive Mode)."
+	]
+	quest.18D6D5E20438B816.title: "Zanim trzaśnie kadłub"
+	quest.18DCE1FC018FA359.quest_desc: [
+		"&6Zaawansowany dostawca wzorów&r potrafi włożyć każdy składnik do innej ściany maszyny. Koniec z rurami przy maszynach Mekanism, które chcą osobnych stron na osobne rzeczy."
+		""
+		"Zakoduj zwykły wzór przetwarzania, włóż go do &6kodera zaawansowanych wzorów&r i wybierz ścianę dla każdego składnika."
+	]
+	quest.18DCE1FC018FA359.title: "Każdy składnik do swojej ściany"
 	quest.18E626843B547684.quest_desc: [
 		"&6Kompost&r (ziemia, słoma, mączka kostna i kora drzewna albo zgniłe mięso) położony na ziemi z czasem zamieni się w żyzną glebę."
 		""
@@ -957,12 +1166,33 @@
 		"Cewki to części prawie każdej lepszej maszyny moda: kruszarki, prasy rzepaku, przekaźników laserowych i wiertła."
 	]
 	quest.192EA984925AA657.title: "Cewki"
+	quest.19372CC76AB43647.quest_desc: [
+		"Beczka, drewniane płyty i dywany. Włóż do niej ryby i sprzedaj je za &aszmaragdy&r."
+		""
+		"Sto punktów wartości to jeden szmaragd. Zwykła ryba jest warta 25, niepospolita 50, rzadka 100, epicka 150, a legendarna 200."
+		""
+		"Duże sztuki są droższe, a za &6złotą rybę&r dostaniesz dziesięć razy więcej. Ryby z Hybrid Aquatic też się liczą."
+	]
+	quest.19372CC76AB43647.quest_subtitle: "Ryby na szmaragdy"
+	quest.19372CC76AB43647.title: "Skrzynia skupu"
+	quest.194EC5E072B1C9DF.quest_desc: [
+		"Stos przetop w &6piecu hutniczym&r, bo zwykły sobie z nim nie poradzi. Pojedynczy kawałek daje bryłkę, więc nic się nie marnuje."
+		""
+		"Zbieraj go na zapas: broń kosztuje dwie sztabki, a ciężkie ostrze już dwa całe bloki."
+	]
+	quest.194EC5E072B1C9DF.title: "Mroczny metal"
 	quest.1961DE661AA5C7FF.quest_desc: [
 		"Create: Bells and Whistles to dodatki do pociągów: perony, reflektory, stopnie, poręcze, pługi i panele w stylu metra."
 		""
 		"Peron zrobisz z gładkiego kamienia w przecinarce."
 	]
 	quest.1961DE661AA5C7FF.title: "Bells and Whistles"
+	quest.19668C43B7D7C146.quest_desc: [
+		"W recepturze są dwie belki, blok miedzi, redstone, gładkie kamienne płyty i &6mechanizm fuzyjny&r. Postawiony kontroler rozkłada się w konstrukcję 3x3x3, więc zostaw mu miejsce pod gołym niebem."
+		""
+		"Wyrzutnia strzela tylko w dzień, gdy nie pada i nic nie zasłania nieba nad nią. Przedmioty włożysz ręcznie, rurą albo magistralą."
+	]
+	quest.19668C43B7D7C146.title: "Wyrzutnia elektromagnetyczna"
 	quest.1981E2A664BB0016.quest_desc: [
 		"Kontroler łączy w jeden magazyn wszystkie skrzynie i beczki Sophisticated Storage, które stykają się z nim albo ze sobą. Wkładasz przedmioty w kontroler, a on sam znajdzie dla nich miejsce."
 		""
@@ -993,6 +1223,15 @@
 	]
 	quest.19EBB2BDA1C0645C.quest_subtitle: "Początek kolei"
 	quest.19EBB2BDA1C0645C.title: "Tor kolejowy"
+	quest.19F80EF6138A0621.quest_desc: [
+		"Zwykła wędka niczego już nie złowi: służy tylko do wytwarzania innych. Zastępuje ją &6wędka Starcatchera&r i ponad 200 gatunków ryb, razem z tymi z Hybrid Aquatic. Każdy ma swój biom, głębokość, porę dnia albo pogodę."
+		""
+		"Przewodnik (Starcatcher's Guide) dostajesz przy pierwszym wejściu do świata. Zapisuje wszystko, co złowisz, i tłumaczy zasady. Jeśli go zgubisz, połącz wędkę z książką, a zrobisz nowy."
+		""
+		"Wędki z Aquaculture działają po staremu, więc możesz łowić na oba sposoby."
+	]
+	quest.19F80EF6138A0621.quest_subtitle: "Starcatcher"
+	quest.19F80EF6138A0621.title: "Nowe łowienie"
 	quest.19F96D131F4508F4.quest_desc: [
 		"Serce Ender IO: stapia dwa albo trzy składniki w jeden stop. Zbuduj ją z Ramy Pustki, trzech pieców, dwóch żelaznych zębatek (np. &6Zębatki z Bimetalu Nieskończoności&r), żelaza i obsydianu."
 		""
@@ -1067,6 +1306,12 @@
 		"Tabliczki robisz na zwykłym stole z kłód Archwood. Są rytuały na wschód słońca, pogodę, zalesianie i lot, ale najważniejszy jest teraz &6Przywołanie Wildena&r."
 	]
 	quest.1AE92DEA31890431.title: "Rytuały"
+	quest.1AEE0040E421A0F8.quest_desc: [
+		"Zostawiają je niespokojne duchy (Restless Spirit), Mroczny Wir i Duch Chaosu. Napędzają amulety, a z blokiem ziemi dają glebę dusz."
+		""
+		"W tej paczce dwa takie duchy zastąpią też czaszkę witherowego szkieleta przy tworzeniu &5esencji animy&r z Ars Elemental."
+	]
+	quest.1AEE0040E421A0F8.title: "Eteryczne duchy"
 	quest.1B0308D3F8201C72.quest_desc: [
 		"Tak samo złożysz &6procesor logiczny&r (z obwodem logicznym) i &6procesor inżynieryjny&r (z obwodem inżynieryjnym)."
 		""
@@ -1102,6 +1347,12 @@
 	]
 	quest.1B66C78FEC01E6B0.quest_subtitle: "Trzy sposoby na nieproszonych gości"
 	quest.1B66C78FEC01E6B0.title: "Obrona bazy"
+	quest.1B75E2EBFFFB68E6.quest_desc: [
+		"Skóra potwora i odrobina mrocznego metalu. Do maski potrzebna jest jeszcze czaszka Prześladowcy: gdy ją masz na sobie, &6szybciej poruszasz się w ciemności&r, a mroczna broń i magia działają mocniej."
+		""
+		"Co dokładnie daje cały strój, przeczytasz w opisie każdej broni po wciśnięciu &eShift&r."
+	]
+	quest.1B75E2EBFFFB68E6.title: "Strój nocy"
 	quest.1B78A27B546EDD97.quest_desc: [
 		"Na świeżym kręgu połóż &6pył redstone&r, a potem &6Tabula Rasa&r. Dostaniesz sigil wróżenia."
 		""
@@ -1168,6 +1419,15 @@
 		"Na rekonstruktor nałożysz też soczewki, które zmieniają działanie lasera."
 	]
 	quest.1BEAE3F9E6F8D935.title: "Atomowy rekonstruktor"
+	quest.1BEDDAD6CF9AA91D.quest_desc: [
+		"Create Deep Seas przenosi fizykę Create Aeronautics na wodę. Statek budujesz tak samo jak sterowiec: sklejony kadłub i &6montażownica fizyczna&r."
+		""
+		"Wodorost ściśnięty mechaniczną prasą daje &6membranę&r, a membrana otoczona ośmioma blokami wełny to &6pływak&r. W tej paczce wyciśniesz ją też z wodorostów Hybrid Aquatic."
+		""
+		"Jeden pływak unosi około 25 bloków statku. Policz je przed wodowaniem i rozłóż równo po obu burtach. Głębiej niż 50 bloków pod wodą pękają, więc okręty podwodne potrzebują czegoś innego."
+	]
+	quest.1BEDDAD6CF9AA91D.quest_subtitle: "Create Deep Seas"
+	quest.1BEDDAD6CF9AA91D.title: "Coś, co pływa"
 	quest.1C0A6CA87F9AA8D7.quest_desc: [
 		"&6Pustynne oko&r (złoto, rzeźbiony piaskowiec, szmaragd, uschnięty krzak, kaktus, zgniłe mięso, kość i oko Kresu) pokaże przeklętą piramidę na pustyni."
 		""
@@ -1245,12 +1505,24 @@
 	]
 	quest.1CE99C7876479FEA.quest_subtitle: "Magia uprawy"
 	quest.1CE99C7876479FEA.title: "Esencja Inferium"
+	quest.1CFF44AB088907B4.quest_desc: [
+		"Siarka i bryłki żelaza na zmianę. Ładunek jest zrobiony do pracy pod wodą, więc przyda się w rowach i przy zatopionych budowlach."
+		""
+		"Odpala go sygnał redstone, krzesiwo albo płonąca strzała. Najpierw odpłyń."
+	]
+	quest.1CFF44AB088907B4.title: "Bomba głębinowa"
 	quest.1D1AAA07F4B5021C.quest_desc: [
 		"Druga podstawa moda. &6Rudę prosperytu&r znajdziesz w zwykłym kamieniu i łupku, a wykopana daje od razu odłamki."
 		""
 		"Odłamki idą na kryształ infuzji, bazę nasion i kryształy prosperytu do akceleratorów wzrostu."
 	]
 	quest.1D1AAA07F4B5021C.title: "Odłamki prosperytu"
+	quest.1D33DBB5FF885A26.quest_desc: [
+		"Złów rybę, ani razu nie pudłując. Taki połów częściej daje &6złotą rybę&r, a z niektórymi haczykami także skarb albo drugą sztukę."
+		""
+		"Każdy gatunek w złotej wersji trafi ci się tylko raz. Wyjątkiem jest ryba dnia: ona może być złota zawsze."
+	]
+	quest.1D33DBB5FF885A26.title: "Bezbłędny połów"
 	quest.1D3AB20BEB6E2FE5.quest_desc: [
 		"Komora wtrysku zamienia blok rudy z pomocą &6chlorowodoru&r w cztery &6odłamki&r (trzy surowe rudy w osiem). Odłamki idą do komory oczyszczającej, potem do kruszarki, komory wzbogacania i huty."
 		""
@@ -1266,6 +1538,8 @@
 		"&6Hodowca&r z dwoma osadnikami i jedzeniem daje dzieci osadników. &6Rolnik&r to osadnik, który uprawia plony w bloku."
 		""
 		"Plony rolnika nakarmią hodowcę, a dzieci dorosną po pewnym czasie, szybciej w inkubatorze."
+		""
+		"&8Epoka III: receptura w tej paczce wymaga &6mechanizmu indukcyjnego&8."
 	]
 	quest.1D3D6777A5BD61D3.title: "Hodowla osadników"
 	quest.1D40D3F5C7D60028.quest_desc: [
@@ -1348,6 +1622,14 @@
 		"Częściej trafia jednak do receptur: kostek energii, generatorów słonecznych i wiatrowych, butów swobody i matrycy indukcyjnej."
 	]
 	quest.1E315BA14EA2C014.title: "Akumulator"
+	quest.1E52BA32E7B42F18.quest_desc: [
+		"Zarzuć wędkę i poczekaj, aż coś weźmie. Zaczyna się walka: wskazówka krąży po tarczy, a ty naciskasz &eSpację&r, gdy przechodzi przez &akolorowe pole&r."
+		""
+		"Każde trafienie przyciąga rybę, a pudło ją oddala. Rzadsze ryby mają pola, które się ruszają, znikają albo wybuchają. Zamrożonych lepiej nie trafiać."
+		""
+		"Klawisz zmienisz w ustawieniach sterowania, w sekcji Starcatcher."
+	]
+	quest.1E52BA32E7B42F18.title: "Pierwszy połów"
 	quest.1E76369FBCB2BD70.quest_desc: [
 		"Rudy kwarcu są w Netherze wszędzie. Kwarc z redstone da &6różowy kwarc&r, a z niego lampy elektronowe."
 		""
@@ -1504,6 +1786,12 @@
 		"Krew możesz oddawać kulą albo zbierać ją, zabijając potwory z kulą w drugiej ręce. Im więcej EV, tym szybciej ruszysz dalej."
 	]
 	quest.20AF852D34858CA8.title: "Kula Vitae Discipulus"
+	quest.20BAFDBF86922529.quest_desc: [
+		"Najpierw widzisz tylko postać w płaszczu. Prawdziwy &cZłodziej Życia&r (Lifestealer) pokazuje się dopiero w walce i leczy się ciosami, które ci zadaje."
+		""
+		"Zostawia kilka swoich kości, nasiona chaosu i dużo mrocznego metalu."
+	]
+	quest.20BAFDBF86922529.title: "Złodziej Życia"
 	quest.20C834AC8B6CCDDC.quest_desc: [
 		"Większe ryby lepiej pokroić. Połóż rybę w siatce razem z nożem do filetowania albo pokrój ją nożem na desce do krojenia (to dodaje Aquaculture Delight)."
 		""
@@ -1522,6 +1810,12 @@
 		"Potrzebujesz ośmiu, bo rdzeń smoczy ma osiem składników. Wtryskiwacze się nie zużywają, ale każdy lepszy poziom powstaje z poprzedniego, więc docelowo zrobisz ich szesnaście."
 	]
 	quest.20DB10E3AB250887.title: "Wtryskiwacze wywerny"
+	quest.20F95F83FB4A3C80.quest_desc: [
+		"Małża postawiona na piasku powoli hoduje perłę. Gdy się otworzy, kliknij ją i zabierz zdobycz."
+		""
+		"Perły z tego moda i z Hybrid Aquatic zamienisz w tej paczce jedne w drugie na stole rzemieślniczym."
+	]
+	quest.20F95F83FB4A3C80.title: "Małże i perły"
 	quest.212966631716E0F2.quest_desc: [
 		"Wrzuć &6diament&r do duchowego ognia. Wyjmiesz &6klejnot dostrojony do duchów&r, kryształ, przez który duchy działają w naszym świecie."
 		""
@@ -1530,6 +1824,12 @@
 		"Jeden klejnot trafi też na piedestał &5mechanizmu arkanowego&r. Odłóż go na później."
 	]
 	quest.212966631716E0F2.title: "Klejnot dostrojony do duchów"
+	quest.2140305A66FBED41.quest_desc: [
+		"Stojak turniejowy (beczka, deski i książka) prowadzi zawody dla całego serwera. Ustaw zasady, zaproś znajomych i zacznij odliczanie."
+		""
+		"W czasie zawodów klawisz &eTab&r rozwija tabelę wyników."
+	]
+	quest.2140305A66FBED41.title: "Zawody wędkarskie"
 	quest.214469CBDCA0639C.quest_desc: [
 		"Receptura ma 16 składników i poziom &6wywerny&r, więc potrzebujesz rdzenia fuzji i &616 wtryskiwaczy wywerny&r (lepsze też zadziałają). Każdy to rdzeń wywerny, rdzenie drakonium i diamenty."
 		""
@@ -1549,7 +1849,7 @@
 		""
 		"Pojemność komórki liczy się w bajtach, a każdy &6typ&r przedmiotu zajmuje część miejsca. Jedna komórka trzyma najwyżej 63 typy, więc osobna komórka na bruk i osobna na rudy to lepszy pomysł niż jedna na wszystko."
 		""
-		"Większe komponenty (4k, 16k, 64k i 256k) robisz z mniejszych. Są też komórki na płyny."
+		"Większe komponenty (4k, 16k, 64k i 256k) robisz z mniejszych. W tej paczce komponent 64k wymaga &6płonącego kryształu&r Powah, a 256k &6kryształu niotycznego&r. Są też komórki na płyny."
 	]
 	quest.21557AB1C00B2720.title: "Napęd ME i komórki pamięci"
 	quest.21622018BB7FD3D6.quest_desc: [
@@ -1558,6 +1858,15 @@
 		"Zrób kilka na zapas: każde nowe nasiono zużywa jedną bazę."
 	]
 	quest.21622018BB7FD3D6.title: "Baza nasion"
+	quest.21933D32ABF3D3E3.quest_desc: [
+		"Kilka modów jest do wyboru. W launcherze otwórz zakładkę &6Paczka&r, a w części Mody opcjonalne przesuń przełącznik. Mod pobierze się przy następnym uruchomieniu gry."
+		""
+		"Na start wyłączone są między innymi &6Shine: VFX&r (poświata i kolorowe światło bez shaderów), &6Spatial GUI&r (ekwipunek i skrzynie jako płaszczyzna 3D), mapy Xaero, Inventory Profiles Next i Entity Culling."
+		""
+		"Każdy w drużynie może mieć inny zestaw. Jeśli gra zwolni, wyłącz najpierw dodatki graficzne."
+	]
+	quest.21933D32ABF3D3E3.quest_subtitle: "Włączasz je w launcherze"
+	quest.21933D32ABF3D3E3.title: "Mody opcjonalne"
 	quest.2196762F50200499.quest_desc: [
 		"Najlepsza księga, jaką zrobisz. W tej paczce wymaga &6mechanizmu logicznego&r z Ery cyfrowej, a do tego sztabki netherytu, trzech Czarotkanin, dwóch &6Fiolek Krwi&r, &6Pioruna w Butelce&r i &6Zniszczonej Księgi&r."
 		""
@@ -1609,6 +1918,13 @@
 		"Lepsze kondensatory przyspieszają pracę i powiększają bufor energii. Do każdej nowej maszyny miej jeden w zapasie."
 	]
 	quest.21E8E8BAF7E454A5.title: "Podstawowy Kondensator"
+	quest.223CCEB59EC81C8F.quest_desc: [
+		"&6Create: Connected&r dodaje klocki, których w Create zawsze brakowało. &6Równoległa przekładnia&r oddaje za rogiem ten sam kierunek obrotów, a &66-kierunkowa&r ma wał z każdej strony. Obie zrobisz ze zwykłej przekładni i dużych kół zębatych."
+		""
+		"W przekładni 6-kierunkowej wały u góry i na dole kręcą się dwa razy wolniej, więc weź to pod uwagę przy planowaniu."
+	]
+	quest.223CCEB59EC81C8F.quest_subtitle: "Create: Connected"
+	quest.223CCEB59EC81C8F.title: "Brakujące przekładnie"
 	quest.224C8B0B22CE9E3F.quest_desc: [
 		"Daleko w Kresie, mniej więcej co 10 000 bloków, unoszą się &6wyspy chaosu&r. Na każdej czeka &6Strażnik Chaosu&r: smok o wiele silniejszy od Smoka Kresu, chroniony przez kryształy strażnika."
 		""
@@ -1638,6 +1954,12 @@
 		"Upuszcza &6rękawicę strażnika&r, która przyciąga potwory. Endergolemy zostawiają &6próżniowe rdzenie&r."
 	]
 	quest.22CAC632AEFB519C.title: "Strażnik Kresu"
+	quest.22CD0AE5E9F84A40.quest_desc: [
+		"&6Asembler kryształów&r ExtendedAE robi &6osiem&r mechanizmów przemysłowych naraz: z 12 płyt stalowych, 3 podstawowych układów sterowania, 6 stopów infuzyjnych, 3 mechanizmów indukcyjnych, 3 stalowych części IE i pół wiadra wody."
+		""
+		"Mechaniczny stół rzemieślniczy zrobiłby z tych samych części tylko sześć. Postaw przy asemblerze dostawcę wzorów ME, a sieć sama dołoży składniki."
+	]
+	quest.22CD0AE5E9F84A40.title: "Mechanizmy przemysłowe z asemblera"
 	quest.22DAB93A63788D27.quest_desc: [
 		"Pierwsza wieżyczka: kusza z lufą i komorą z bruku i desek. Postaw ją na podstawie, a bełty (żelazo, patyk i pióro) włóż do podstawy."
 		""
@@ -1680,6 +2002,12 @@
 		"Połączenie ustawiasz &6urządzeniem wybierającym&r postawionym obok nadajnika. Teleport zużywa prąd, więcej przy dłuższym skoku."
 	]
 	quest.236A5B712EE571C1.title: "Teleportacja RFTools"
+	quest.237F7994B61EF5BB.quest_desc: [
+		"&6Rozszerzony dostawca wzorów&r mieści 36 wzorów, &6rozszerzony napęd&r 20 komórek, a &6rozszerzony asembler molekularny&r prowadzi osiem zleceń naraz."
+		""
+		"Jeden taki dostawca zastępuje cztery zwykłe, a zajmuje tylko jeden kanał. Zwykłe urządzenia ulepszysz też na miejscu zestawami ulepszeń, bez wyjmowania wzorów."
+	]
+	quest.237F7994B61EF5BB.title: "Rozszerzone urządzenia ME"
 	quest.2382D9EF85A78A5E.quest_desc: [
 		"&6Owoc refrenusu&r po zjedzeniu teleportuje cię w losowe miejsce w pobliżu: dobra ucieczka z kłopotów. Przetopiony w piecu zmienia się w &6prażony owoc refrenusu&r."
 		""
@@ -1700,6 +2028,16 @@
 		"Pole Tau w kręgu &6Rytuału rozrostu&r, w chunku z co najmniej 10 Spiritus Nihilum, dojrzewa samo jako silne Tau. To dobry sposób na stały zapas odłamków."
 	]
 	quest.23A260B222D17103.title: "Słaby odłamek krwi"
+	quest.23A8527ABC565222.quest_desc: [
+		"Zwierzak &6biomów&r znajdzie wskazany biom. Połączony z Pingotem, sześcioma diamentami i miedzią zamienia się w &6Dingota&r, który szuka już całych budowli: wiosek, twierdz i lochów."
+	]
+	quest.23A8527ABC565222.title: "Dingot"
+	quest.23B19FF8C8CC6BB2.quest_desc: [
+		"Dwa &6bezprzewodowe łączniki ME&r działają jak kabel, którego nie widać. Kliknij oba &6zestawem konfiguracji&r, a połączą dwie części sieci na odległość do 1000 bloków."
+		""
+		"Działają tylko w jednym wymiarze, a im dalej od siebie stoją, tym więcej biorą prądu. Do innego wymiaru nadal potrzebujesz mostu kwantowego."
+	]
+	quest.23B19FF8C8CC6BB2.title: "Sieć bez kabla"
 	quest.23BFF64D88E5A953.quest_desc: [
 		"Postaw płomienny palnik pod tyglem, a nad nim mechaniczny mikser. Wrzuć &6miedź&r i &6cynk&r: podgrzany mikser wytopi z nich mosiądz."
 		""
@@ -1707,6 +2045,14 @@
 	]
 	quest.23BFF64D88E5A953.quest_subtitle: "Pierwszy stop z ciepła"
 	quest.23BFF64D88E5A953.title: "Mosiądz"
+	quest.23D5400FE3049C68.quest_desc: [
+		"Dwa żagle wiatraka z Create i nić dają dwa &6żagle okrętowe&r. Łapią wiatr i pchają statek w stronę dziobu: małą tratwę około 8 metrów na sekundę, długi żaglowiec z dużą ilością płótna nawet 14."
+		""
+		"Żagle ustawione w poprzek pokładu lubią wiatr z tyłu. Ustawione wzdłuż najlepiej pracują przy wietrze z boku."
+		""
+		"Barwnik zmienia ich kolor, a lina poprowadzona od żagla do &6wciągarki&r (Rope Winch) pozwala go zwijać."
+	]
+	quest.23D5400FE3049C68.title: "Żagle"
 	quest.23D99A1B7599ED32.quest_desc: [
 		"Mechanizm składasz na &6mechanicznym stole rzemieślniczym&r Create, w siatce 3x3. Górny rząd: płyta stalowa, &6podstawowy układ sterowania&r, płyta stalowa. Środkowy: &6infuzowany stop&r, &6mechanizm indukcyjny&r, infuzowany stop. Dolny: płyta stalowa, &6stalowa część mechaniczna&r IE, płyta stalowa. Z jednej receptury wychodzą dwie sztuki."
 		""
@@ -1750,7 +2096,7 @@
 	]
 	quest.241A9415776A090D.title: "Wiertło"
 	quest.245157C85ECE285B.quest_desc: [
-		"Dysk składasz z &6obudowy dysku&r i &6części pamięci&r. Dysk 1k mieści 1000 przedmiotów dowolnego rodzaju, a 4k cztery razy więcej. Część 4k zrobisz z trzech części 1k, podstawowych procesorów i redstone."
+		"Dysk składasz z &6obudowy dysku&r i &6części pamięci&r. Dysk 1k mieści 1000 przedmiotów dowolnego rodzaju, a 4k cztery razy więcej. Część 4k zrobisz z trzech części 1k, podstawowych procesorów i redstone. Część 16k wymaga w tej paczce sztabki &6Pulsującego Stopu&r, a 64k &6Wibracyjnego Stopu&r z Ender IO."
 		""
 		"Nie chcesz napędu? &6Blok pamięci&r postawiony na kablu działa jak dysk."
 	]
@@ -1864,6 +2210,12 @@
 	]
 	quest.263134366A7F3BD7.quest_subtitle: "Serce maszyn Oritech"
 	quest.263134366A7F3BD7.title: "Silnik"
+	quest.2631918ADA1C3237.quest_desc: [
+		"Szablon ulepszenia skafandra trafia się w skrzyniach z morza i w podejrzanym piasku na plażach."
+		""
+		"Pierwszy od razu powiel: szablon, siedem odłamków pryzmarynu i kryształy pryzmarynu dają dwa. Na cały skafander potrzebujesz czterech."
+	]
+	quest.2631918ADA1C3237.title: "Szablon nurka"
 	quest.264D8F020D7E3FF8.quest_desc: [
 		"Autocrafting w RS opiera się na &6wzorach&r. W &6terminalu wzorów&r ustawiasz recepturę (albo przenosisz ją z JEI) i zapisujesz ją na pustym wzorze."
 		""
@@ -1878,6 +2230,13 @@
 		"Lepsze moduły, pulsujący i wibracyjny, budujesz na poprzednich."
 	]
 	quest.265AF8C76E0898D1.title: "Panele słoneczne"
+	quest.265BD62E3D4A0C62.quest_desc: [
+		"ExtendedAE stoi na &6kryształach entro&r. Zrób &6ziarno entro&r z piasku, pyłu Kresu, redstone, jasnopyłu i pyłu niebiańskiego kamienia, a potem kliknij nim w blok fluixu."
+		""
+		"Na bloku zaczną rosnąć pąki, tak jak na certusie. Wykopuj tylko te wyrośnięte: z młodszego wypadnie sam odłamek, a na jeden kryształ trzeba ośmiu. Blok z czasem się zużywa, więc miej w zapasie kilka ziaren."
+	]
+	quest.265BD62E3D4A0C62.quest_subtitle: "Początek ExtendedAE"
+	quest.265BD62E3D4A0C62.title: "Kryształy entro"
 	quest.266342FE83397330.quest_desc: [
 		"Serce każdego pentaklu. W tej paczce robisz ją ze &6złotych sztabek&r, zwykłej misy ofiarnej i &6mechanizmu precyzyjnego&r z Create na górze receptury."
 		""
@@ -1920,6 +2279,18 @@
 	]
 	quest.26CAF82EC16C965B.quest_subtitle: "Mekanism i AE2"
 	quest.26CAF82EC16C965B.title: "Elitarny układ sterowania"
+	quest.26CE0F46E7DE3988.quest_desc: [
+		"W tej paczce Hostile Neural Networks zna pięć nowych stworzeń: Upadłego Rycerza Chaosu, Koszmarnego Prześladowcę, niespokojnego ducha, kraba cierniowego i żarłacza białego."
+		""
+		"Dopasuj szkielet modelu do potwora, naucz go w głębokim uczniu i włóż do komory symulacji. Mroczny metal, duchy i zęby rekina będą powstawać bez wychodzenia z bazy."
+	]
+	quest.26CE0F46E7DE3988.title: "Potwory w komputerze"
+	quest.26E192A0C1146670.quest_desc: [
+		"Zbroja kwantowa ma ochronę podobną do netherytu, a część obrażeń bierze na siebie jej bufor energii. Każda część to netherytowy odpowiednik, płyty stopu kwantowego, procesory kwantowe i &6mechanizm fuzyjny&r."
+		""
+		"Włóż część do &6punktu dostępu bezprzewodowego&r ME, żeby połączyć ją z siecią. Karty ulepszeń dodasz w jej oknie (klawisz N): karmienie z sieci, magnes, regenerację, ładowanie ekwipunku i lot."
+	]
+	quest.26E192A0C1146670.title: "Zbroja kwantowa"
 	quest.273D77B6FBBFC266.quest_desc: [
 		"Perły Kresu, &6stop atomowy&r, złoto i &5mechanizm arkanowy&r. Stop atomowy to wysoki poziom infuzji Mekanism, więc ten rdzeń zrobisz dopiero w Epoce IV albo V."
 		""
@@ -1931,6 +2302,15 @@
 		"Piła ścina całe drzewa i tnie kłody na deski. Postawiona na ziemi działa jak tartak dla przedmiotów na taśmie."
 	]
 	quest.273F08BD96F9D80B.title: "Mechaniczna piła"
+	quest.273F7C6C649A2649.quest_desc: [
+		"Postaw piekielną dynię z dala od bazy i kliknij ją drugim eliksirem przemiany. Walka ma kilka faz: najpierw jeździec, potem on sam, a na końcu jego głowa."
+		""
+		"Weź najlepszą zbroję, łuk i zapas złotych jabłek. Przyda się też totem w drugiej ręce."
+		""
+		"Nagrodą jest &6Zguba Dusz&r (Soulbane), dyniowy pistolet z amunicją i tyle słodyczy, że starczy do wiosny."
+	]
+	quest.273F7C6C649A2649.quest_subtitle: "Najtrudniejsza walka Born in Chaos"
+	quest.273F7C6C649A2649.title: "Lord Dyniogłowy"
 	quest.2747FAF64217F194.quest_desc: [
 		"Serce sieci Applied Energistics 2. W tej paczce w środku receptury, zamiast procesora inżynieryjnego, siedzi &6mechanizm logiczny&r. Dookoła są cztery kryształy fluix i cztery bloki niebiańskiego kamienia."
 		""
@@ -1963,6 +2343,12 @@
 		"W Kresie czekają Smok, miasta Kresu z elytrami i Strażnik Kresu z Cataclysm."
 	]
 	quest.275EA34CC871BA9B.title: "Twierdza z portalem"
+	quest.2761B96747AFAB1F.quest_desc: [
+		"Każdy strzał liczy przedmioty, a nie żagle, więc pakuj. &6Paczka żagli&r to osiem żagli wokół bloku żelaza, a &6paczka belek&r cztery belki wokół bloku miedzi."
+		""
+		"Jedna paczka belek utrzyma dokładnie trzy paczki żagli, czyli 24 sztuki. Trzymaj się tej proporcji, a nic nie utknie."
+	]
+	quest.2761B96747AFAB1F.title: "Paczki"
 	quest.2799D18CDD87E32A.quest_desc: [
 		"Ta receptura jest zmieniona: infuzer już nie robi zaawansowanych układów. Złóż go na stole: &6lampa elektronowa&r Create na górze, a pod nią &6infuzowany stop&r, podstawowy układ i drugi stop."
 		""
@@ -2004,6 +2390,12 @@
 	]
 	quest.27DFAA1C45847DAB.quest_subtitle: "Bramka Epoki II"
 	quest.27DFAA1C45847DAB.title: "Mechanizm precyzyjny"
+	quest.27F6A73A080C2174.quest_desc: [
+		"&cPrześladowca&r (Nightmare Stalker) wychodzi rzadko i zawsze nocą. Osłabia cię samą obecnością, więc nie przeciągaj walki."
+		""
+		"Zostawia koszmarny pazur i skórę potwora, a czasem także swoją czaszkę."
+	]
+	quest.27F6A73A080C2174.title: "Koszmarny Prześladowca"
 	quest.27FD18EE837CA78D.quest_desc: [
 		"&6Terminal&r to ekran sieci: widzisz w nim wszystko, co leży w komórkach i podłączonych magazynach, i wyjmujesz to jednym kliknięciem."
 		""
@@ -2045,6 +2437,14 @@
 		"Tak samo działają rurociągi na płyny, gazociągi i transportery logistyczne na przedmioty. Lepsze kable, przewodzące więcej, poznasz w Epoce IV."
 	]
 	quest.2834E53B15774081.title: "Podstawowy kabel energetyczny"
+	quest.283BDB92AD18E0D4.quest_desc: [
+		"Zwierzak &6łupów&r dorzuca dodatkowe łupy z potworów i z kopania. Karmisz go bryłkami złota."
+		""
+		"&6Kowadło&r powoli naprawia uszkodzone rzeczy w twoim ekwipunku. Zjada bryłki żelaza, a przyzwane naprawi wszystko od ręki za ulubione jedzenie."
+		""
+		"&8Epoka IV: receptura w tej paczce wymaga &6mechanizmu przemysłowego&8."
+	]
+	quest.283BDB92AD18E0D4.title: "Łupy i kowadło"
 	quest.2841B858EF4CE0B8.quest_desc: [
 		"Rytuał &6Wyłom na skraju Królestwa Demonów&r zużywa dużo EV i stawia przy głównym kamieniu &6Filar inwersji&r. Kliknij go, żeby wejść do Przedsionka w wymiarze lochów. Drugi filar po drugiej stronie zabierze cię z powrotem."
 		""
@@ -2061,6 +2461,14 @@
 		"Jeśli coś jest źle, stacja powie co: brak kontrolera, za długi wagon albo wózek w złym miejscu."
 	]
 	quest.28628861E73E90E6.title: "Pierwszy pociąg"
+	quest.286CF102CCFCD5CB.quest_desc: [
+		"Kompaktowe maszyny nie mają w tej wersji tuneli, więc rur ani kabli nie przeciągniesz przez ścianę. Wszystko dostarczasz bezprzewodowo."
+		""
+		"Przedmioty i płyny prześlą &6skrzynie i zbiorniki Ender Storage&r, energię &6Flux Networks&r, a całą sieć ME &6most kwantowy&r. Wszystkie trzy wymagają &5mechanizmu arkanowego&r."
+		""
+		"Pokój pracuje tylko wtedy, gdy jest załadowany. Kiedy wychodzisz, maszyny w środku stają, chyba że postawisz tam &6ładowarkę chunków&r z Create: Power Loader."
+	]
+	quest.286CF102CCFCD5CB.title: "Prąd i surowce w środku"
 	quest.28776D4507CD445D.quest_desc: [
 		"Robit to mały robot-towarzysz: chodzi za tobą, może zbierać przedmioty z ziemi, ma własny piec i stół rzemieślniczy. Stawiasz go na stoisku ładującym i tam się ładuje."
 		""
@@ -2072,13 +2480,19 @@
 		""
 		"Duch górnik mieszka w &6magicznej lampie&r. Foliot górnik powstaje w rytuale foliota z pustej lampy, kilofa z iesnium, żelaza i żwiru. Włóż lampę do szybu, a górnik zacznie przynosić rudy."
 		""
-		"Lampa zużywa się z czasem. Lepsi górnicy (Djinni, Afrit, Marid) wydobywają więcej i rzadsze rudy."
+		"Lampa zużywa się z czasem. Lepsi górnicy (Djinni, Afrit, Marid) wydobywają więcej i rzadsze rudy. W tej paczce rytuał górnika Djinni od rud wymaga &5mechanizmu arkanowego&r."
 	]
 	quest.28809AD2E0E94D29.title: "Wymiarowy szyb kopalniany"
+	quest.2884C30572B6B94E.quest_desc: [
+		"Dwa patyki i deska. Kliknij wiosłem blisko wody, a łódź ruszy do przodu. Przytrzymaj prawy przycisk, żeby wiosłować bez przerwy."
+		""
+		"Nie potrzebuje wiatru, paliwa ani obrotów, więc dobrze mieć je na pokładzie, gdy zawiedzie wszystko inne."
+	]
+	quest.2884C30572B6B94E.title: "Wiosło"
 	quest.28A41BB5994EDBC2.quest_desc: [
 		"Połącz go z terminalem magazynu, klikając w niego, a otworzysz magazyn z każdego miejsca w zasięgu."
 		""
-		"Wersja zaawansowana, ulepszona netherytem na stole kowalskim, ma znacznie większy zasięg."
+		"Wersja zaawansowana ma znacznie większy zasięg. Zrobisz ją na stole kowalskim z szablonu ulepszenia netherytem i &6mechanizmu logicznego&r."
 	]
 	quest.28A41BB5994EDBC2.title: "Terminal bezprzewodowy"
 	quest.28B35A7F911E9A32.quest_desc: [
@@ -2100,6 +2514,14 @@
 		"Następny krok to &6utleniacz chemiczny&r: z yellowcake zrobi gazowy tlenek uranu."
 	]
 	quest.28B8196F6FB46303.title: "Uran Yellowcake"
+	quest.28BBB5E7EEE6F2A2.quest_desc: [
+		"Stalową linę rozciągniesz nawet na &61000 bloków&r, a po naciągniętej da się też chodzić."
+		""
+		"Dwa bloczki ustawione naprzeciw siebie zaciskają się na linie. Zamontowana na nich kabina pojedzie wszędzie tam, gdzie prowadzi lina: na drugi brzeg, na szczyt góry albo do kopalni."
+		""
+		"W recepturze bloczka jest &6mechanizm żyroskopowy&r, ten sam co w sterowcach."
+	]
+	quest.28BBB5E7EEE6F2A2.title: "Kolejka linowa"
 	quest.28BD13705B2232FD.quest_desc: [
 		"Rechiseled dodaje &6dłuto&r (żelazo i patyk): włóż do niego stos bloków, wybierz wzór i zamień cały stos naraz. Dodatek łączy jego warianty z Chipped."
 		""
@@ -2115,7 +2537,7 @@
 	quest.28C726CE6BFE00CF.quest_desc: [
 		"Powah ma własny reaktor na &6uraninit&r (z rudy uraninitu albo z uranu Mekanism w kuli energetyzującej). Postaw 36 bloków reaktora tego samego poziomu w kolumnę 3x3, wysoką na 4 bloki, a złożą się w jeden reaktor."
 		""
-		"Reaktor spala uraninit. Węgiel i redstone w jego slotach poprawiają pracę, a chłodziwo (np. lód) obniża temperaturę. Każdy blok ma w sobie obudowę dielektryczną, czyli mechanizm indukcyjny, więc to drogi, ale prosty sposób na dużo prądu."
+		"Reaktor spala uraninit. Węgiel i redstone w jego slotach poprawiają pracę, a chłodziwo (np. lód) obniża temperaturę. W tej paczce każde cztery bloki kosztują &6mechanizm przemysłowy&r, a od poziomu niotycznego także logiczny, więc to drogi, ale prosty sposób na dużo prądu."
 	]
 	quest.28C726CE6BFE00CF.title: "Reaktor Powah"
 	quest.28DFF8B4BCCCB5EF.quest_desc: [
@@ -2130,6 +2552,18 @@
 		"Księga arcymaga otwiera glify trzeciego kręgu, najpotężniejsze zaklęcia Ars Nouveau."
 	]
 	quest.28E5DBC4A2935009.title: "Księga Zaklęć Arcymaga"
+	quest.28E679CBB22D4221.quest_desc: [
+		"Kraby pustelniki noszą różne domki. Mniej więcej &6co dziesiąty&r ma na plecach konchę."
+		""
+		"Podejdź do niego z &6muszlą łodzika&r i kliknij: krab zamieni się z tobą na muszle."
+	]
+	quest.28E679CBB22D4221.title: "Złowroga koncha"
+	quest.28E8D0E6EC10663C.quest_desc: [
+		"Na stole kowalskim połącz wędkę z netherytowym ulepszeniem i sztabką netherytu."
+		""
+		"Taka wędka łowi w lawie z każdym haczykiem, ryby mają o jedną czwartą mniej sił, a bezbłędny połów częściej kończy się złotą."
+	]
+	quest.28E8D0E6EC10663C.title: "Netherytowa wędka"
 	quest.28E9E1B9A3740F43.quest_desc: [
 		"Koks to czystsze i mocniejsze paliwo niż węgiel. Wielki piec spala go przy robieniu stali."
 		""
@@ -2142,6 +2576,13 @@
 		"To najprostszy generator Powah. Inne generatory korzystają z lawy, ciepła albo słońca."
 	]
 	quest.29005D4CE364CD21.title: "Furnator"
+	quest.29178D2BE4F31B9C.quest_desc: [
+		"Zapisz w nim punkt domowy, a jednym kliknięciem wrócisz do bazy z dowolnej wyprawy. Każdy skok kosztuje trochę jedzenia, czyli bryłek żelaza."
+		""
+		"Jak każda teleportacja w tej paczce, wymaga &5mechanizmu arkanowego&r."
+	]
+	quest.29178D2BE4F31B9C.quest_subtitle: "Magia przestrzeni"
+	quest.29178D2BE4F31B9C.title: "Dom"
 	quest.291E437C0E7B9AE9.quest_desc: [
 		"Komnaty prób to podziemne kompleksy z miedzi i tufu. Spawnery prób wypuszczają fale potworów i bryz, a po walce dają &6klucze prób&r."
 		""
@@ -2173,6 +2614,13 @@
 		"Biodiesel to paliwo generatora diesla. Jego wysokocetanowa odmiana pali się jeszcze dłużej."
 	]
 	quest.2975808F5304A772.title: "Rafineria"
+	quest.297D0E3C50864F82.quest_desc: [
+		"Oba moduły, oko Kresu, szyba, żelazo i &6mechanizm przemysłowy&r. Kliknij urządzeniem w postawioną maszynę, a znajdziesz się w środku."
+		""
+		"W pokoju prawy przycisk wyprowadza cię na zewnątrz, a prawy przycisk z kucnięciem ustawia miejsce, w którym będziesz się tam pojawiać."
+	]
+	quest.297D0E3C50864F82.quest_subtitle: "Klucz do środka"
+	quest.297D0E3C50864F82.title: "Osobiste urządzenie zmniejszające"
 	quest.29A46EB5DC994DAE.quest_desc: [
 		"Podniesione przedmioty trafiają prosto do plecaka, a nie do ekwipunku. Ustaw filtr, żeby łapał tylko to, czego chcesz: rudy, bruk albo łupy."
 		""
@@ -2208,7 +2656,9 @@
 	quest.2A2C592FFB10C34A.quest_desc: [
 		"&6Gadżet budowania&r stawia wiele bloków naraz według wybranego kształtu, a &6gadżet wymiany&r podmienia całe ściany na inny blok."
 		""
-		"Gadżety działają na prąd: naładuj je w ładowarce. Gadżet kopiuj-wklej przeniesie nawet całą budowlę."
+		"Gadżety działają na prąd: naładuj je w ładowarce. Gadżet kopiuj-wklej przeniesie nawet całą budowlę, ale kosztuje już mechanizm przemysłowy."
+		""
+		"&8Epoka III: receptura w tej paczce wymaga &6mechanizmu indukcyjnego&8."
 	]
 	quest.2A2C592FFB10C34A.title: "Gadżety budowlane"
 	quest.2A2EC2E21CCE16C9.quest_desc: [
@@ -2259,6 +2709,13 @@
 		"Shulkery mnożą się, gdy trafi je pocisk innego shulkera, więc da się zbudować ich farmę."
 	]
 	quest.2AACA3B2015D93A0.title: "Shulkerowa skrzynia"
+	quest.2AB5433D2B1B3506.quest_desc: [
+		"Napierśnik z nadprzewodzących płyt i cewek, chłodzony ogniwami, z &6mechanizmem fuzyjnym&r w środku. Dopóki ma energię, latasz bez ograniczeń."
+		""
+		"&8Epoka VI: receptura w tej paczce wymaga &6mechanizmu fuzyjnego&8."
+	]
+	quest.2AB5433D2B1B3506.quest_subtitle: "Epoka VI: nadprzewodniki"
+	quest.2AB5433D2B1B3506.title: "Gravichestplate"
 	quest.2AB9D6E60FCDE79E.quest_desc: [
 		"Mielarka rozdrabnia rudę na dwa kawałki surowca, a surowiec na pył. To proste podwajanie rud na prąd."
 		""
@@ -2365,7 +2822,7 @@
 	quest.2BEC8FBF2A735776.quest_desc: [
 		"Wieżyczki Open Modular Turrets stoją na &6podstawie&r. Podstawa magazynuje prąd i amunicję, a w jej okienku ustawiasz właściciela, zaufanych graczy i to, do kogo strzelać: do potworów, zwierząt albo graczy."
 		""
-		"Podstawy i części wieżyczek mają pięć poziomów. Mocniejsza wieżyczka potrzebuje mocniejszej podstawy, więc ulepszaj je razem."
+		"Podstawy i części wieżyczek mają pięć poziomów. Mocniejsza wieżyczka potrzebuje mocniejszej podstawy, więc ulepszaj je razem. W tej paczce pierwsza podstawa wymaga &6mechanizmu indukcyjnego&r, druga i trzecia przemysłowego, czwarta logicznego, a piąta fuzyjnego."
 	]
 	quest.2BEC8FBF2A735776.title: "Podstawa wieżyczki"
 	quest.2C02C5C699A09A5E.quest_desc: [
@@ -2391,10 +2848,16 @@
 		"Fluoryt rozpuszczony w kwasie siarkowym daje &6kwas fluorowodorowy&r, a zmielony na pył trafia do kulek polonu i plutonu."
 	]
 	quest.2C527DDE5CD80909.title: "Fluoryt"
+	quest.2C5E2DD02586F017.quest_desc: [
+		"Wokół rdzenia zbudujesz prostopadłościan, najwyżej 7x7x7 bloków. Cała zewnętrzna warstwa to &6szkło strukturalne&r, a środek musi być pełny: luki zatkaj &6jednostkami kwantowymi&r."
+		""
+		"&6Akcelerator&r dodaje osiem koprocesorów, a &6magazyn&r pamięć. Do tego po jednym: &6wielowątkowiec&r mnoży koprocesory przez cztery, a &6splatacz danych&r tak samo mnoży pamięć."
+	]
+	quest.2C5E2DD02586F017.title: "Większy komputer"
 	quest.2CA7A51DBE9146B2.quest_desc: [
 		"Refined Types dodaje dyski na nowe rzeczy: &6energię&r FE, &6źródło&r Ars Nouveau i &6dusze&r z Industrial Foregoing: Souls. Wkładasz je do zwykłego napędu dysku."
 		""
-		"&6Zasilacz sieci&r bierze prąd z dysków energii i sam utrzymuje nim sieć. Dzięki temu nadmiar energii z generatorów nie przepada."
+		"&6Zasilacz sieci&r bierze prąd z dysków energii i sam utrzymuje nim sieć. Dzięki temu nadmiar energii z generatorów nie przepada. Nieskończone dyski tego dodatku to dopiero Epoka VI: każdy wymaga mechanizmu fuzyjnego."
 	]
 	quest.2CA7A51DBE9146B2.title: "Refined Types"
 	quest.2CA863C28EADC237.quest_desc: [
@@ -2411,6 +2874,13 @@
 		"Starbuncle przenosi przedmioty między skrzyniami i sam zbiera dojrzałą żurawinę. To twoja pierwsza magiczna logistyka."
 	]
 	quest.2CC8551DEDC3724E.title: "Starbuncle"
+	quest.2CDEA0005E05B39E.quest_desc: [
+		"Przyklej do ramy pojazdu cztery &6mocowania kół&r i załóż na nie opony z wału i suszonych wodorostów. Mniejsze sprawdzą się na płaskim, a te potwornie wielkie przejadą po wszystkim."
+		""
+		"Do mocowań doprowadź obroty. Sygnał redstone z góry hamuje koło, a sygnał z boku skręca je w tamtą stronę. Panelem na mocowaniu ustawisz twardość zawieszenia."
+	]
+	quest.2CDEA0005E05B39E.quest_subtitle: "Offroad: pojazdy na fizyce Aeronautics"
+	quest.2CDEA0005E05B39E.title: "Koła i zawieszenie"
 	quest.2CE2B5F9FE4CF246.quest_desc: [
 		"Przekładnia rozdziela obroty na cztery strony naraz, bez kombinowania z kołami. Przydaje się w ciasnych miejscach."
 	]
@@ -2490,7 +2960,7 @@
 		""
 		"W tej paczce wymaga &5mechanizmu arkanowego&r, więc postawisz ją dopiero po pierwszych krokach w magii."
 		""
-		"&6Międzywymiarowa sakwa&r otworzy skrzynię o tych samych kolorach z każdego miejsca, prosto z ekwipunku."
+		"&6Międzywymiarowa sakwa&r otworzy skrzynię o tych samych kolorach z każdego miejsca, prosto z ekwipunku. Ona też wymaga mechanizmu arkanowego."
 	]
 	quest.2D774E8D3BF8DE51.title: "Międzywymiarowa skrzynia"
 	quest.2D9B6F318144C6A9.quest_desc: [
@@ -2552,6 +3022,13 @@
 		"Nasycacze skraplacza zamieniają zużytą parę z powrotem w wodę, którą możesz zawrócić do reaktora."
 	]
 	quest.2EBFFFBEE0C330A2.title: "Turbina przemysłowa"
+	quest.2ED13494FA93ED52.quest_desc: [
+		"&6Plecak Odrzutowy&r Oritech lata na prądzie, a na turbopaliwie jest jeszcze szybszy. Połączony z elytrami i jednostkami przetwarzającymi daje &6Wzmocnioną Elytrę&r."
+		""
+		"Plecak Mekanism lata na wodorze, a spalinowy z Modern Industrialization na dowolnym paliwie płynnym. Wszystkie trzy wymagają &6mechanizmu przemysłowego&r, więc wybierz ten, do którego masz paliwo."
+	]
+	quest.2ED13494FA93ED52.quest_subtitle: "Oritech, Mekanism, Modern Industrialization"
+	quest.2ED13494FA93ED52.title: "Plecaki Epoki IV"
 	quest.2ED5B96817604CA4.quest_desc: [
 		"Rakieta poziomu 2 ma korpus z bloków deshu, &6zbiorniki deshowe&r i &6silnik deshowy&r. W tej paczce silnik deshowy zamiast wentylatora wymaga &6mechanizmu logicznego&r, a w środku nadal ma silnik stalowy."
 		""
@@ -2572,6 +3049,12 @@
 		"W recepturze ma rdzeń teleportacyjny, stopy atomowe, ostateczne układy i rafinowany obsydian. Świetny do zasilania odległej bazy."
 	]
 	quest.2EFE08DEEF772EB3.title: "Wiązanioporter Kwantowy"
+	quest.2F1DF6558D653EE8.quest_desc: [
+		"Skóra, nić, diament i skrzynia. Wrzuć do torby jedzenie, noś ją na pasku, a zwierzaki będą jadły prosto z niej."
+		""
+		"Część zwierzaków je &6bryłki&r: diamentu, szmaragdu, obsydianu, węgla, lazurytu albo perły Kresu. Każdy z tych surowców rozłożysz w siatce na dziewięć bryłek."
+	]
+	quest.2F1DF6558D653EE8.title: "Torba na karmę"
 	quest.2F26FCBDAC49E13A.quest_desc: [
 		"Silnik Oritech powstaje z czterech sztabek stali, dwóch cewek magnetycznych i &6mechanizmu przemysłowego&r. W montażowni Oritech z jednego mechanizmu wyjdą od razu dwa silniki."
 		""
@@ -2588,9 +3071,16 @@
 	quest.2F4C6B4EF5A66F9C.quest_desc: [
 		"Ramki logistyczne kładziesz na skrzyniach i maszynach: ramka dostawcy udostępnia przedmioty, a ramka zamawiającego prosi o konkretne rzeczy."
 		""
-		"&6Dron logistyczny&r sam przewozi przedmioty między ramkami w swoim zasięgu. To prosta sieć transportu bez rur."
+		"&6Dron logistyczny&r sam przewozi przedmioty między ramkami w swoim zasięgu. To prosta sieć transportu bez rur. On też kosztuje mechanizm przemysłowy."
 	]
 	quest.2F4C6B4EF5A66F9C.title: "Logistyka dronów"
+	quest.2F4EE47E4CACD37A.quest_desc: [
+		"Duplikator mobów tworzy kopie potwora zamkniętego w narzędziu do więzienia mobów. Zasila go prąd i płynne doświadczenie."
+		""
+		"W tej paczce do receptury trafiają &6mechanizm logiczny&r i &6kula przywoływacza&r: technika daje energię, a kula wie, kogo wezwać."
+	]
+	quest.2F4EE47E4CACD37A.quest_subtitle: "Epoka V, Industrial Foregoing"
+	quest.2F4EE47E4CACD37A.title: "Kula w maszynie"
 	quest.2F6EE3905FD12045.quest_desc: [
 		"Świat jest pełen potworów: creepery, endermani, nowe stwory z modów i wielkie bossy. Tarcza w drugiej ręce blokuje większość ciosów i strzał."
 	]
@@ -2613,6 +3103,12 @@
 		"Arkusze są w neutronowym aktywatorze słonecznym (Epoka VI), formach modułów, obudowach ZFN (SPS) i całym MekaPancerzu. Zautomatyzuj komorę reakcji, bo plastiku będzie trzeba dużo."
 	]
 	quest.2F83EB7AA9BB966D.title: "Arkusz HDPE"
+	quest.2FC68B4847EE4A32.quest_desc: [
+		"Trzymany w ręce ratuje przed śmiertelnym ciosem i daje chwilę regeneracji oraz siły. Płacisz za to całą sytością i samym totemem."
+		""
+		"W tej paczce robisz go z roztrzaskanej czaszki, dwóch ciemnodębowych pni, dwóch eterycznych duchów, nasiona chaosu i &6mechanizmu precyzyjnego&r."
+	]
+	quest.2FC68B4847EE4A32.title: "Totem śmierci"
 	quest.2FCA1E9997C70CC3.quest_desc: [
 		"Zrób cały zestaw: hełm, napierśnik, nogawice, buty i rękawice. Rękawice to akcesorium: zakładasz je w menu akcesoriów Aetheru (przycisk w ekwipunku), tak jak pierścienie, wisiory i peleryny."
 		""
@@ -2630,6 +3126,12 @@
 	]
 	quest.2FD1C611A1FB24FA.quest_subtitle: "Metal Mekanism"
 	quest.2FD1C611A1FB24FA.title: "Osm"
+	quest.2FD5837BFBB7898B.quest_desc: [
+		"Homary, kraby, krewetki i małże upieczesz w piecu, wędzarni albo na ognisku. Większe ryby rozłożysz na stole na mięso i steki."
+		""
+		"Ryby z tego moda pasują też do receptur, które proszą o dowolną rybę."
+	]
+	quest.2FD5837BFBB7898B.title: "Owoce morza"
 	quest.2FD9AFDDDB5F73A9.quest_desc: [
 		"&6Kaloryt&r wydobędziesz tylko na &6Wenus&r. Doleci tam rakieta poziomu 3 (rozdział Kosmos), a przeżyjesz w skafandrze netherytowym."
 	]
@@ -2652,7 +3154,7 @@
 	quest.3016C561A97DC59A.quest_desc: [
 		"Totem trzymany w ręce raz uratuje cię przed śmiercią: przywróci trochę życia i da krótką regenerację oraz odporność na ogień."
 		""
-		"Upuszczają go przywoływacze z leśnych rezydencji i z najazdów illagerów. Na każdą walkę z bossem zabieraj jeden."
+		"Upuszczają go przywoływacze z leśnych rezydencji i z najazdów illagerów. Na każdą walkę z bossem zabieraj jeden. Gdy poznasz magię, zrobisz go też w &6aparaturze zaklinającej&r Ars Nouveau: złote jabłko, a wokół mechanizm arkanowy, bloki szmaragdu i złota, żyzna esencja i Niebiańska Perła."
 	]
 	quest.3016C561A97DC59A.title: "Totem nieśmiertelności"
 	quest.3017A375913D524A.quest_desc: [
@@ -2701,10 +3203,18 @@
 		"Dobra alternatywa dla kół kruszących Create, gdy nie masz miejsca na kinetykę."
 	]
 	quest.30B70105564FE8E6.title: "Kruszarka"
+	quest.30D2B8FD397D30B0.quest_desc: [
+		"Gdy masz już &6rdzeń fuzji&r Draconic Evolution, kula energetyzująca idzie na emeryturę. Katalizatorem jest &6rdzeń wywerny&r, a na wtryskiwacze trafiają 3 mechanizmy logiczne oraz po dwa: kulki polonu, kryształy nitro, sztabki blutonium i stopy atomowe."
+		""
+		"Za 60 mln FE dostajesz cztery mechanizmy fuzyjne. Potrzebujesz do tego jedenastu wtryskiwaczy co najmniej poziomu wywerny."
+	]
+	quest.30D2B8FD397D30B0.title: "Mechanizmy fuzyjne w fuzji"
 	quest.30E421CDD1F3EAFB.quest_desc: [
 		"Aquaculture 2 dodaje dziesiątki ryb zależnych od biomu: inne złowisz w rzece, inne w oceanie, w dżungli czy na bagnach. Żelazna wędka jest mocniejsza od zwykłej i ma miejsca na wyposażenie."
 		""
 		"Łów w różnych miejscach. Czasem wyciągniesz skrzynkę, butelkę z wiadomością albo skarb Neptuna."
+		""
+		"Drugi sposób na ryby, z minigrą, legendami i skupem za szmaragdy, opisuje rozdział &6Łowca gwiazd&r."
 	]
 	quest.30E421CDD1F3EAFB.title: "Żelazna wędka"
 	quest.31131787F3477BEC.quest_desc: [
@@ -2719,6 +3229,20 @@
 		"Z modułem gracza (Mk3, moduł wciągający Mk2, diamentowy hełm i napierśnik, czaszka witherowego szkieleta) router sięgnie nawet do twojego ekwipunku."
 	]
 	quest.3137573AD4F1867A.title: "Moduł nadawczy Mk3"
+	quest.3145719060D8169E.quest_desc: [
+		"Krzesła działają jak siedzenia Create: usadzisz na nich pasażerów pociągu, sterowca i kolejki. Kluczem zmienisz oparcie i podłokietniki."
+	]
+	quest.3145719060D8169E.quest_subtitle: "Create: Interiors"
+	quest.3145719060D8169E.title: "Krzesła na pokład"
+	quest.314B5CA1E14BC046.quest_desc: [
+		"&6Dyfuzor tlenu&r z sygnałem redstone wypycha wodę ze szczelnego okrętu i napełnia go powietrzem. Zużywa 50 mB tlenu na sekundę."
+		""
+		"Tlen robi &6elektrolizer&r z wody i 250 FE na tick. Włóż &6wał&r w miejsce na moduł, a sam wytworzy prąd z obrotów: 4 FE na tick za każdy obrót na minutę, najwyżej 1000. Nadmiar wyprowadzisz kablem, dlatego w tej paczce wymaga &6mechanizmu przemysłowego&r."
+		""
+		"Nie musisz na niego czekać. Dyfuzor przyjmie też tlen z Mekanism albo Ad Astra, więc możesz wypłynąć wcześniej ze zbiornikiem napełnionym w bazie. W drugą stronę też działa: tlen z elektrolizera pasuje do maszyn Ad Astra."
+	]
+	quest.314B5CA1E14BC046.quest_subtitle: "Epoka IV: własny tlen"
+	quest.314B5CA1E14BC046.title: "Suchy pokład"
 	quest.316446981B3696E6.quest_desc: [
 		"Obsydian zmiel w kruszarce na pył (jeden blok daje cztery), a pył z 10 jednostkami diamentu da w infuzerze &6pył rafinowanego obsydianu&r."
 		""
@@ -2733,6 +3257,12 @@
 		"Dojrzały ryż zbierasz w wiechach. Pokrój je nożem na desce, a dostaniesz ryż i słomę. Ryż trafi do smażonego ryżu, rolek i uczt."
 	]
 	quest.31A088F6A7F7880E.title: "Pola ryżowe"
+	quest.31D17671CE4734CF.quest_desc: [
+		"Wirnik na wale, dookoła &6stojany&r, na końcu szczotki: im szybciej się kręci, tym wyższe napięcie. Wirnik wymaga w tej paczce &6mechanizmu indukcyjnego&r, jak każdy generator."
+		""
+		"&6Konwerter&r łączy tę sieć ze zwykłą energią FE, a &6transformator&r podnosi napięcie na długie linie, żeby mniej prądu szło w ciepło."
+	]
+	quest.31D17671CE4734CF.title: "Alternator i konwerter"
 	quest.31DB1C90BCBE4823.quest_desc: [
 		"Pokonana Chimera zostawia &6Hołd Wildena&r, jedno z najcenniejszych trofeów magii."
 		""
@@ -2773,16 +3303,31 @@
 		"Drużyna dzieli postęp questów i działki. Podzielcie się pracą: ktoś buduje linię Create, ktoś szuka rud, ktoś zajmuje się magią."
 	]
 	quest.32513E6C78C800C7.title: "Gra w drużynie"
+	quest.3253B2DD78F7EA35.quest_desc: [
+		"Dwie sztabki mrocznego metalu i rękojeść. Miecz zadaje dodatkowe obrażenia &6nieumarłym&r, czyli większości tego, co chodzi po nocy."
+		""
+		"Zaklinasz go jak każdy inny miecz."
+	]
+	quest.3253B2DD78F7EA35.title: "Naostrzony miecz"
 	quest.327CD505D5F851CB.quest_desc: [
 		"Aplikator robi to, co gracz: klika przedmiotem w blok albo w przedmiot przed sobą. W tej paczce jego korpusem jest &6mechanizm kinetyczny&r."
 		""
 		"Trzy aplikatory nad taśmą to linia &6montażu sekwencyjnego&r, w której przedmiot przechodzi przez kolejne kroki."
 	]
 	quest.327CD505D5F851CB.title: "Aplikator"
+	quest.32C6DD6F5229B315.quest_desc: [
+		"Postaw dwa &6punkty kotwiczące&r i połącz je torem: sam wygnie się w płynny łuk, a kluczem poprawisz jego kształt. Tor składa linia montażowa z metalowej belki i bryłek."
+		""
+		"Łańcuch przeciągnięty po torze tworzy wyciąg napędzany wałem. Wagoniki łączysz w skład, klikając jednym w drugi, i możesz na nich budować."
+	]
+	quest.32C6DD6F5229B315.quest_subtitle: "Create: Coasters Simulated"
+	quest.32C6DD6F5229B315.title: "Kolejka górska"
 	quest.32DBB84354C7C4AC.quest_desc: [
 		"Wyższe poziomy podstaw robisz ze złota, diamentów i obsydianu. &6Wyrzutnia rakiet&r ma części czwartego poziomu, a wieżyczka laserowa i działo szynowe piątego, więc stawiaj je na równie mocnych podstawach."
 		""
 		"Mocne wieżyczki zużywają dużo prądu, więc podepnij podstawę do porządnej sieci."
+		""
+		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
 	]
 	quest.32DBB84354C7C4AC.title: "Wyrzutnia rakiet"
 	quest.32F4C9F670E355B7.quest_desc: [
@@ -2864,6 +3409,12 @@
 		"Konewki z esencji podlewają szybciej i większy obszar."
 	]
 	quest.344DB638C1C86F1C.title: "Konewka"
+	quest.346D705782065F07.quest_desc: [
+		"Na koniec zepnij wszystko w sieci. Zapisz hurtowe receptury jako &6wzory przetwarzania&r, włóż je do dostawców wzorów przy maszynach i ustaw w &6ME Requester&r, ile mechanizmów ma zawsze leżeć w magazynie."
+		""
+		"Zacznij od trzydziestu dwóch przemysłowych i trzydziestu dwóch logicznych. Kiedy zabierzesz kilka do budowy, sieć sama zamówi następną partię."
+	]
+	quest.346D705782065F07.title: "Zapas, który sam się uzupełnia"
 	quest.3497D4DA8A732513.quest_desc: [
 		"Pył strumienia, obsydian i &5mechanizm arkanowy&r dają cztery rdzenie. Pył strumienia powstaje z redstone wrzuconego na obsydian leżący na skale macierzystej (szczegóły pokaże JEI)."
 		""
@@ -2877,12 +3428,30 @@
 		"To miejsce, w którym technika i magia ostatecznie spotykają się w jednej recepturze."
 	]
 	quest.34D64B15C343D54B.title: "Mechanizmy fuzyjne i arkanowe"
+	quest.34EDD86A104F4065.quest_desc: [
+		"Osobliwość, dwa pyły Kresu, dwa pyły niebiańskiego kamienia i 100 mB lawy w komorze reakcji dają dwie &6roztrzaskane osobliwości&r."
+		""
+		"Wchodzą prawie do wszystkiego, co kwantowe. Zadbaj o stałe źródło osobliwości: kondensator na nadmiar bruku albo kule materii w komorze."
+	]
+	quest.34EDD86A104F4065.title: "Roztrzaskana osobliwość"
+	quest.34F67716E3373498.quest_desc: [
+		"&6Zespalacz&r Oritech składa dwa mechanizmy indukcyjne z dwóch precyzyjnych, magnesu z redstone i &6Cewki Magnetycznej&r. Nie potrzebujesz drutu ani linii montażowej Create."
+		""
+		"Partia trwa 12 sekund, a dodatki przyspieszające przy zespalaczu jeszcze ją skrócą."
+	]
+	quest.34F67716E3373498.title: "Mechanizmy indukcyjne z zespalacza"
 	quest.35347EC5DF1E4DB9.quest_desc: [
 		"Lepsza wersja mielarki. Z rudy daje więcej surowca i dorzuca produkty uboczne: z żelaza wypadnie też nikiel, a z platyny fluksyt."
 		""
 		"Postaw ją na początku linii przerobu rud zamiast mielarki."
 	]
 	quest.35347EC5DF1E4DB9.title: "Kucie Fragmentów"
+	quest.35359C35D75EF873.quest_desc: [
+		"Za krzywdzenie wieśniaków i zwierząt zbierasz punkty &cniegrzeczności&r. Złomierz (Evilometer), z bryłek mrocznego metalu i duchowego pyłu, pokaże, ile ich masz."
+		""
+		"Przy 100 punktach ktoś może po ciebie przyjść. Jeśli wolisz go nie spotkać, zrób mleko z ciasteczkami (Creepy Cookies with Milk): każda porcja odejmuje trzy punkty."
+	]
+	quest.35359C35D75EF873.title: "Złomierz"
 	quest.3562D07B67966741.quest_desc: [
 		"Ołtarz kadzielny z łupka, węgla, kłód i kuli Vitae daje &6Błogosławioną ofiarę&r. Stań przy nim i użyj kuli: jedno ceremonialne oddanie krwi zbije cię do około jednej dziesiątej zdrowia, ale da dużo więcej EV."
 		""
@@ -2909,6 +3478,12 @@
 		"Niepotrzebnych zwojów nie wyrzucaj. Kocioł Alchemiczny z wodą rozpuści je w atrament."
 	]
 	quest.359329CF26892F03.title: "Pierwszy zwój"
+	quest.35E4FB06C4448BF0.quest_desc: [
+		"&6Montażownica&r Modern Industrialization robi cztery mechanizmy kinetyczne z sześciu stopów andezytu, trzech kół zębatych i trzech płyt żelaznych. To o jedną czwartą taniej niż pod prasą."
+		""
+		"Każda partia zużywa też 100 mB &6smaru&r. Zrobisz go w mieszalniku tego samego moda z kreozotu i redstone."
+	]
+	quest.35E4FB06C4448BF0.title: "Mechanizmy kinetyczne z montażownicy"
 	quest.35E78AB6578C58CC.quest_desc: [
 		"Serce głębi wypada tylko ze &cStrażnika&r (Warden). Pokonaj go w starożytnym mieście; porady do walki znajdziesz w rozdziale &6Bossowie&r. Strażnik zostawia też od jednego do trzech &6pancerzy nadzorcy&r."
 		""
@@ -2988,6 +3563,13 @@
 	]
 	quest.371815D940E30758.quest_subtitle: "Od koła wodnego do gwiazd"
 	quest.371815D940E30758.title: "Witaj na MeowSMP!"
+	quest.3740F27F0909F2A3.quest_desc: [
+		"&6Komputer kwantowy&r to procesor rzemieślniczy, który prowadzi dowolnie wiele zleceń naraz, dopóki starczy mu pamięci. Sam rdzeń ma jej 256M i osiem koprocesorów."
+		""
+		"Działa już jako pojedynczy blok: podłącz go od góry albo od dołu. W tej paczce jego receptura wymaga &6mechanizmu fuzyjnego&r."
+	]
+	quest.3740F27F0909F2A3.quest_subtitle: "Epoka VI w sieci ME"
+	quest.3740F27F0909F2A3.title: "Rdzeń komputera kwantowego"
 	quest.374DE0E4B92CA1AE.quest_desc: [
 		"Moduł wciągający (czysty moduł i lepki tłok) zabiera przedmioty z magazynu przed routerem do jego bufora. Z modułem nadawczym w drugim slocie zrobisz przenośnik w dowolną stronę."
 	]
@@ -2995,7 +3577,7 @@
 	quest.375440380FF99B0F.quest_desc: [
 		"ExtendedAE dodaje większe wersje urządzeń: &6rozszerzony dostawca wzorów&r (dużo więcej miejsc na wzory), rozszerzony napęd, interfejs i asembler."
 		""
-		"Większość z nich powstaje w &6asemblerze kryształów&r, który robi też hurtowo fluix i procesory. &6Krajarka obwodów&r tnie bloki kwarcu i krzemu na wydrukowane obwody bez matryc."
+		"Większość z nich powstaje w &6asemblerze kryształów&r, który robi też hurtowo fluix i procesory, a w tej paczce nawet osiem mechanizmów przemysłowych naraz. &6Krajarka obwodów&r tnie bloki kwarcu i krzemu na wydrukowane obwody bez matryc. Więcej w rozdziale &6Sieć kwantowa&r."
 	]
 	quest.375440380FF99B0F.title: "ExtendedAE"
 	quest.375CA08D9B37CD84.quest_desc: [
@@ -3049,6 +3631,18 @@
 		"Im dalej jesteś od kogoś, tym ciszej go słychać. Można też utworzyć grupę, żeby rozmawiać z drużyną z każdej odległości."
 	]
 	quest.382EDFB7D7045FF8.title: "Czat głosowy"
+	quest.38560DBE3BE54EDF.quest_desc: [
+		"Rozwieś nad torami przewody na &6uchwytach trakcji&r i podłącz je do plusa, a minus uziem prętem. Pociąg z &6pantografem&r i silnikiem elektrycznym weźmie prąd prosto z sieci."
+		""
+		"W tunelach, gdzie brakuje miejsca nad torem, zadziała trzecia szyna i &6ślizgacz&r (Rail Contact Shoe)."
+	]
+	quest.38560DBE3BE54EDF.title: "Pociąg na prąd"
+	quest.38775285DC47DBCD.quest_desc: [
+		"&6Ster&r to naśladowczy panel Create i żagiel okrętowy. Postaw go na rufie, poniżej linii wody. Po nim żagle poznają, gdzie jest dziób, a łódź przestaje uciekać na boki."
+		""
+		"Zamocuj go pod &6łożyskiem obrotowym&r (Swivel Bearing) z Aeronautics. Gdy łożysko się obraca, statek skręca."
+	]
+	quest.38775285DC47DBCD.title: "Ster"
 	quest.389E27CA3704F92A.quest_desc: [
 		"Po walce na szczycie portalu pojawi się &6smocze jajo&r. Kliknięte teleportuje się, więc popchnij je tłokiem: wypadnie wtedy jako przedmiot."
 		""
@@ -3071,6 +3665,12 @@
 		"Kamienia Kresu nie musisz szukać w Kresie: opętany endermit z rytuału opętania często go upuszcza."
 	]
 	quest.3916D71A34B52224.title: "Lepsze kredy"
+	quest.392A685E14A6FFA6.quest_desc: [
+		"Szlam uratuje cię przed pewną śmiercią, a przy okazji podrzuca kulki szlamu. Potem jest głodny i dopóki nie dostanie &6złotego jabłka&r, drugi raz nie pomoże."
+		""
+		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
+	]
+	quest.392A685E14A6FFA6.title: "Szlam"
 	quest.39502AB3952B5078.quest_desc: [
 		"&6Rdzeń fuzji&r w tej paczce ma w środku &6mechanizm fuzyjny&r zamiast rdzenia drakonium: całe wytwarzanie fuzyjne otwiera się więc w Epoce VI. Postaw rdzeń fuzji, a wokół niego &6wtryskiwacze&r zwrócone w jego stronę, w jednej linii z rdzeniem i od 2 do 16 bloków od niego."
 		""
@@ -3098,6 +3698,12 @@
 		"Ze Znakiem Mistrzostwa przerobisz je w czarującym urządzeniu na pełne ognisko. Dodatek ma też zbroje żywiołów, wieżyczki zaklęć i nowych chowańców."
 	]
 	quest.39637AB682E65EF6.title: "Ars Elemental"
+	quest.396B537F9F7A5B89.quest_desc: [
+		"Kości, bryłki mrocznego metalu, roztrzaskana czaszka, rękojeść i &6kula przywoływacza&r. Laska wzywa szkielet, który walczy po twojej stronie."
+		""
+		"Kulę zawsze ma przy sobie Najwyższy Przywoływacz (Supreme Bonescaller). Rzadziej zostawia ją Misjonarz albo zwykły przywoływacz kości."
+	]
+	quest.396B537F9F7A5B89.title: "Laska przywoływacza"
 	quest.3977BF0422BD316B.quest_desc: [
 		"Kliknij twardym arkuszem w &6obudowę mosiężną&r, a zamieni się w obudowę kolejową. Aplikator zrobi to samo automatycznie."
 		""
@@ -3147,6 +3753,19 @@
 	]
 	quest.39F6C6E0D4FC8EF5.quest_subtitle: "Jak działa postęp"
 	quest.39F6C6E0D4FC8EF5.title: "Epoki i mechanizmy"
+	quest.3A0959C294D1C03C.quest_desc: [
+		"Puste ulepszenie z Ferricore, piórka, błony fantomów, kryształy Kresu i &6mechanizm logiczny&r. Włożone na stole kowalskim do &6napierśnika ze stopu Eclipse&r daje lot jak w trybie kreatywnym."
+		""
+		"Zbroja działa na prąd, więc zabierz coś do ładowania. Umiejętność włączysz w oknie ustawień przedmiotu."
+	]
+	quest.3A0959C294D1C03C.quest_subtitle: "Epoka V: Just Dire Things"
+	quest.3A0959C294D1C03C.title: "Ulepszenie lotu"
+	quest.3A37EBC5778AFBDD.quest_desc: [
+		"Rozciągnij stalową linę w poprzek pokładu, a pod swoją maszyną latającą zamontuj &6hak hamujący&r. Lądujesz jak na lotniskowcu."
+		""
+		"Sygnał redstone opuszcza ramię. Gdy przejdzie ono nie dalej niż 2 bloki od liny, złapie ją i wyhamuje maszynę. Wyłącz sygnał, a hak puści."
+	]
+	quest.3A37EBC5778AFBDD.title: "Lądowanie na pokładzie"
 	quest.3A66186A2D7E551C.quest_desc: [
 		"Diamenty najczęściej leżą tuż nad warstwą &6deepslate&r i głębiej, w okolicach poziomu Y = -58."
 		""
@@ -3177,6 +3796,21 @@
 	]
 	quest.3ADBE8B2A7B7ADE9.quest_subtitle: "Materiał Epoki IV"
 	quest.3ADBE8B2A7B7ADE9.title: "Stal"
+	quest.3B1352EE296C4977.quest_desc: [
+		"Każdy blok ma swoją głębokość. Zwykłe szyby i wełna pękają przed 30 metrem, deski po 44, kamień po 68, a blok żelaza po około 100. &6Szkło ciśnieniowe&r wytrzymuje 700, więc okna rób tylko z niego."
+		""
+		"Liczy się też kształt: szerokie, płaskie ściany trzymają gorzej, a małe pomieszczenia i grube ściany lepiej."
+		""
+		"Pęknięcia naprawisz &6kluczem&r Create. Do 120 metrów rozbity blok tylko wpuszcza wodę, głębiej zapada się cały okręt."
+	]
+	quest.3B1352EE296C4977.quest_subtitle: "Początek okrętu podwodnego"
+	quest.3B1352EE296C4977.title: "Kadłub na głębinę"
+	quest.3B1CEE3C3F6ADD9C.quest_desc: [
+		"Strzała i cztery sztabki miedzi. Płyń tam, gdzie pokazuje strzałka, a żagle wyciągną z wiatru najwięcej. W goglach inżyniera zobaczysz też dopasowanie w procentach."
+		""
+		"W deszczu wieje mocniej, a w burzy najmocniej. Wysoki brzeg po stronie, z której wieje, potrafi zasłonić wiatr."
+	]
+	quest.3B1CEE3C3F6ADD9C.title: "Wiatrowskaz"
 	quest.3B24DDF3AB778F54.quest_desc: [
 		"&6Pierścień kwantowy&r w tej paczce potrzebuje &5mechanizmu arkanowego&r. Osiem pierścieni wokół &6komory łącza kwantowego&r tworzy jeden koniec mostu (kwadrat 3x3)."
 		""
@@ -3192,6 +3826,12 @@
 	]
 	quest.3B40582F067EF173.quest_subtitle: "Metal Oritech"
 	quest.3B40582F067EF173.title: "Nikiel"
+	quest.3B75452FD308837B.quest_desc: [
+		"Skórzana tunika, trzy kawałki konopnego płótna i dwa aluminiowe pręty z Immersive Engineering. Zakładasz ją jak napierśnik i szybujesz z każdej wieży."
+		""
+		"Uważaj na prędkość: za szybki lot niszczy płótno. Ender IO ma swoją Lotnię ze skóry i Mrocznej Stali."
+	]
+	quest.3B75452FD308837B.title: "Składana lotnia"
 	quest.3B7AB6273C681B87.quest_desc: [
 		"Create: Hypertubes to szybki transport dla ludzi: szklane rury obłożone arkuszami mosiądzu. &6Wejście do rury&r potrzebuje obrotów Create, a potem wciąga cię i niesie do drugiego końca."
 		""
@@ -3217,7 +3857,7 @@
 	]
 	quest.3BD0A8B0910B394A.title: "Sztabka aethersentu"
 	quest.3BD6B6D4E0DC123E.quest_desc: [
-		"Podstawa z wiertłami wokół wydobywa rudy bez kopania. Bez soczewki daje losowe rudy, a kolorowa &6soczewka lasera&r (szyby, barwnik i lateks w Komorze Rozpuszczania) podbija szansę na rudy w jej kolorze."
+		"Podstawa z wiertłami wokół wydobywa rudy bez kopania. W tej paczce jej receptura wymaga &6mechanizmu logicznego&r z Epoki V. Bez soczewki daje losowe rudy, a kolorowa &6soczewka lasera&r (szyby, barwnik i lateks w Komorze Rozpuszczania) podbija szansę na rudy w jej kolorze."
 		""
 		"To, co wypada, zależy też od wymiaru i biomu. Sprawdź w JEI, której soczewki użyć dla potrzebnej rudy."
 	]
@@ -3235,6 +3875,12 @@
 		"Jeden stop andezytu daje kilka wałów, więc zrób ich od razu więcej."
 	]
 	quest.3C0C23BFB2AB9BE6.title: "Wał"
+	quest.3C4C84F0FAE002F4.quest_desc: [
+		"Na stole kowalskim połącz część skafandra, szablon i &6czarną perłę&r. Każda z czterech części potrzebuje własnego kompletu."
+		""
+		"Powietrza starcza teraz na &6półtorej minuty&r, solanka już nie truje, a pancerz jest tylko trochę słabszy od diamentowego."
+	]
+	quest.3C4C84F0FAE002F4.title: "Wzmocniony skafander"
 	quest.3C67A8EBA7B0CC58.quest_desc: [
 		"Zbiornik płynów z płomiennymi palnikami pod spodem i dopływem wody staje się &6kotłem&r. Silniki parowe przyczepione do jego boków dają ogromną moc."
 		""
@@ -3250,7 +3896,7 @@
 	]
 	quest.3C6D7FC5E063EEB6.title: "Poziomy świata"
 	quest.3CC1C37512249878.quest_desc: [
-		"Jedna z najdroższych relikwii: roztopiony rdzeń, kapelusz wiedźmy, oko burzy, gruczoł katalizujący, perła szlamu, chelicery, czaszka witherowego szkieletu, mgławicowe serce i książka."
+		"Jedna z najdroższych relikwii: roztopiony rdzeń, kapelusz wiedźmy, oko burzy, gruczoł katalizujący, perła szlamu, chelicery, czaszka witherowego szkieletu, mgławicowe serce, a w tej paczce zamiast książki &5mechanizm arkanowy&r."
 		""
 		"Księga zbiera ładunek z redstone i zużywa go do &6powielania przedmiotów&r: połącz ją na stole z przedmiotem, a dostaniesz go więcej. Listę przepisów pokaże JEI."
 	]
@@ -3267,6 +3913,22 @@
 		"Bloki szamotowe są w kotle i w parowym wielkim piecu."
 	]
 	quest.3D1617C363DEFE00.title: "Cegły szamotowe"
+	quest.3D3D9E503A5B6534.quest_desc: [
+		"Wskaż kierunek i trzymaj prawy przycisk: wicher poniesie cię w tamtą stronę. Berło nie chroni przed upadkiem, ale skierowane w ziemię tuż przed lądowaniem wyhamuje lot."
+		""
+		"Shift i kółko myszy zmieniają tryb: berło potrafi też odpychać i przyciągać moby, a w deszczu ciska piorunami."
+		""
+		"&8Magia: receptura w tej paczce wymaga &6mechanizmu arkanowego&8."
+	]
+	quest.3D3D9E503A5B6534.quest_subtitle: "Reliquary i mechanizm arkanowy"
+	quest.3D3D9E503A5B6534.title: "Berło wichru"
+	quest.3D59357CCEB398BB.quest_desc: [
+		"Pulpit ma gniazda na moduły: joystick, kierownicę, pedały, dźwignie i przyciski. Kliknij go pustą ręką, żeby przejąć stery, a Esc je oddaje."
+		""
+		"Każdy kierunek ruchu nadaje na własnej częstotliwości nadajnika redstone, z siłą zależną od wychylenia. Ustaw te same częstotliwości przy kołach albo śmigłach i jedziesz."
+	]
+	quest.3D59357CCEB398BB.quest_subtitle: "Create: Aeroworks"
+	quest.3D59357CCEB398BB.title: "Pulpit sterowniczy"
 	quest.3D7F43977DC11D59.quest_desc: [
 		"Połącz &6andezyt&r z &6bryłkami żelaza&r (albo cynku) na stole rzemieślniczym. Stop andezytu to szkielet prawie każdej maszyny z tej epoki."
 		""
@@ -3286,6 +3948,12 @@
 		"Drewniany most zrobisz z płotów i płyt. Macaw's Holidays doda jeszcze ozdoby na Halloween i inne święta."
 	]
 	quest.3D8BF2C857154940.title: "Mosty, płoty i ścieżki"
+	quest.3DB0FEE4E7057971.quest_desc: [
+		"Załóż złowrogi haczyk i zarzuć wędkę. Zamiast ryby wyciągniesz &cKarkinosa&r, olbrzymiego kraba w bardzo złym humorze."
+		""
+		"Walcz z dala od bazy. &6Szczypce Karkinosa&r trzymane w drugiej ręce wydłużają zasięg budowania o trzy bloki."
+	]
+	quest.3DB0FEE4E7057971.title: "Karkinos"
 	quest.3E04A6A51D7B97C8.quest_desc: [
 		"Ołtarz poziomu 2, &6blok złota&r i &625 000 EV&r. Gdy w misie zabraknie EV, rzemiosło staje i może tracić postęp, więc dołóż runy pojemności i dolewaj krwi na bieżąco."
 		""
@@ -3313,6 +3981,12 @@
 		"Otwórz rozdziały &6Bossowie&r i &6Inne wymiary&r w tej grupie."
 	]
 	quest.3E68C4D3480CD858.title: "Dalej: bossowie i wymiary"
+	quest.3E85606BDC6A7D2B.quest_desc: [
+		"&6Zbiornik balastowy&r mieści 8 wiader i wystarcza na około 75 bloków okrętu. Z wodą ciągnie w dół, pusty wypycha na powierzchnię, więc zbuduj ich tyle, ile wymaga kadłub."
+		""
+		"&6Zawór balastowy&r musi choć jednym bokiem dotykać morza. Połącz go ze zbiornikami rurą i mechaniczną pompą. Pompa ciągnąca wodę z zaworu zanurza okręt, a odwrócona go wynurza."
+	]
+	quest.3E85606BDC6A7D2B.title: "Zbiorniki balastowe"
 	quest.3EA4E94BAECA87C6.quest_desc: [
 		"W tej paczce infuzer składasz z bruku, rdzenia infuzji krwi i &6mechanizmu precyzyjnego&r na górze receptury."
 		""
@@ -3346,6 +4020,13 @@
 		"Weź tarczę, jedzenie i bloki do szybkiego zabudowania przejścia. Nie śpij w Netherze: łóżka tu wybuchają."
 	]
 	quest.3EB2523BC2404AAD.title: "Portal do Netheru"
+	quest.3ECA888BA0D40D3A.quest_desc: [
+		"Sześć ścian, oba moduły, a w środku &6blok stali&r. To jedyny rozmiar bez mechanizmu w recepturze: dobry na próbę, na schowek albo na jedną maszynę."
+		""
+		"Rozbita maszyna nie gubi pokoju. Podniesiony blok pamięta swoje wnętrze, więc możesz go przenieść razem z całą zawartością."
+	]
+	quest.3ECA888BA0D40D3A.quest_subtitle: "Pokój 3x3x3"
+	quest.3ECA888BA0D40D3A.title: "Malutka maszyna"
 	quest.3ECAD5BAEBEE8DDA.quest_desc: [
 		"Fluksyt to kryształ pełen energii. Najprościej zrobisz go z &6odłamka ametystu&r naładowanego w kuli energetyzującej Powah albo w ładowarce AE2."
 		""
@@ -3358,18 +4039,36 @@
 		"&6Koło wodne&r (segmenty z impregnowanego drewna i sztabka stali) robi to samo w płynącej wodzie. Ulepszony wiatrak z żaglami z tkaniny da jeszcze więcej mocy."
 	]
 	quest.3F0A78633F60179B.title: "Wiatrak i koło wodne"
+	quest.3F2ECD223A910F77.quest_desc: [
+		"Zacznij od jednej belki i sześciu żagli. To dopiero 120 FE na tick, ale od tej chwili sfera jest twoja."
+		""
+		"W oknie wyrzutni zobaczysz liczbę belek i żagli, moc całej sfery oraz postęp. Odhacz quest po pierwszym udanym strzale."
+	]
+	quest.3F2ECD223A910F77.title: "Pierwsze żagle na orbicie"
+	quest.3F341EA539C07C76.quest_desc: [
+		"Zwykłe &6siodło&r pozwala jeździć na dowolnym mobie. Obłożone diamentami i &6mechanizmem logicznym&r unosi go w powietrze razem z tobą."
+		""
+		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
+	]
+	quest.3F341EA539C07C76.title: "Latające siodło"
 	quest.3F642850EBA852EE.quest_desc: [
 		"YUNG's Better Jungle Temples zamienia małą świątynię w wielopoziomową budowlę z pułapkami, zagadkami i ukrytymi przejściami."
 		""
 		"Uważaj na płyty naciskowe, dozowniki ze strzałami i zapadnie. Najlepsze skarby leżą głęboko w środku."
 	]
 	quest.3F642850EBA852EE.title: "Świątynia w dżungli"
+	quest.3F790469152746E6.quest_desc: [
+		"Dwie kości Złodzieja Życia i &6kościane serce&r (pięć kości wokół zrośniętej) dają przedmiot o nazwie Dark Atrium."
+		""
+		"Użyty otacza cię na &6godzinę&r mroczną osłoną, która może uratować ci życie."
+	]
+	quest.3F790469152746E6.title: "Serce z ciemności"
 	quest.3F7BFB9A21AA5180.quest_desc: [
 		"Ręczna korba to napęd z własnych rąk: kręcisz, trzymając prawy przycisk myszy. Wystarczy, żeby sprawdzić, czy maszyna w ogóle działa."
 	]
 	quest.3F7BFB9A21AA5180.title: "Ręczna korba"
 	quest.3F8DD9EEE696C57E.quest_desc: [
-		"Wytrawioną płytkę złóż na stole z dwoma &6kondensatorami&r i dwoma &6tranzystorami&r. Oba zrobisz w komorze ciśnieniowej z bryłek, plastiku i szlamu albo redstone."
+		"Wytrawioną płytkę złóż na stole z dwoma &6kondensatorami&r i &6tranzystorem&r. W tej paczce dochodzi do tego &6podstawowy układ sterowania&r Mekanism. Kondensatory i tranzystory zrobisz w komorze ciśnieniowej z bryłek, plastiku i szlamu albo redstone."
 		""
 		"Płytki to serce linii montażowej, dronów, programatora i dynama pneumatycznego. Nieudane płytki przetopisz z powrotem na puste."
 	]
@@ -3402,6 +4101,12 @@
 		"Kostki energii, zbiorniki i kable też mają poziom elitarny. Robisz je ze wzmocnionych stopów i przedmiotu poprzedniego poziomu."
 	]
 	quest.3FB8F1EA2B1E973E.title: "Elitarny instalator poziomów"
+	quest.3FBE4580986509A1.quest_desc: [
+		"Procesor powstaje w montażu sekwencyjnym na złotym arkuszu, a linia czasem oddaje złom, więc zrób kilka na zapas."
+		""
+		"Z niego zbudujesz &6sekwencjonowany generator pulsu&r: układasz w nim listę sygnałów redstone z czasami, a on odgrywa ją po każdym impulsie. Zastąpi całą ścianę przekaźników."
+	]
+	quest.3FBE4580986509A1.title: "Sterujący Procesor"
 	quest.3FCC6379D3CD78EB.quest_desc: [
 		"Miernik wstawiony w kabel pokazuje, ile prądu przez niego płynie. Pomaga znaleźć wąskie gardło w sieci."
 	]
@@ -3489,12 +4194,31 @@
 		"Ferricore to podstawa maszyn i narzędzi Just Dire Things. Ta sama maź zamieni też blok węgla w pierwotny węgiel, lepsze paliwo."
 	]
 	quest.40CB9BABDC90A958.title: "Ferricore"
+	quest.4116FCA7A026F847.quest_desc: [
+		"Ustaw &6wiatrownice&r czerwoną strzałką w stronę &6kontrolera wiatrownicy&r, skieruj na niego wentylator i włącz go sygnałem redstone. Piszczałki postawione na wiatrownicach zagrają, gdy dostaną własny sygnał."
+		""
+		"Wysokość dźwięku obniżasz, klikając piszczałkę drugą taką samą, a oktawę zmieniasz kluczem. Taśmy z &6perforatora&r i &6czytnik taśm&r zagrają nawet cały plik MIDI."
+	]
+	quest.4116FCA7A026F847.quest_subtitle: "Create: Sound of Steam"
+	quest.4116FCA7A026F847.title: "Organy piszczałkowe"
 	quest.41844F48098C3F1F.quest_desc: [
 		"&6Kombinezon odrzutowy&r to najlepszy strój Ad Astra: chroni jak skafander netherytowy, a do tego pozwala latać."
 		""
 		"Napierśnik powstaje ze skafandra netherytowego, silnika i zbiorników kalorytowych oraz kondensatorów etrionicznych. Pozostałe części zrobisz z kalorytu i netherytowego skafandra."
 	]
 	quest.41844F48098C3F1F.title: "Kombinezon odrzutowy"
+	quest.4189B7677D8BF1EA.quest_desc: [
+		"Karta bazowa, elytry, piórka, płyty stopu kwantowego i odrobina TNT. Zainstalowana w &6napierśniku kwantowym&r daje lot jak w trybie kreatywnym, z prędkością do ustawienia suwakiem."
+	]
+	quest.4189B7677D8BF1EA.quest_subtitle: "Zbroja kwantowa AdvancedAE"
+	quest.4189B7677D8BF1EA.title: "Karta lotu"
+	quest.418B24015FB9B4D3.quest_desc: [
+		"Ta sama receptura, ale w środku jest &6mechanizm przemysłowy&r. W takim pokoju zmieścisz już małą linię: piec, kruszarkę, skrzynię i trochę kabli."
+		""
+		"Barwnikiem przefarbujesz postawioną maszynę, żeby odróżnić jedną halę od drugiej."
+	]
+	quest.418B24015FB9B4D3.quest_subtitle: "Pokój 5x5x5"
+	quest.418B24015FB9B4D3.title: "Mała maszyna"
 	quest.41B4718883DBF03F.quest_desc: [
 		"Mikser nad tyglem łączy składniki: z andezytu i bryłek żelaza robi stop andezytu dużo taniej niż stół."
 		""
@@ -3508,6 +4232,12 @@
 	]
 	quest.41B4C5F5B489A324.quest_subtitle: "Droga do Kresu"
 	quest.41B4C5F5B489A324.title: "Oczy Kresu"
+	quest.41BFB5EB5BF5EFB8.quest_desc: [
+		"Zasłoń się &6tarczą&r, gdy rekin atakuje, a zostawi na niej ząb. Samo zabicie rekina daje tylko steki."
+		""
+		"Trzy zęby i dwa pręty z pryzmarynu to &6trójząb&r, bez polowania na utopce."
+	]
+	quest.41BFB5EB5BF5EFB8.title: "Ząb rekina"
 	quest.41C703C3CA48413B.quest_desc: [
 		"Świat MeowSMP jest pełen budowli z wielu modów: świątyń, lochów, podziemnych wiosek, okrętów i starożytnych miast. W środku czekają skarby, ale też pułapki i silne potwory."
 		""
@@ -3523,6 +4253,18 @@
 		"Im więcej żagli, tym więcej siły. Wiatrak działa wszędzie, także z dala od wody."
 	]
 	quest.41D0E497D05FBC9A.title: "Wiatrak"
+	quest.41D65EE0A58A96BF.quest_desc: [
+		"&6Moduł powiększający&r to sześć kamiennych przycisków, oko Kresu, tłok i lekka wagowa płytka naciskowa (ta ze złota). &6Moduł zmniejszający&r robisz tak samo, tylko z lepkim tłokiem."
+		""
+		"Po jednym z każdego rodzaju wchodzi do każdej kompaktowej maszyny i do urządzenia zmniejszającego, dlatego od razu zrób po dwa."
+	]
+	quest.41D65EE0A58A96BF.title: "Moduły atomowe"
+	quest.41FCAD2CBB36AFBB.quest_desc: [
+		"&cMisjonarz&r (Missionary) to mag z własną obstawą. Zawsze zostawia jeden z pięciu amuletów: siły, odporności, skradania, wytrzymałości albo furii, a do tego trzy duchy i garść mrocznego metalu."
+		""
+		"Amulet zużywa &6eterycznego ducha&r i działa prawie dwie minuty. Amulet siły daje siłę III, a wytrzymałości szybkość III."
+	]
+	quest.41FCAD2CBB36AFBB.title: "Misjonarz i jego amulety"
 	quest.423B4F96AD8670D2.quest_desc: [
 		"Ten rozdział zbiera mody narzędziowe. &6RFTools&r daje automatyczne wytwarzanie, wyszukiwarkę skrzyń, budowniczego i teleporty. &6Integrated Dynamics&r to sieci logiki sterujące bazą."
 		""
@@ -3538,6 +4280,12 @@
 		"Zaglądaj do nich po drodze. Często mają skrzynię z jedzeniem, rudami albo zaklętą książką."
 	]
 	quest.4253D04A1B2AFFC5.title: "Małe odkrycia"
+	quest.425F3252C7C88128.quest_desc: [
+		"Rama, terminal rzemieślniczy, dwa procesory logiczne, dwa szklane kable i zbiornik z niebiańskiego kamienia. Ściana z ekranem nie łączy się z siecią, więc kabel podepnij z innej strony."
+		""
+		"Asembler przyjmuje całe stosy składników i trochę płynu. Powstają w nim rozszerzone urządzenia, procesory po cztery naraz, a w tej paczce także &6osiem mechanizmów przemysłowych&r z jednej partii."
+	]
+	quest.425F3252C7C88128.title: "Asembler kryształów"
 	quest.42AC4F529742C999.quest_desc: [
 		"Miedź, żelazny kilof i siekiera, stół kowalski, wiadro lawy i pył klejnotów. Stół rozbiera przedmioty z afiksami na &6materiały rzadkości&r, a klejnoty na pył."
 		""
@@ -3587,7 +4335,7 @@
 	quest.42E9E4B3694790B0.quest_desc: [
 		"Reaktor to największy generator Powah: 36 bloków reaktora tego samego poziomu złożonych w konstrukcję 3x3 i cztery bloki w górę. Paliwem jest &6uraninit&r z rudy, którą znajdziesz pod ziemią."
 		""
-		"Reaktor się grzeje, więc potrzebuje chłodziwa, na przykład wody albo suchego lodu. Jedno wytworzenie daje cztery bloki, a każde wymaga obudowy dielektrycznej."
+		"Reaktor się grzeje, więc potrzebuje chłodziwa, na przykład wody albo suchego lodu. Jedno wytworzenie daje cztery bloki i zużywa &6mechanizm przemysłowy&r, więc na cały reaktor startowy pójdzie ich dziewięć. Poziom niotyczny wymaga jeszcze &6mechanizmów logicznych&r."
 	]
 	quest.42E9E4B3694790B0.title: "Reaktor Powah"
 	quest.432431D9AB387C6B.quest_desc: [
@@ -3668,6 +4416,14 @@
 	]
 	quest.43DE152BE7175940.quest_subtitle: "Ołtarz poziomu 1"
 	quest.43DE152BE7175940.title: "Puste runy"
+	quest.43F9F1E156D6B60A.quest_desc: [
+		"Głębia zabija. Niżej niż &c120 metrów&r pod powierzchnią ciśnienie rani, a przy &c180&r zgniata od razu. Nie chroni przed tym żadna inna zbroja ani zaklęcie."
+		""
+		"Wyjątkiem jest pełny &6miedziany strój nurka&r: hełm i buty z Create oraz napierśnik i nogawice z Create Deep Seas. Razem wytrzymują &6280 metrów&r."
+		""
+		"Napierśnik zajmuje miejsce na plecach, dlatego hełm oddycha z &6miedzianych zbiorników&r, które nosisz w ekwipunku. Gdy jeden się skończy, sam przechodzi na następny."
+	]
+	quest.43F9F1E156D6B60A.title: "Miedziany strój nurka"
 	quest.44015F100666BBF2.quest_desc: [
 		"Lej zbiera z okolicy przedmioty i doświadczenie, a doświadczenie zamienia w płyn. Przelej je do zbiornika osobliwości."
 		""
@@ -3697,6 +4453,15 @@
 	]
 	quest.4467C9179041B21D.quest_subtitle: "Starożytni Rycerze z Netheru"
 	quest.4467C9179041B21D.title: "Esencja Płomieni"
+	quest.447E9BA41B87EFA9.quest_desc: [
+		"Od tej epoki mechanizmy idą dziesiątkami i składanie ich po jednym przestaje mieć sens. Dlatego prawie każdy mechanizm ma w tej paczce &6drugą, hurtową recepturę&r w lepszej maszynie."
+		""
+		"Zwykłe receptury nadal działają. Hurtowe dają więcej sztuk naraz i łatwo je zautomatyzować: wkładasz składniki, odbierasz partię."
+		""
+		"Wszystkie znajdziesz w JEI: kliknij mechanizm i przejrzyj zakładki maszyn."
+	]
+	quest.447E9BA41B87EFA9.quest_subtitle: "Receptury tylko z tej paczki"
+	quest.447E9BA41B87EFA9.title: "Hurtem taniej"
 	quest.44B2978E2188007D.quest_desc: [
 		"Dodaje do plecaka stół rzemieślniczy: siatkę 3 na 3, z której skorzystasz w każdym miejscu, nawet w głębokiej kopalni."
 	]
@@ -3713,6 +4478,8 @@
 		"&6Farma żelaza&r to osadnik w bloku, który przywołuje golemy: blok sam zbiera z nich żelazo. Wystarczy kilka, żeby nigdy nie brakowało żelaza."
 		""
 		"&6Automatyczny handlarz&r (z netherytem w recepturze) handluje sam: wkładasz towar rurą, odbierasz zapłatę."
+		""
+		"&8Epoka IV: receptura w tej paczce wymaga &6mechanizmu przemysłowego&8."
 	]
 	quest.4526E143157F1F2D.title: "Farma żelaza"
 	quest.4533F86D4DD4EC95.quest_desc: [
@@ -3734,6 +4501,12 @@
 	]
 	quest.45437A1753A85AB4.quest_subtitle: "Mózg sieci RS"
 	quest.45437A1753A85AB4.title: "Kontroler"
+	quest.45B67F997EC4C59F.quest_desc: [
+		"Cztery sztabki i dwie rękojeści. Zabity wróg wprawia cię w &cszał&r, a każdy następny w krótkim czasie go wzmacnia, aż do pięciu razy."
+		""
+		"Najlepiej sprawdza się tam, gdzie potworów jest dużo i stoją blisko siebie."
+	]
+	quest.45B67F997EC4C59F.title: "Topór żniwiarza"
 	quest.45BB5D3EBF82A9E4.quest_desc: [
 		"Dwa koła kruszące obracające się do siebie to szybszy i wydajniejszy młyn. Wrzucaj przedmioty z góry, wynik spada pod spód."
 		""
@@ -3769,6 +4542,12 @@
 	]
 	quest.46392364536121A4.quest_subtitle: "Bramka Epoki I"
 	quest.46392364536121A4.title: "Mechanizm kinetyczny"
+	quest.4643AE8B330438D1.quest_desc: [
+		"Prawie każda broń z tego moda zaczyna się od rękojeści: mroczna różdżka, bryłka mrocznego metalu i kość."
+		""
+		"Różdżkę (Dark Rod) zostawia &cMroczny Wir&r (Dark Vortex). Czasem leży też w skrzyniach w mrocznych wieżach."
+	]
+	quest.4643AE8B330438D1.title: "Kościana rękojeść"
 	quest.464E0A7B0E929900.quest_desc: [
 		"Esencje to klejnoty źródłowe nasycone w komorze z przedmiotami na piedestałach obok. &6Esencja ognia&r: krzesiwo, pochodnia i proch. &6Esencja manipulacji&r: kamienny przycisk, redstone i zegar."
 		""
@@ -3781,12 +4560,33 @@
 		"Za dnia daje parę bez paliwa. Kilka takich kotłów zastąpi ci dokładanie węgla."
 	]
 	quest.465B1B78344BC59A.title: "Słoneczny kocioł"
+	quest.465D23EBAAF3C364.quest_desc: [
+		"&6Compact Machines&r zamyka cały pokój w jednym bloku. Stawiasz maszynę w bazie, wchodzisz do środka i masz tam miejsce na linię produkcyjną, farmę albo magazyn."
+		""
+		"Zacznij od ścian: osiem bloków wypolerowanego łupka daje osiem ścian. Większość maszyn potrzebuje sześciu, więc zrób większy zapas."
+	]
+	quest.465D23EBAAF3C364.quest_subtitle: "Pokój w jednym bloku"
+	quest.465D23EBAAF3C364.title: "Ściany maszyny"
+	quest.468C49D78C801357.quest_desc: [
+		"Zwierzak &6portal Netheru&r przenosi cię do Netheru i z powrotem, a &6portal Kresu&r robi to samo z Kresem. Portale, twierdze i obsydian przestają być potrzebne."
+		""
+		"Pierwszy je bryłki obsydianu, drugi bryłki perły Kresu."
+		""
+		"&8Magia: receptura w tej paczce wymaga &6mechanizmu arkanowego&8."
+	]
+	quest.468C49D78C801357.title: "Portale w kieszeni"
 	quest.46A42056C0D0C42E.quest_desc: [
 		"To samo dla płynów: dwa zbiorniki o tych samych kolorach dzielą zawartość. Też wymagają mechanizmu arkanowego."
 		""
 		"Przydaje się do przesyłania lawy, wody albo paliwa z odległej bazy."
 	]
 	quest.46A42056C0D0C42E.title: "Międzywymiarowy zbiornik"
+	quest.46EDDA36AF903832.quest_desc: [
+		"Pięć różnych słodyczy, patyk i eliksir przemiany. Możesz go jeść bez końca, a czasem dorzuci losowy zestaw efektów."
+		""
+		"Słodycze leżą w karawanach klaunów. W okolicy Halloween sypią się też z potworów."
+	]
+	quest.46EDDA36AF903832.title: "Wieczny cukierek"
 	quest.46FDDE0B47930A09.quest_desc: [
 		"Parownik termiczny zamienia wodę w solankę, a solankę wlaną do drugiego parownika w &6lit&r. Krystalizator chemiczny zrobi z gazowego litu &6pył litu&r."
 		""
@@ -3794,6 +4594,12 @@
 	]
 	quest.46FDDE0B47930A09.quest_subtitle: "Podstawa fuzji"
 	quest.46FDDE0B47930A09.title: "Lit"
+	quest.47036038C69D84FF.quest_desc: [
+		"Blok żelaza i siedem sztabek. Trzymany w dowolnej ręce ciągnie cię prosto na dno, więc nie tracisz powietrza na płynięcie w dół."
+		""
+		"Żeby wrócić na górę, po prostu zmień przedmiot w ręce."
+	]
+	quest.47036038C69D84FF.title: "Balast"
 	quest.471BAC93E3EEEA26.quest_desc: [
 		"Komora symuluje walkę z mobem zapisanym w modelu i przy okazji dalej go trenuje. Zużywa prąd i jedną &6macierz predykcji&r na cykl, a daje predykcje tego moba i czasem predykcje uogólnione."
 		""
@@ -3856,6 +4662,13 @@
 		"Importer i eksporter z ustawionym trybem płynów przelewają je z i do zbiorników."
 	]
 	quest.480D5527A2908F48.title: "Płyny w sieci"
+	quest.4812FECE7A29CCE0.quest_desc: [
+		"Ten dodatek liczy prąd jak w fizyce: są wolty, ampery i opór. Obwód musi być zamknięty, więc poprowadź dwa przewody: od plusa akumulatora do żarówki i z powrotem do minusa."
+		""
+		"Przewody ciągniesz szpulą między &6łącznikami&r. Żarówki nie pozwalają potworom się pojawiać nawet wtedy, gdy nie świecą. Resztę pokażą scenki Ponder: przytrzymaj &eW&r na przedmiocie."
+	]
+	quest.4812FECE7A29CCE0.quest_subtitle: "Create Electro Energetics, Epoka III"
+	quest.4812FECE7A29CCE0.title: "Prawdziwy obwód"
 	quest.481CC55EF745E1AC.quest_desc: [
 		"Immersive Engineering to przemysł z rozmachem: maszyny zbudowane z wielu bloków, druty na słupach i prąd z wiatru, wody i paliwa. Zacznij od &6młota inżyniera&r (żelazo, patyk i nić) i &6podręcznika inżyniera&r (książka i dźwignia)."
 		""
@@ -3982,6 +4795,12 @@
 		"Piec nie potrzebuje paliwa: wypala &6węgiel w koks&r i przy okazji zbiera &6olej kreozotowy&r. Kreozot zlejesz do wiadra w okienku pieca albo wypompujesz rurą."
 	]
 	quest.4A469D2C72882FB3.title: "Piec koksowniczy"
+	quest.4A7A68910B1B0B57.quest_desc: [
+		"Na końcu drogi czekają moduł modulacji grawitacyjnej &6MekaPancerza&r (antymateria), &6Kombinezon odrzutowy&r Ad Astra (kaloryt) i moduły lotu &6Draconic Evolution&r."
+		""
+		"Każdy ma własny rozdział. Wystarczy ci jeden: odhacz ten quest, gdy wzbijesz się w powietrze."
+	]
+	quest.4A7A68910B1B0B57.title: "Szczyt techniki"
 	quest.4A83E50B3A6EA584.quest_desc: [
 		"&6Złoże ambrozjum&r znajdziesz w świętokamieniu na każdej wysokości. Wykopiesz je dowolnym kilofem, a wypadną z niego &6odłamki ambrozjum&r. Niebokorzenny kilof podwaja łup."
 		""
@@ -4057,9 +4876,9 @@
 	quest.4C9FC2A62A1F055C.quest_subtitle: "Wymaga mechanizmu precyzyjnego"
 	quest.4C9FC2A62A1F055C.title: "Stół Skryby (Iron's Spells)"
 	quest.4CEC7EEA01C47414.quest_desc: [
-		"Złoty plecak powstaje z żelaznego i ośmiu sztabek złota, a diamentowy ze złotego i ośmiu diamentów."
+		"Od złotego plecaka każdy poziom kosztuje też mechanizm. Złoty to żelazny plecak, siedem sztabek złota i &6mechanizm precyzyjny&r. Diamentowy to złoty plecak, siedem diamentów i &6mechanizm indukcyjny&r."
 		""
-		"Na stole kowalskim dołożysz jeszcze sztabkę netherytu: &6netherytowy plecak&r ma najwięcej miejsca ze wszystkich plecaków."
+		"&6Netherytowy plecak&r ma najwięcej miejsca ze wszystkich plecaków. Zrobisz go na zwykłym stole z diamentowego: trzy sztabki netherytu, cztery płyty stalowe i mechanizm przemysłowy."
 		""
 		"Plecak postawisz też na ziemi (Shift i prawy przycisk na bloku) i otworzysz jak skrzynię."
 	]
@@ -4090,6 +4909,18 @@
 	]
 	quest.4D2720E1C5A614A3.quest_subtitle: "Pierwsza księga zaklęć, 5 miejsc"
 	quest.4D2720E1C5A614A3.title: "Skleciony Dziennik"
+	quest.4D3655576054DC91.quest_desc: [
+		"&6Komora reakcji&r AdvancedAE robi osiem mechanizmów logicznych z sześciu przemysłowych, sześciu procesorów obliczeniowych i sześciu zaawansowanych układów sterowania."
+		""
+		"Zamiast wody potrzebuje wiadra &6infuzji kwantowej&r. Jak ją zrobić, opisuje rozdział &6Sieć kwantowa&r."
+	]
+	quest.4D3655576054DC91.title: "Mechanizmy logiczne z komory reakcji"
+	quest.4D69620609EE96F3.quest_desc: [
+		"Sonar rysuje dno, skały, inne statki i miny wokół okrętu, nawet tam, gdzie nic nie widać. W recepturze ma ametyst i &6mechanizm precyzyjny&r."
+		""
+		"Na okręcie z komputerem pokładowym dokłada mu mapę i &6autopilota&r: okręt trzyma się 4 metry nad dnem, z wyprzedzeniem omija wzniesienia i nie schodzi głębiej, niż wytrzyma kadłub."
+	]
+	quest.4D69620609EE96F3.title: "Sonar"
 	quest.4DA1AF9240254D70.quest_desc: [
 		"Młyn SAG mieli rudy i kamienie, często dorzucając coś ekstra. Zbuduj go z Ramy Pustki, tłoka, krzemienia, zębatek, żelaza i obsydianu, a potem włóż kondensator."
 		""
@@ -4370,12 +5201,24 @@
 	]
 	quest.5275B46659C27F34.quest_subtitle: "Applied Energistics 2"
 	quest.5275B46659C27F34.title: "Pierścień kwantowy ME"
+	quest.527A0D3A900670E1.quest_desc: [
+		"Każdy mod robi własny plastik. &6Mechaniczna prasa&r Create zamienia plastik Industrial Foregoing albo arkusz PneumaticCraft w &6Arkusz Plastiku&r Oritech, jeden do jednego."
+		""
+		"Ten arkusz pasuje do Oritech, do prawie wszystkich receptur Industrial Foregoing i PneumaticCraft, a nawet do Immersive Engineering. Tylko kondensatory, tranzystory, puste płytki i młot pneumatyczny chcą własnego arkusza PneumaticCraft."
+	]
+	quest.527A0D3A900670E1.title: "Jeden plastik do wielu modów"
 	quest.529202861ABF2803.quest_desc: [
 		"Ars Ocultas łączy Ars Nouveau z Occultism. Ducha z Occultism zamkniesz w &6słoiku przechowawczym&r (płyty Archwood i szkło): pracuje dalej, ale nie słabnie z czasem. Kruszyciel w słoiku sam zbiera rudy z okolicy."
 		""
 		"Dodatek daje też drugą drogę do klejnotu dostrojonego do duchów (klejnot źródłowy z esencjami w czarującym urządzeniu) i &6Ołtarz ofiarny&r ze złotej misy Occultism."
 	]
 	quest.529202861ABF2803.title: "Ars Ocultas"
+	quest.529785CB712CBA58.quest_desc: [
+		"Piec hutniczy, śmigło i dźwignia. Postaw silnik na rufie tak, żeby śmigło było w wodzie, a potem kucnij i kliknij go, żeby dołożyć &6paliwa&r. Pali to samo co zwykły piec."
+		""
+		"Zwykłe kliknięcie sadza cię przy rumplu. Przytrzymaj prawy przycisk i rusz myszą, żeby ustawić limit prędkości od 0 do 15. Żeby wstać, kucnij."
+	]
+	quest.529785CB712CBA58.title: "Silnik zaburtowy"
 	quest.52A5DBE16FA28CC6.quest_desc: [
 		"Ogrodzenie elektryczne (stal, stop infuzyjny i żelazne kraty) zasilone prądem odstrasza wszystko, co próbuje się przez nie przedostać."
 		""
@@ -4412,6 +5255,12 @@
 		"Esencja marida otwiera najwyższe pentakle, w których zwiążesz marida: mistrza górnika, kowadło z iesnium i stabilizator magazynu czwartego poziomu."
 	]
 	quest.52E41868F5954E9B.title: "Marid"
+	quest.52EAEAEF019E3ED7.quest_desc: [
+		"Złowrogi haczyk to po jednych szczypcach od dziewięciu gatunków krabów. Najszybciej zbierzesz je z &6koszy na kraby&r, resztę zdobędziesz na plażach i w rowach."
+		""
+		"Haczyki z tego moda zakładasz na wędkę Starcatchera, tak jak wszystkie inne: w skrzynce na sprzęt."
+	]
+	quest.52EAEAEF019E3ED7.title: "Dziewięć szczypiec"
 	quest.531ADECC6816CD60.quest_desc: [
 		"Zaklinanie w tej paczce jest dużo głębsze niż w zwykłym Minecrafcie. &6Apothic Enchanting&r pozwala przekroczyć 30 poziomów, a niektóre zaklęcia pojawiają się dopiero wyżej."
 		""
@@ -4421,10 +5270,25 @@
 	]
 	quest.531ADECC6816CD60.quest_subtitle: "Apothic Enchanting i Easy Magic"
 	quest.531ADECC6816CD60.title: "Stół do zaklinania"
+	quest.5345E6E300911EE0.quest_desc: [
+		"Osiem szyb i gotowe. Wpuść rybę z wiadra, wyłóż dno piaskiem albo innym blokiem i dodaj ozdoby: koralowce, wodorosty, łódkę, a nawet zatopioną skrzynię."
+		""
+		"Pustą ręką z wciśniętym Shiftem zdejmiesz ozdobę, która ci się nie podoba."
+	]
+	quest.5345E6E300911EE0.title: "Akwarium"
 	quest.536F825C264565BC.quest_desc: [
-		"Blok redstone obłożony bryłkami żelaza staje się magnesem. Magnesy otaczają cewki generatorów, a jeden trafi do każdego mechanizmu indukcyjnego."
+		"Blok redstone obłożony bryłkami żelaza staje się magnesem. Magnesy otaczają cewki generatorów, a jeden trafi do każdego mechanizmu indukcyjnego. Gdy będziesz mieć &6infuzer metalurgiczny&r Mekanism, z jednej płyty żelaznej i redstone zrobi on dwa magnesy."
 	]
 	quest.536F825C264565BC.title: "Magnes z redstone"
+	quest.5371C22E3B58E952.quest_desc: [
+		"Po zmroku na Nadziemiu nie chodzą już tylko zombie i szkielety. Spotkasz rycerzy zasłoniętych drzwiami, ogary polujące stadem, duchy, olbrzymie pająki i przywoływaczy szkieletów."
+		""
+		"Spokój daje tylko mroczna głębia i pola grzybowe. Wszędzie indziej oświetl bazę i śpij w łóżku."
+		""
+		"Warto jednak walczyć: z tych potworów pochodzi &6mroczny metal&r, a z niego broń lepsza od diamentowej."
+	]
+	quest.5371C22E3B58E952.quest_subtitle: "Born in Chaos"
+	quest.5371C22E3B58E952.title: "Noc robi się gorsza"
 	quest.537DD3B6A7252278.quest_desc: [
 		"Djinni to silniejszy duch, zdolny do trwałego nasycania przedmiotów. Zrób &6księgę wiązania: Djinni&r (jak księgę foliota, ale z fioletowym barwnikiem) i zwiąż ją Słownikiem duchów."
 		""
@@ -4496,6 +5360,12 @@
 	]
 	quest.5419EBB781FC3CE4.quest_subtitle: "Serce kuchni"
 	quest.5419EBB781FC3CE4.title: "Kuchenka"
+	quest.541BF7000C61F19B.quest_desc: [
+		"Upuszczają je opancerzone potwory: rycerz z drzwiami (Door Knight), Upadły Rycerz Chaosu (Fallen Chaos Knight), Skeleton Thrasher i Zombie Bruiser. Trochę leży też w skrzyniach w wieżach i farmach tego moda."
+		""
+		"Dziewięć kawałków to jeden stos."
+	]
+	quest.541BF7000C61F19B.title: "Kawałki mrocznego metalu"
 	quest.5440CA0C20430E36.quest_desc: [
 		"Trzy pyły miedzi i pył cyny dają pył brązu, który przetopisz w piecu. Pyły zrobisz młotem kuźniczym ze sztabek."
 		""
@@ -4595,6 +5465,12 @@
 		"Składasz go z czterech stopów atomowych, dwóch ostatecznych układów, dwóch kulek antymaterii i stalowej obudowy. Antymaterię podajesz mu jako gaz."
 	]
 	quest.55256478600DE8D8.title: "Nukleosyntezator antyprotonowy"
+	quest.5528242485A0C565.quest_desc: [
+		"Masz kadłub, balast, napęd, tlen i oczy. Zejdź okrętem na dno oceanu, zatrzymaj się nad piaskiem i wyjdź przez śluzę na spacer."
+		""
+		"Po drodze miniesz rafy, rowy i to wszystko, o czym opowiada rozdział &6Głębiny&r. Zabierz klucz na pęknięcia i zapas powietrza na powrót."
+	]
+	quest.5528242485A0C565.title: "Na dno"
 	quest.5544FD1932609C11.quest_desc: [
 		"Dłoń to część aplikatora. Zrób ją z blach mosiądzu i stopu andezytu."
 	]
@@ -4690,12 +5566,26 @@
 		"Połóż składnik na desce i kliknij nożem. Z jednego kawałka mięsa dostaniesz dwa plastry, a z kapusty liście do kanapek."
 	]
 	quest.55D793D0223EA79E.title: "Deska do krojenia"
+	quest.560F39F646A194DE.quest_desc: [
+		"Ametystowy haczyk (ametyst i diament) wytrzymuje gorąco, więc zarzucisz wędkę prosto w &6lawę&r. W Netherze i głęboko pod ziemią pływają ryby, których w wodzie nie spotkasz."
+		""
+		"Mieszka tam też &6Cerberay&r, legenda Netheru."
+	]
+	quest.560F39F646A194DE.title: "Łowienie w lawie"
 	quest.561D33F1C9729032.quest_desc: [
 		"&6Energetyczny przekaźnik laserowy&r przesyła prąd wiązką do innego przekaźnika, bez kabli. Połączenie robisz &6kluczem laserowym&r: kliknij nim jeden przekaźnik, potem drugi."
 		""
 		"Przekaźniki łączą się w sieć, więc jeden generator zasili maszyny w całej bazie."
 	]
 	quest.561D33F1C9729032.title: "Przekaźniki laserowe"
+	quest.5622B2F043031EDC.quest_desc: [
+		"&6Czarna dziura&r przyciąga przedmioty z okolicy i spowalnia czas dla potworów. &6Słońce&r nie pozwala im się w ogóle pojawić, a te, które już są, posyła na ognistą orbitę."
+		""
+		"Cztery legendarne zwierzaki połączysz na stole w &6meta zwierzaka&r. Kliknięty zmienia się w losowego innego."
+		""
+		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
+	]
+	quest.5622B2F043031EDC.title: "Czarna dziura i Słońce"
 	quest.5639A376974E8CE2.quest_desc: [
 		"Postaw koło tak, żeby &6płynąca&r woda opływała je z jednej strony. Stojąca woda nic nie da."
 		""
@@ -4716,6 +5606,13 @@
 		"Gdy dotrzesz do Kresu, z pyłu kamienia Kresu, bryłek cynku i wody wymieszasz &6mieszankę lewitytu&r. Powstaje z niej lewityt, materiał, który sam dźwiga konstrukcję."
 	]
 	quest.564FBAE47ADA1D57.title: "Balon na gorące powietrze"
+	quest.5661BD0DFBC0BC3F.quest_desc: [
+		"Największy pokój techniczny wymaga &6mechanizmu fuzyjnego&r. Trzynaście bloków w każdym kierunku to prawie 2200 bloków miejsca zamkniętych w jednym."
+		""
+		"Maszynę możesz postawić nawet w innej maszynie. Pamiętaj tylko, w której zostało wyjście."
+	]
+	quest.5661BD0DFBC0BC3F.quest_subtitle: "Pokój 13x13x13"
+	quest.5661BD0DFBC0BC3F.title: "Kolosalna maszyna"
 	quest.568DAD5299F404C5.quest_desc: [
 		"Hostile Neural Networks hoduje potwory w komputerze. Model danych noszony w &6głębokim uczniu&r (Deep Learner) uczy się, gdy walczysz z danym mobem."
 		""
@@ -4754,6 +5651,12 @@
 		"Ta misa zastępuje złotą i wykonuje każdy rytuał &6cztery razy szybciej&r."
 	]
 	quest.5777D12E05FCB891.title: "Misa rytualna z iesnium"
+	quest.57D421B086B8DF35.quest_desc: [
+		"Mączka kostna i złote jabłko dają cztery sztuki. Z mączki i jednej legendarnej ryby zrobisz ich aż szesnaście."
+		""
+		"Skraca czekanie mniej więcej o połowę i przyciąga to, co najrzadsze. Pomaga też na złote ryby."
+	]
+	quest.57D421B086B8DF35.title: "Legendarna przynęta"
 	quest.57DB9A605FBBD32D.quest_desc: [
 		"Zwykły regał daje trochę &aEterny&r. Piętnaście regałów wystarczy na zaklęcia trzydziestego poziomu, jak w zwykłej grze."
 		""
@@ -4769,6 +5672,13 @@
 	]
 	quest.5811E5F8C6C62971.quest_subtitle: "Więcej miejsca na wyprawy"
 	quest.5811E5F8C6C62971.title: "Żelazny plecak"
+	quest.582720F6461BF423.quest_desc: [
+		"Nóż i deska do krojenia zamieniają rybę w filet. W garnku połącz filet z ryżem, a wyjdzie &6nigiri&r, z dodatkiem wodorostu także hosomaki, temaki i uramaki."
+		""
+		"Im rzadsza ryba, tym lepsze danie. Spróbuj też &6taiyaki&r: ciasto, ryba i coś słodkiego."
+	]
+	quest.582720F6461BF423.quest_subtitle: "Starcatcher's Delight"
+	quest.582720F6461BF423.title: "Sushi"
 	quest.58CF2D8F815C54B3.quest_desc: [
 		"&eJ&r otwiera mapę JourneyMap z punktami nawigacyjnymi. &eM&r otwiera mapę FTB Chunks, na której zajmujesz chunki."
 		""
@@ -4801,6 +5711,13 @@
 		"Ostateczna wieżyczka laserowa wymaga stopu atomowego i ostatecznych obwodów. To najmocniejsza obrona Mekanism, warta ustawienia przy najważniejszych maszynach."
 	]
 	quest.594C791BD611C7E4.title: "Ostateczna wieżyczka"
+	quest.595CB7E7413A4F99.quest_desc: [
+		"Ta maszyna ma w środku &5mechanizm arkanowy&r, a jej pokój ma podłogę z trawy: 21x21 bloków ziemi i 11 bloków wysokości."
+		""
+		"To miejsce na plony, sad albo zagrodę, z dala od sąsiadów. Dołóż wodę, światło i pylon żniwiarza, a zbiory pójdą same."
+	]
+	quest.595CB7E7413A4F99.quest_subtitle: "Pokój 21x11x21 z trawą"
+	quest.595CB7E7413A4F99.title: "Rolnicza maszyna"
 	quest.598986031F43A483.quest_desc: [
 		"Dodaj drugi pierścień &616 run&r, blok niżej niż pierwszy. Na szczytach czterech filarów od północy, południa, wschodu i zachodu postaw &6szkło splamione krwią&r. Podgląd w księdze pokaże dokładny kształt."
 		""
@@ -4842,6 +5759,8 @@
 		"Mega pochodnia z Torchmaster blokuje pojawianie się wrogich mobów w dużym promieniu wokół siebie. Postaw ją w bazie i przy wiosce."
 		""
 		"Lampa strachu robi to samo ze zwierzętami. Dzięki temu moby spawnią się tylko tam, gdzie chcesz: na twojej farmie."
+		""
+		"&8Epoka II: receptura w tej paczce wymaga &6mechanizmu precyzyjnego&8."
 	]
 	quest.5AB9959494A75896.title: "Mega pochodnia"
 	quest.5B0D0A02F1B11440.quest_desc: [
@@ -4862,6 +5781,12 @@
 		"Miotłę składasz z trzech części: drążka, szczotki i nasadki. Części z różnych materiałów (miedź, srebro, lód, szmaragdy, wełna) zmieniają jej prędkość i zwrotność."
 	]
 	quest.5B3D79336B08C136.title: "Miotła"
+	quest.5B69C67168CF815E.quest_desc: [
+		"Każdej nocy jedna gwiazda świeci mocniej niż inne: to ryba dnia. Bierze pięć razy częściej, a w skupie kosztuje &6dziesięć razy więcej&r."
+		""
+		"Kalendarz zrobisz z papieru i dowolnej ryby. Pokazuje, na co dziś polować."
+	]
+	quest.5B69C67168CF815E.title: "Ryba dnia"
 	quest.5B89FC07FFEDFC86.quest_desc: [
 		"&6Złoty loch&r kryje się wewnątrz osobnej, ogromnej wyspy. To najrzadszy loch Aetheru, a jego ścian z piekielnego kamienia nie zniszczysz, dopóki Duch Słońca żyje. Weź najlepszy pancerz i dużo jedzenia."
 		""
@@ -4891,6 +5816,12 @@
 		"Komparator przy słoiku pokaże, jak bardzo jest pełny. Słoik możesz rozbić i przenieść razem z zawartością."
 	]
 	quest.5BE0480C38646BDD.title: "Słoik źródłowy"
+	quest.5BE74D3E17CD58A2.quest_desc: [
+		"Neptunium z Aquaculture trafiało się dotąd tylko w skarbach z połowów. W tej paczce da się je też stopić: odłamek netherytu, cztery &6czarne perły&r i dwie porcje kryształów pryzmarynu w &6podgrzewanym mieszalniku&r Create."
+		""
+		"Z neptunium zrobisz narzędzia, broń i zbroję stworzone do życia pod wodą."
+	]
+	quest.5BE74D3E17CD58A2.title: "Neptunium z pereł"
 	quest.5C111C6DD30A7693.quest_desc: [
 		"&6Functional Storage&r dodaje szuflady: każda trzyma mnóstwo sztuk jednego przedmiotu i pokazuje go na froncie. Klikasz, żeby włożyć, a lewym przyciskiem wyjmujesz."
 		""
@@ -4903,6 +5834,12 @@
 		"Niezwiązany afrit jest wrogi. Pokonaj go, a zostawi &6esencję afryta&r. Z niej zrobisz czerwoną kredę do wiązania afrytów."
 	]
 	quest.5C2C1622257F9907.title: "Afrit"
+	quest.5C3B4C39C25DF474.quest_desc: [
+		"&6Port dostępu&r przedłuża skrzynię albo maszynę o jeden blok: podłączysz lejek, rurę czy ramię tam, gdzie zwykle brakuje miejsca."
+		""
+		"&6Mostek&r stoi między dwoma magazynami i łączy je w jeden. Filtry po obu stronach decydują, co gdzie trafi."
+	]
+	quest.5C3B4C39C25DF474.title: "Porty i mostki"
 	quest.5C5CB98FE059C769.quest_desc: [
 		"Trzy łańcuchy, cztery skóry i dwie kartki papieru. Tom Żelaza ma &66 miejsc&r na zaklęcia i jest prawie tak tani jak dziennik."
 		""
@@ -4910,6 +5847,14 @@
 	]
 	quest.5C5CB98FE059C769.quest_subtitle: "6 miejsc"
 	quest.5C5CB98FE059C769.title: "Tom Żelaza"
+	quest.5CDCC2EA011B1BF9.quest_desc: [
+		"Każda legenda ma swoje miejsce. &6Joel&r pływa w oceanie, &6Vesani&r w wiśniowym gaju, &6Aurora&r nocą wśród lodowych kolców, a &6Ward&r tylko w starożytnym mieście."
+		""
+		"&6Cloudfin&r bierze powyżej wysokości 200, prosto w chmurach, a &6Voidbiter&r w ciemnej pustce Kresu. Do obu weź chmurny spławik."
+		""
+		"Zanim zaczniesz, dobierz haczyk i spławik do tego, co cię męczy: uciekające ryby, ruchome pola czy pola, które znikają."
+	]
+	quest.5CDCC2EA011B1BF9.title: "Legenda na haczyku"
 	quest.5D652177011EF5BC.quest_desc: [
 		"Włóż napełniony pojemnik termonuklearny do kontrolera, a w GUI reaktora ustaw szybkość wtrysku paliwa. Naładuj wzmacniacz lasera ogromną porcją energii i wystrzel ją w matrycę skupienia lasera."
 		""
@@ -4925,7 +5870,7 @@
 	]
 	quest.5D660B3D7C8A322F.title: "Bloki w ramkach"
 	quest.5D816F3FA8399422.quest_desc: [
-		"Pola siłowe działają na &6fortronie&r. &6Derywator koercyjny&r zamienia w niego prąd, a &6kondensator fortronu&r go magazynuje i bezprzewodowo rozsyła do maszyn w zasięgu."
+		"Pola siłowe działają na &6fortronie&r. &6Derywator koercyjny&r zamienia w niego prąd, a &6kondensator fortronu&r go magazynuje i bezprzewodowo rozsyła do maszyn w zasięgu. W tej paczce derywator potrzebuje mechanizmu logicznego."
 		""
 		"Maszyny muszą nadawać na tej samej częstotliwości. &6Karta częstotliwości&r (kliknięta z kucnięciem losuje nową) przeniesie ją z jednej maszyny na drugą."
 	]
@@ -4964,10 +5909,18 @@
 		"Na stole zapiszesz też zaklęcie na pergaminie: połóż go na blacie, ustaw zaklęcie w księdze i kliknij stół księgą z Shiftem."
 	]
 	quest.5DD2B91931631204.title: "Stół skryby"
+	quest.5E25407BBBA5749F.quest_desc: [
+		"&6Łożysko głowicy&r obraca zestaw &6kół tnących skałę&r. W przeciwieństwie do zwykłych wierteł kruszą bloki wokół siebie, więc jeden przejazd robi cały tunel."
+		""
+		"Do głowicy doczep skrzynię: tam trafia urobek, a gdy się zapełni, wiercenie stanie. Zamontowana na pojeździe zamienia go w kombajn górniczy."
+	]
+	quest.5E25407BBBA5749F.title: "Głowica wiertnicza"
 	quest.5E3774C9B5FB6207.quest_desc: [
-		"Kompaktowa maszyna to cały pokój zamknięty w jednym bloku. Ściany zrobisz z polerowanego łupka, a maszyny różnych rozmiarów według receptur w JEI."
+		"Kompaktowa maszyna to cały pokój zamknięty w jednym bloku. Ściany zrobisz z wypolerowanego łupka, a wszystkie rozmiary, od 3x3x3 do 13x13x13, opisuje osobny rozdział &6Kompaktowe maszyny&r."
 		""
 		"Do środka wchodzisz &6osobistym urządzeniem zmniejszającym&r. Zmieścisz tam całą linię produkcyjną."
+		""
+		"&8Epoka IV: receptura w tej paczce wymaga &6mechanizmu przemysłowego&8."
 	]
 	quest.5E3774C9B5FB6207.title: "Kompaktowe maszyny"
 	quest.5E385C7FDAA80BF2.quest_desc: [
@@ -4982,8 +5935,16 @@
 		"Kopie bez przerwy, dopóki złoże się nie wyczerpie, a urobek wyrzuca na taśmę. To najlepsze źródło rud, których nie ma w okolicy."
 	]
 	quest.5E4F362272D3D70D.title: "Koparka kołowa"
+	quest.5EE02C32BB27760A.quest_desc: [
+		"Zamiast przestawiać pompę ręcznie, wstaw w rurę między zaworem a zbiornikami &6sterownik pompy&r i doprowadź do niego obroty. &6Komputer pokładowy&r sam go znajdzie, bez kabli i łączy."
+		""
+		"Kliknij ekran i ustaw głębokość oraz prędkość. Komputer napełni balast, wyhamuje na czas i utrzyma okręt w miejscu. Więcej sterowników albo szybsze obroty to szybsze zanurzanie."
+		""
+		"Strona diagnostyki sprawdza wytrzymałość kadłuba i wskazuje każdą nieszczelność."
+	]
+	quest.5EE02C32BB27760A.title: "Komputer pokładowy"
 	quest.5EE9C887AE3FF014.quest_desc: [
-		"Zespalacz łączy do czterech składników w gotową część. Robi taniej cewki i silniki (dwa z jednego mechanizmu), płytki maszyn, baterie, &6Jednostki Przetwarzające&r i Bramki Fluxowe."
+		"Zespalacz łączy do czterech składników w gotową część. Robi taniej cewki i silniki (dwa z jednego mechanizmu), płytki maszyn, baterie, &6Jednostki Przetwarzające&r i Bramki Fluxowe. W tej paczce z dwóch mechanizmów precyzyjnych, magnesu z redstone i Cewki Magnetycznej złoży też dwa mechanizmy indukcyjne."
 		""
 		"Do budowy potrzebujesz miedzi, dwóch crafterów (automatycznych stołów rzemieślniczych), sztabki adamantu, dwóch silników i wielkiego pieca."
 	]
@@ -4994,6 +5955,14 @@
 		"Z Dodatkiem Płynów obrabia też ciecze, na przykład robi arkusze plastiku z żywicy polimerowej i wody. Zamiast plastiku Oritech pasuje płyta duroplastu z IE."
 	]
 	quest.5EFD5720D2BBF255.title: "Centrifuga"
+	quest.5EFE09B7C2067AD5.quest_desc: [
+		"Kliknij &6mączką kostną&r w pole uprawne, a wykopiesz robaki. Czasem trafi się lepszy: &6wszechmocny&r wyciąga żywą rybę, a &6poszukujący&r częściej ściąga gatunki, których jeszcze nie masz. Cztery jednakowe połączysz w jednego lepszego."
+		""
+		"Osobne przynęty wabią ryby z jednego miejsca: wiśniowego gaju, bagien, bujnych jaskiń, naciekowych jaskiń czy mrocznej głębi."
+		""
+		"Założysz też &6puste wiadro&r. Wtedy ryba trafi do ciebie w wiadrze, gotowa do akwarium."
+	]
+	quest.5EFE09B7C2067AD5.title: "Robaki i przynęty"
 	quest.5F00F1A9B23D7751.quest_desc: [
 		"Krzaki żurawiny (sourceberry) rosną w tajgach i lasach Archwood. Jagody przyspieszają odnawianie many, a potrawy z nich to najlepsze paliwo dla linku grzybni."
 		""
@@ -5015,7 +5984,7 @@
 	quest.5F3AFED03C554644.quest_desc: [
 		"Masz mosiądz, mechanizmy precyzyjne i silniki parowe. Czas zamienić obroty w energię."
 		""
-		"Otwórz grupę &6Epoka III&r. Pociągi i sterowce znajdziesz w rozdziale &6Koleje, para i sterowce&r, a magię w grupie &5Magia&r."
+		"Otwórz grupę &6Epoka III&r. Pociągi i sterowce znajdziesz w rozdziale &6Koleje, para i sterowce&r, mniejsze dodatki w rozdziale &6Dodatki do Create&r, a magię w grupie &5Magia&r."
 	]
 	quest.5F3AFED03C554644.title: "W stronę prądu"
 	quest.5F526397EE915FEA.quest_desc: [
@@ -5045,6 +6014,12 @@
 	]
 	quest.5FCA18F534BE89C1.quest_subtitle: "Srebrny loch"
 	quest.5FCA18F534BE89C1.title: "Medale zwycięstwa"
+	quest.600B8437C43A6148.quest_desc: [
+		"Bezpiecznik dla sieci Create. Gdy zabraknie naprężenia, sprzęgło po chwili odłącza to, co za nim, a reszta maszyn kręci się dalej."
+		""
+		"Z powrotem włączysz je kluczem. Postaw po jednym przed każdą dużą linią, a jedna zachłanna kruszarka nie zatrzyma już całej bazy."
+	]
+	quest.600B8437C43A6148.title: "Przeciążeniowe Sprzęgło"
 	quest.60496049E089281E.quest_desc: [
 		"Z suszonych wodorostów zrobisz taśmociąg. Kliknij nią dwa wały w jednej linii, a powstanie przenośnik."
 		""
@@ -5131,6 +6106,12 @@
 		"Inne moduły blokują stawianie i niszczenie bloków, klikanie w skrzynie, pojawianie się potworów albo zabierają intruzom przedmioty."
 	]
 	quest.62485C9ABBFEF348.title: "Matryca obronna"
+	quest.62574712498B53C1.quest_desc: [
+		"Spopielony duch (Seared Spirit) krąży nocą po równinach. Kliknij go eliksirem przemiany, a zamieni się w &cPiekielnego Ducha&r."
+		""
+		"Zawsze zostawia piekielną dynię (Infernal Evil Pumpkin). Nie stawiaj jej jeszcze: zaraz będzie potrzebna."
+	]
+	quest.62574712498B53C1.title: "Piekielny Duch"
 	quest.6284E4FB1A30E132.quest_desc: [
 		"&6Dyslokator&r to pył drakonium, płomienny proszek i oko Kresu. Zapisujesz w nim miejsce, a potem jednym użyciem wracasz tam z daleka. Ma ograniczoną liczbę użyć."
 		""
@@ -5214,6 +6195,12 @@
 		"Dwa interfejsy naprzeciw siebie przerzucają przedmioty między jadącą konstrukcją a stałą skrzynią. Kopalnia sama się rozładuje."
 	]
 	quest.638EBCA681A2693C.title: "Przenośny interfejs magazynu"
+	quest.639F07103ED54402.quest_desc: [
+		"Odłamek echa, legendarna ryba i żelazo. Radar pokazuje na ekranie, jakie gatunki biorą w miejscu, w którym stoisz."
+		""
+		"Z nim szybko znajdziesz luki w przewodniku, zamiast sprawdzać każdy biom na ślepo."
+	]
+	quest.639F07103ED54402.title: "Radar ryb"
 	quest.63D3759778669726.quest_desc: [
 		"Magia w tej paczce nie jest osobną ścieżką, tylko drugą połową techniki. Do każdej szkoły wchodzisz przez Create: &6mechanizm kinetyczny&r otwiera Ars Nouveau i pszczoły, a ołtarze Occultism, Neo Vitae i Mystical Agriculture oraz infuzer EvilCraft wymagają &6mechanizmu precyzyjnego&r."
 		""
@@ -5329,6 +6316,12 @@
 		"Zrób pusty płomienny palnik z arkuszy żelaza i netherracku. Zabierz go do twierdzy."
 	]
 	quest.6592F4DE51E59068.title: "Pusty płomienny palnik"
+	quest.659B3E08E3D09312.quest_desc: [
+		"&6Stabilny&r powiększa zielone pola i najlepiej nadaje się na początek. &6Przezroczysty&r sprawia, że znikające pola gasną dużo wolniej."
+		""
+		"&6Szlamowy&r raz odbije rybę, która już prawie uciekła, a &6chmurny&r nie opada: przyda się, gdy zechcesz łowić w chmurach albo w pustce Kresu."
+	]
+	quest.659B3E08E3D09312.title: "Spławiki"
 	quest.65FC99FB5797F89F.quest_desc: [
 		"Generator na liście zjada liście z drzew dookoła i robi z nich prąd. Posadź wokół niego las, a będzie pracował sam."
 	]
@@ -5345,6 +6338,12 @@
 		"&cTo najniebezpieczniejsza maszyna w paczce.&r Gdy pole osłabnie albo rdzeń się przegrzeje, wybuch zniszczy ogromny teren. Steruj nim bramkami strumienia i redstone, przetestuj go w świecie kreatywnym i stawiaj z dala od bazy."
 	]
 	quest.66438B3E7031BA9A.title: "Reaktor drakoniczny"
+	quest.66507678953ACDE1.quest_desc: [
+		"Magia też ma wersję hurtową. Na &6ołtarzu infuzji&r Mystical Agriculture połóż mechanizm precyzyjny, a na ośmiu piedestałach: źródłowy blok klejnotów, kryształ dostrojony do duchów, dwie Sztabki Czarometalu, dwie Tabula Robur, Esencję Imperium i mroczny klejnot mocy."
+		""
+		"Z jednego mechanizmu precyzyjnego wychodzą dwa &5arkanowe&r. Składniki są mocniejsze niż w aparaturze Ars Nouveau, za to nie potrzebujesz źródła w słoikach."
+	]
+	quest.66507678953ACDE1.title: "Mechanizmy arkanowe na ołtarzu"
 	quest.66763784CA1A748D.quest_desc: [
 		"Zabite potwory zostawiają na chwilę fioletową aurę: to &5Duchy Zemsty&r. &6Pierścień Zemsty&r z pokruszonych mrocznych klejnotów i żelaza pozwala je zobaczyć, ale one też widzą ciebie i atakują."
 		""
@@ -5373,6 +6372,14 @@
 		"Do budowy potrzebujesz ramy maszyny, sztabek Soulium i diamentowych kos. Prostszą drogą jest &6żniwiarka mechaniczna&r Create na ruchomej konstrukcji."
 	]
 	quest.67081C42540F6B25.title: "Żniwiarka"
+	quest.671DF942A366AC7C.quest_desc: [
+		"Matka Pająków (Spiders Mother) przyzywa w walce młode. Zostawia &6żuwaczki&r i sporo nici."
+		""
+		"Cztery żuwaczki, dwie sztabki mrocznego metalu i rękojeść to miecz &6Ukąszenie pająka&r. Zarażony nim wróg po śmierci może wypuścić małego pająka, który od razu jest oswojony."
+		""
+		"W tej paczce jedną żuwaczkę rozłożysz też na dwie &6chelicery&r do Reliquary."
+	]
+	quest.671DF942A366AC7C.title: "Matka Pająków"
 	quest.671FC340BBE37F45.quest_desc: [
 		"Mystical Agriculture ma pełny zestaw narzędzi i pancerzy dla każdego poziomu esencji. Każdy kolejny robisz z poprzedniego oraz sztabek i kryształów danego poziomu."
 		""
@@ -5429,6 +6436,24 @@
 	]
 	quest.67A2ECE791328805.quest_subtitle: "Rudy x3"
 	quest.67A2ECE791328805.title: "Komora oczyszczająca"
+	quest.67BBB9275DACFDD4.quest_desc: [
+		"Płytka nie musi przechodzić przez skrzynkę UV i kwas. Na linii montażowej Create &6aplikatory&r nakładają na pustą płytkę kolejno: kondensator, tranzystor, kondensator, tranzystor i podstawowy układ sterowania, a na końcu dociska wszystko prasa."
+		""
+		"Taka linia zużywa o jeden tranzystor więcej niż stół, ale żadna płytka się nie marnuje."
+	]
+	quest.67BBB9275DACFDD4.title: "Płytki drukowane na taśmie"
+	quest.67ED22483A8BC0CB.quest_desc: [
+		"&6Silos na Przedmioty&r to kontener Create postawiony na sztorc, a &6poziomy zbiornik&r (w JEI: Statek płynny) to zbiornik na płyny położony na boku. Zwykły kontener i zbiornik zamienisz w nie na stole."
+		""
+		"&6Właz&r (Fluid Hatch) z Dragons Plus przyczep do zbiornika: kliknięty wiadrem od razu je opróżni albo napełni."
+	]
+	quest.67ED22483A8BC0CB.title: "Silos i leżący zbiornik"
+	quest.6803C9E46C955E0B.quest_desc: [
+		"Bateria przechowuje naprężenie na później. Bez sygnału redstone ładuje się z wału od frontu, a z sygnałem oddaje je jak mały silnik. Jedno wytworzenie (mosiężna obudowa, arkusze żelaza, redstone i &6mechanizm precyzyjny&r) daje osiem sztuk."
+		""
+		"Naładowaną baterię możesz podnieść i przenieść: ładunek zostaje. Komparator pokaże, ile go jeszcze jest."
+	]
+	quest.6803C9E46C955E0B.title: "Bateria kinetyczna"
 	quest.6815927DEA2A0BE3.quest_desc: [
 		"Najpierw &6Spoiwo do Przewodów&r: żwir, piasek i glina dają kompozyt, który wypalasz w piecu."
 		""
@@ -5471,6 +6496,8 @@
 		"Mega pochodnia z Torchmaster blokuje naturalne pojawianie się wrogich potworów w promieniu 64 bloków w każdą stronę. Postaw ją w środku bazy albo farmy."
 		""
 		"Nie działa na spawnery. &6Lampa strachu&r robi to samo ze zwierzętami, a &6dzika latarnia&r stawia w okolicy niewidzialne światełka."
+		""
+		"&8Epoka II: receptura w tej paczce wymaga &6mechanizmu precyzyjnego&8."
 	]
 	quest.68A0A95869EAFD2B.title: "Mega pochodnia"
 	quest.68A221EB10B20235.quest_desc: [
@@ -5479,6 +6506,12 @@
 		"Nie zgub ich. Gdy będziesz mieć prasę, skopiujesz każdą: matryca na górze, &6blok żelaza&r w środku."
 	]
 	quest.68A221EB10B20235.title: "Matryce prasy drukującej"
+	quest.68A6DBF84592B157.quest_desc: [
+		"Skrzynię wyłowisz jako skarb razem z rybami z tego moda albo odkopiesz &6pędzlem&r z podejrzanego piasku na plaży."
+		""
+		"Postaw ją i rozbij &6siekierą&r. W drewnianych są haczyki, szablony nurka, żelazo, złoto i diamenty, w hybrydowych ozdoby do noszenia, a w koszach na kraby szczypce i owoce morza."
+	]
+	quest.68A6DBF84592B157.title: "Skrzynie z morza"
 	quest.68BCB8ED270DDDC3.quest_desc: [
 		"Infuzer chemiczny łączy dwa gazy w trzeci. &6Wodór&r z separatora i &6chlor&r z solanki dają &6chlorowodór&r, którego potrzebuje komora wtrysku chemicznego."
 		""
@@ -5513,7 +6546,7 @@
 	]
 	quest.6940E38EC98BD53B.title: "Łącznik ekwipunków"
 	quest.696A7E9ED614219B.quest_desc: [
-		"Dron to cztery wirniki turbiny i płytka drukowana. W &6programatorze&r układasz mu program z puzzli: kop, zbieraj, buduj, przenoś przedmioty, wszystko w zaznaczonym obszarze."
+		"Dron to cztery wirniki turbiny, płytka drukowana i &6mechanizm przemysłowy&r. W &6programatorze&r układasz mu program z puzzli: kop, zbieraj, buduj, przenoś przedmioty, wszystko w zaznaczonym obszarze."
 		""
 		"Dron lata na sprężonym powietrzu. Naładujesz go na stacji ładowania, a w programie możesz kazać mu wracać tam samemu."
 	]
@@ -5524,16 +6557,31 @@
 		"W JEI wpisz nazwę drewna, np. &ejodła&r, żeby zobaczyć wszystkie jego warianty."
 	]
 	quest.697ED448079A2B26.title: "Meble z każdego drewna"
+	quest.6990E79BC37B873A.quest_desc: [
+		"Każdy plecak zaczyna się od &6skórzanego pasa&r, a pas w tej paczce kosztuje &6mechanizm indukcyjny&r. Reszta to ogniwo, kondensator i silniki z tego samego materiału."
+		""
+		"Zaczynasz od drewna, kamienia i miedzi, a kończysz na diamencie i szmaragdzie: lepszy materiał to większa bateria i szybszy lot. Cewki elitarne i ostateczne chcą &6zaawansowanych&r i elitarnych układów sterowania Mekanism."
+	]
+	quest.6990E79BC37B873A.quest_subtitle: "Epoka III: pierwszy plecak na prąd"
+	quest.6990E79BC37B873A.title: "Iron Jetpacks"
 	quest.699EA8FF4FD3197C.quest_desc: [
 		"Ostateczny instalator (stopy atomowe, ostateczne układy i diamenty) daje fabrykę z dziewięcioma slotami. Jedna ostateczna fabryka z ulepszeniami prędkości przerobi więcej, niż zdążysz wykopać."
 		""
 		"Ulepszaj po kolei te maszyny, które są wąskim gardłem twojej linii rud."
 	]
 	quest.699EA8FF4FD3197C.title: "Ostateczny instalator poziomów"
+	quest.69BD172E6BD8D571.quest_desc: [
+		"Nie każda ruda diamentu jest prawdziwa. Z &czarażonej&r wyskakują diamentowe termity, a rozbicie jednego bloku budzi też te z sąsiednich."
+		""
+		"Każdy termit zostawia okruch. Dziewięć okruchów to diament, więc na koniec i tak wychodzisz na swoje."
+	]
+	quest.69BD172E6BD8D571.title: "Zarażone diamenty"
 	quest.6A129B62603C9F46.quest_desc: [
 		"Easy Villagers pozwala podnieść osadnika: kucnij i kliknij go. Staje się przedmiotem, który nosisz w kieszeni."
 		""
 		"Włóż go razem z jego stanowiskiem pracy do bloku &6handlarza&r i handluj bez budowania wioski. Oferty odnawiają się jak w zwykłej wiosce."
+		""
+		"&8Epoka I: receptura w tej paczce wymaga &6mechanizmu kinetycznego&8."
 	]
 	quest.6A129B62603C9F46.title: "Osadnik w bloku"
 	quest.6A413FB90FADB749.quest_desc: [
@@ -5563,6 +6611,18 @@
 		"Lista zawiera budowle ze wszystkich modów w paczce, także areny bossów. Szukanie trwa chwilę i ma ograniczony zasięg: gdy kompas nic nie znajdzie, przejdź kawałek dalej i spróbuj ponownie."
 	]
 	quest.6A7A1703E5236184.title: "Kompas odkrywcy"
+	quest.6A8F73354DE66C52.quest_desc: [
+		"Zmiel roztrzaskaną osobliwość na pył, a potem rozpuść go w komorze reakcji w czterech wiadrach wody. Zostanie ci wiadro &6infuzji kwantowej&r."
+		""
+		"Ten płyn idzie do stopu kwantowego, a w tej paczce także do &6hurtowych mechanizmów logicznych&r: osiem sztuk z sześciu przemysłowych."
+	]
+	quest.6A8F73354DE66C52.title: "Infuzja kwantowa"
+	quest.6AB18156E46C9209.quest_desc: [
+		"Kraby cierniowe (Thornshell Crab) mieszkają na plażach, nad rzekami i na bagnach. Każdy zostawia &6kolczastą muszlę&r."
+		""
+		"Pięć muszli to hełm, a osiem napierśnik, który broni prawie jak diamentowy. Dobry zestaw, zanim trafisz na pierwsze diamenty."
+	]
+	quest.6AB18156E46C9209.title: "Kolczaste muszle"
 	quest.6AD61918F3A84284.quest_desc: [
 		"Starożytne zgliszcza leżą w Netherze, najczęściej nisko, między poziomami Y = 8 i 22. Wydobędziesz je diamentowym kilofem, a w piecu przetopisz na odłamki netherytu."
 		""
@@ -5587,6 +6647,12 @@
 		"Przetwory z genami (próbkami genetycznymi) przenoszą na pszczoły cechy, na przykład wyższą produktywność. Więcej o genach pokaże JEI."
 	]
 	quest.6B1D8498A5D4080C.title: "Przetwór miodowy"
+	quest.6B42DBA43799C1C8.quest_desc: [
+		"Pływa tu też to, co uciekło z fabryk Create: zawory w rzekach, śrubokręty w oceanie, ślimaki na plażach, a daleko od brzegu ośmiornica z kół zębatych."
+		""
+		"W tej paczce &6koła kruszące&r rozbierają je na części: arkusze, wałki, koła zębate, mosiądz, a najrzadsze także na lampy elektronowe."
+	]
+	quest.6B42DBA43799C1C8.title: "Mechaniczne ryby"
 	quest.6BAA08348167A427.quest_desc: [
 		"Mosiężną ładowarkę składasz na mechanicznym stole rzemieślniczym z mosiężnych obudów, szkła, kotwicy odrodzenia i trzech &6mechanizmów precyzyjnych&r, a potem łapiesz w nią ghasta jak w andezytową."
 		""
@@ -5602,6 +6668,12 @@
 	]
 	quest.6BAEB7266FD07BDB.quest_subtitle: "Wejście do EvilCraft"
 	quest.6BAEB7266FD07BDB.title: "Mroczny klejnot"
+	quest.6BC1B430A59AFC51.quest_desc: [
+		"Trzy patyki, nić, &6haczyk&r i &6spławik&r. Haczyk zrobisz z żelaza, a spławik z desek, wełny i patyków."
+		""
+		"Bez haczyka i spławika wędka nie zadziała. Na początek wystarczą najprostsze, później wymienisz je na lepsze."
+	]
+	quest.6BC1B430A59AFC51.title: "Wędka Starcatchera"
 	quest.6BC44930656D8084.quest_desc: [
 		"Łańcuchy dusz, sztabki soularium i &5mechanizm arkanowy&r. Uduchowiona rama to obudowa maszyn Ender IO, które pracują na duszach."
 		""
@@ -5625,6 +6697,13 @@
 		"Cztery druty na pustej szpuli. Szpulą łączysz złącza kablem, tak jak kable słupów elektrycznych."
 	]
 	quest.6C3F605E1DE05F44.title: "Szpula miedzianego drutu"
+	quest.6C427430C67D7B30.quest_desc: [
+		"Odbiornik ściąga energię całej sfery do bazy. To trzy żagle, belka, bloki żelaza, gładkie kamienne płyty i drugi &6mechanizm fuzyjny&r. Po postawieniu zajmuje 3x3 bloki i sześć w górę."
+		""
+		"Prąd oddaje blokowi pod sobą: postaw go na kablu, kostce energii albo wtyczce Flux Networks. Pracuje w dzień i bez deszczu, więc dołóż magazyn energii na noc."
+	]
+	quest.6C427430C67D7B30.quest_subtitle: "Prąd wraca na ziemię"
+	quest.6C427430C67D7B30.title: "Odbiornik promieni"
 	quest.6C770C56FC06607C.quest_desc: [
 		"Mechanizm fuzyjny ładujesz w &6kuli energetyzującej&r Powah. Połóż na niej: &6mechanizm logiczny&r, &6kulkę polonu&r z reaktora rozszczepienia, dwa &6kryształy niotyczne&r, &6sztabkę blutonium&r z Extreme Reactors i &6stop atomowy&r. Kula musi wlać w nie 4 000 000 FE."
 		""
@@ -5639,9 +6718,15 @@
 	quest.6C947ACF5700BDDE.quest_desc: [
 		"Następna bramka to &6mechanizm fuzyjny&r. Naładujesz go w &6kuli energetyzującej&r Powah z: mechanizmu logicznego, &6kulki polonu&r (reaktor rozszczepiania), dwóch &6kryształów niotycznych&r Powah, &6sztabki blutonium&r (Extreme Reactors) i &6stopu atomowego&r. Kula zużyje przy tym 4 000 000 FE."
 		""
-		"Otwórz grupę &6Epoka VI • Wysoka energia&r. Zanim tam pójdziesz, postaw sieć danych: AE2 albo Refined Storage bardzo ułatwi resztę gry."
+		"Otwórz grupę &6Epoka VI • Wysoka energia&r. Zanim tam pójdziesz, postaw sieć danych: AE2 albo Refined Storage bardzo ułatwi resztę gry. W &6Liniach produkcyjnych&r znajdziesz hurtowe receptury mechanizmów."
 	]
 	quest.6C947ACF5700BDDE.title: "W stronę Epoki VI"
+	quest.6CAE3F67EF08DE54.quest_desc: [
+		"Póki gra ta płyta, wszyscy w promieniu 8 bloków od szafy grającej &6oddychają pod wodą&r, na lądzie i na pokładzie."
+		""
+		"Bardzo rzadko trafia się w starych skrzyniach, od wraków po kopalnie. Pewniejszy sposób to pryzmaryn i muszla łodzika na stole rzemieślniczym."
+	]
+	quest.6CAE3F67EF08DE54.title: "Muzyka, przy której się oddycha"
 	quest.6CB177D31B208DE8.quest_desc: [
 		"Sztabka złota i dwa pyły redstone pod lekkim ciśnieniem dają &6łopatkę turbiny&r. Trzy łopatki i sztabka sprężonego żelaza to wirnik."
 		""
@@ -5688,6 +6773,18 @@
 		"Do receptury potrzebujesz wszystkich trzech wersji bezprzewodowych i diamentów."
 	]
 	quest.6D462DA3656808E1.title: "Universal Grid"
+	quest.6D5CB7742EAB805D.quest_desc: [
+		"Diamentowe trofeum dostają ci, którzy złowili &6wszystkie gatunki&r, razem 500 ryb i 50 różnych złotych."
+		""
+		"A gdy zbierzesz złotą wersję każdej ryby, na haczyku pojawi się ostatnie trofeum, dawnego wędkarza."
+	]
+	quest.6D5CB7742EAB805D.title: "Mistrz wędki"
+	quest.6D6DAD18E3A5AB51.quest_desc: [
+		"Zmiel kryształ entro na pył w prasie drukującej, młynie albo kruszarce. Pył, sztabka złota i lazuryt wrzucone do wody zamienią się w &6sztabkę nasyconą entro&r."
+		""
+		"Cztery takie sztabki, dwie miedzi, dwie żelaza i szkło kwarcowe dają &6ramę&r, na której stoi większość maszyn tego moda."
+	]
+	quest.6D6DAD18E3A5AB51.title: "Rama rozszerzonej maszyny"
 	quest.6D8DA845FA8A6179.quest_desc: [
 		"Laser rekonstruktora przemienia przekaźnik energii w przekaźnik płynów, a ten w &6przekaźnik przedmiotów&r. Każda przemiana kosztuje trochę prądu."
 		""
@@ -5706,6 +6803,12 @@
 		"Maszyny pracują na parze z kotła. Są też parowe: piec, sprężarka i przecinarka."
 	]
 	quest.6DA33C022F8453FC.title: "Maszyny parowe"
+	quest.6DCD533BC07F02F5.quest_desc: [
+		"Kotwica przyjmuje tylko &6stalową linę&r: zwykły sprzęg liny, sprężynę i cztery arkusze żelaza. Połącz nią kotwicę z &6wciągarką&r na pokładzie."
+		""
+		"Kotwica waży 20 kilogramów, ale gdy dotknie dna, trzyma jak &6tona&r. Dzięki niej statek poczeka tam, gdzie go zostawisz."
+	]
+	quest.6DCD533BC07F02F5.title: "Kotwica na stalowej linie"
 	quest.6DD023FE7B1C2DC8.quest_desc: [
 		"Zlecenia autocraftingu wykonuje &6procesor rzemieślniczy&r: prostopadłościan z jednostek rzemieślniczych, w którym jest co najmniej jedna &6pamięć rzemieślnicza&r."
 		""
@@ -5744,6 +6847,12 @@
 		"&8Epoka V: receptura w tej paczce wymaga &6mechanizmu logicznego&8."
 	]
 	quest.6E10BD56BE938640.title: "Matryca indukcyjna"
+	quest.6E488214837CDD76.quest_desc: [
+		"&6Infuzer metalurgiczny&r Mekanism nasyca jedną płytę żelazną redstone i daje od razu dwa &6magnesy z redstone&r. Dwa pyły redstone wystarczą na partię, a bloków i bryłek nie potrzebujesz wcale."
+		""
+		"Magnesów schodzi dużo: do mechanizmów i do cewek generatorów Create: New Age."
+	]
+	quest.6E488214837CDD76.title: "Magnesy z infuzera"
 	quest.6E64FF9C8355A528.quest_desc: [
 		"W lasach, na wzgórzach, równinach, pustyniach i sawannach stoją &cforty przywoływaczy&r. W wieży fortu czeka &cArcyprzywoływacz&r, a pilnują go łowcy magów."
 		""
@@ -5786,6 +6895,12 @@
 		"Z &6kartą kształtu kamieniołomu&r (karta kształtu, diamentowy kilof i łopata) zamienia się w kopalnię: wykopuje wskazany obszar i oddaje surowce do skrzyni."
 	]
 	quest.6EC47911CE07D1FA.title: "Budowniczy"
+	quest.6ED705EEC1E87DE1.quest_desc: [
+		"Pusty katalizator (mosiądz i żelazne kraty) napełnij wiadrem lawy albo wody. Postaw go przed wentylatorem zamiast prawdziwej lawy czy wodospadu: działa tak samo, a niczego nie podpali ani nie zaleje."
+		""
+		"Są też katalizatory do wędzenia i nawiedzania. Dodatek &6Create: Dragons Plus&r dokłada nowe strumienie: powietrze przepuszczone przez sypki śnieg zamraża przedmioty, a przez ciekły barwnik farbuje je."
+	]
+	quest.6ED705EEC1E87DE1.title: "Katalizatory wiatraka"
 	quest.6F0745F92B454721.quest_desc: [
 		"Włóż jajo moa do inkubatora i poczekaj, aż się wykluje. Młode karm &6płatkami aechory&r, aż dorośnie. Płatki zostawiają aechory: mięsożerne rośliny, które plują trucizną."
 		""
@@ -5794,12 +6909,24 @@
 		"&6Laską natury&r (Nature Staff) z klejnotu zanitu i niebokorzennego patyka każesz młodemu moa zostać w miejscu."
 	]
 	quest.6F0745F92B454721.title: "Własne moa"
+	quest.6F09D3C253471BD2.quest_desc: [
+		"Ogary (Dread Hound) polują stadem. Prowadzi je &cPrzywódca&r (Dire Hound Leader), większy od reszty i zawsze z obstawą."
+		""
+		"Jego kły idą do &6pułapki na ogary&r, a jeden dodany do składnika chaosu warzy eliksir szału."
+	]
+	quest.6F09D3C253471BD2.title: "Przywódca ogarów"
 	quest.6F1235FD85D7DA4C.quest_desc: [
-		"Zaawansowana rama, dwa plastiki, dwie sztabki netherytu, diamenty i diamentowa zębatka, a do tego trochę &6gazu eterycznego&r."
+		"Zaawansowana rama, dwa plastiki, dwie sztabki netherytu, diament, diamentowa zębatka, a w tej paczce także &6sztabka Wibracyjnego Stopu&r z Ender IO. Do tego trochę &6gazu eterycznego&r."
 		""
 		"To najwyższa rama Industrial Foregoing. Zbuduj z niej reaktor grzybniowy albo najlepsze wersje maszyn."
 	]
 	quest.6F1235FD85D7DA4C.title: "Doskonała Rama Maszyny"
+	quest.6F1C18DDBFAA90FC.quest_desc: [
+		"Na serwerze nie każdy musi budować własne Słońce. W oknie wyrzutni albo odbiornika drugiego gracza kliknij &6Subscribe to this sphere&r."
+		""
+		"Maszyny, które potem postawisz, będą pracować dla tamtej sfery: razem ją rozbudujecie i razem będziecie brać z niej prąd. Wrócisz do swojej drugim przyciskiem."
+	]
+	quest.6F1C18DDBFAA90FC.title: "Wspólna sfera"
 	quest.6F2C052F5E16F886.quest_desc: [
 		"Mosiężne lejki i inteligentne zsypy mają filtr: przepuszczają tylko wybrane przedmioty i w wybranych ilościach."
 	]
@@ -5810,6 +6937,13 @@
 		"Postawiony i kliknięty otwiera spód i napełnia pojemniki pod sobą. Dobry magazyn krwi na start."
 	]
 	quest.6F367EAED1955E1F.title: "Mroczny zbiornik"
+	quest.6F5B9722DAFF8639.quest_desc: [
+		"Mechanizm logiczny w środku i cztery &6bloki energetyzowanej stali&r Powah w rogach."
+		""
+		"Zmieści się tu niejeden multiblok, który na powierzchni zająłby pół bazy."
+	]
+	quest.6F5B9722DAFF8639.quest_subtitle: "Pokój 11x11x11"
+	quest.6F5B9722DAFF8639.title: "Wielka maszyna"
 	quest.6F6400397D977E54.quest_desc: [
 		"Kliknij ulepszeniem poziomu w postawioną skrzynię albo beczkę, a podniesiesz jej poziom bez wyjmowania przedmiotów: drewno, miedź, żelazo, złoto, diament, netheryt."
 		""
@@ -5828,6 +6962,12 @@
 		"Z dziesięciu bloków zbudujesz portal do Netheru. Tam czeka &6płomyk&r, bez którego nie przetopisz mosiądzu w Epoce II."
 	]
 	quest.6F8744274BD7B570.title: "Obsydian"
+	quest.6FC37D52636C809B.quest_desc: [
+		"Gepard przyspiesza kopanie i daje potężny zryw szybkości, a szkielety schodzą mu z drogi. Lubi surową wołowinę."
+		""
+		"&8Epoka IV: receptura w tej paczce wymaga &6mechanizmu przemysłowego&8."
+	]
+	quest.6FC37D52636C809B.title: "Gepard"
 	quest.6FDBFA349A080306.quest_desc: [
 		"Krew wylana w suchym miejscu z czasem zasycha. Rozbij &6zakrzepłą krew&r krzesiwem, a wypadną &6odłamki zakrzepłej krwi&r."
 		""
@@ -5840,6 +6980,12 @@
 		"Wyjmiesz z niej na książce dowolne zapisane zaklęcie. Punkty się sumują, więc z wielu słabych ksiąg złożysz mocniejszą."
 	]
 	quest.6FE2750BF0CAAE53.title: "Biblioteka zaklęć"
+	quest.701DADD325177F86.quest_desc: [
+		"Złów wędką Starcatchera &6każdą rybę&r z Hybrid Aquatic. Jest ich ponad sześćdziesiąt, od złotych rybek z rzek po latimerię z głębin."
+		""
+		"Gdy przewodnik będzie pełny, następny rzut wyciągnie trofeum."
+	]
+	quest.701DADD325177F86.title: "Mistrz głębin"
 	quest.703570A4FA438BFC.quest_desc: [
 		"Pam's HarvestCraft 2 ma setki potraw robionych na zwykłym stole rzemieślniczym. Zamiast maszyn używa &6narzędzi&r: garnka, patelni, rondla, blachy do pieczenia, deski, miski do mieszania i sokowirówki. Narzędzie zostaje w siatce po wytworzeniu."
 		""
@@ -5852,6 +6998,20 @@
 		"Księga maga otwiera glify drugiego kręgu. Z nimi i dobrym pancerzem będziesz gotowy na Chimerę Wildenów."
 	]
 	quest.70663425F8388A46.title: "Księga Zaklęć Maga"
+	quest.7095C9DFE4281769.quest_desc: [
+		"Dziewięć składników, od owocu refrenusu i sculkowego katalizatora po cukierek i wywar klauna zombie. Bazą jest &6składnik chaosu&r: nasiono chaosu uwarzone w butelce wody."
+		""
+		"Kliknij nim blok, a zmieni się w inny: surowe złoto w &6pradawne zgliszcza&r, ametyst w blok diamentu, żelazo w blok mrocznego metalu."
+		""
+		"Działa też na potwory. Zwykły szkielet, zombie albo ogar zamieni się w groźniejszego kuzyna."
+	]
+	quest.7095C9DFE4281769.title: "Eliksir przemiany"
+	quest.70A9CCED27B4E612.quest_desc: [
+		"Koralowiec bez wody obumiera. Przepuść martwe i wybielone sztuki wentylatorem przez &6klatkę przewodni&r z Create: Aquatic Ambitions, a wrócą do życia."
+		""
+		"W tej paczce działa to także dla wszystkich gatunków z Hybrid Aquatic. Martwe pędy i wachlarze czasem dają nawet drugą sztukę."
+	]
+	quest.70A9CCED27B4E612.title: "Ożywianie rafy"
 	quest.70DF57F84051ED27.quest_desc: [
 		"Miażdżarka zabija moby wokół siebie. Zbudujesz ją z mieczy, diamentów, kolców, bloku żelaza i bloku redstone."
 		""
@@ -5935,6 +7095,15 @@
 		"Wzór &6rzemieślniczy&r to receptura ze stołu. Wzór &6przetwarzania&r opisuje, co wysłać do maszyny i co z niej wróci, np. części do prasy drukującej albo rudy do kruszarki."
 	]
 	quest.71A2FBDB7B8B41DB.title: "Wzory"
+	quest.71AD8A219C7967F0.quest_desc: [
+		"&6Mroczne ostrze wojenne&r to dwa bloki mrocznego metalu na rękojeści. Bije za 20 punktów, ale waży tyle, że bez &6mikstury siły&r trudno nim walczyć."
+		""
+		"&6Łamacz czaszek&r ogłusza wroga, gdy uderzasz w wyskoku."
+		""
+		"W tej paczce obie bronie wymagają też &6mechanizmu precyzyjnego&r."
+	]
+	quest.71AD8A219C7967F0.quest_subtitle: "Epoka II"
+	quest.71AD8A219C7967F0.title: "Ciężka broń"
 	quest.72038E77B0EED66E.quest_desc: [
 		"Actually Additions to wielki zestaw maszyn: lasery zamieniające surowce w kryształy, generatory, rolnictwo i logistyka. Zacznij od &6czarnego kwarcu&r: jego ruda leży pod ziemią, przetop ją albo pokrusz."
 		""
@@ -5981,12 +7150,18 @@
 		"W JEI znajdziesz jeszcze gulasz z okonia, rybną czorbę, rolmopsy i makaron z tuńczykiem."
 	]
 	quest.728C509FA8D5DC2C.title: "Ryba z frytkami"
+	quest.729A5F1A32EBD9B1.quest_desc: [
+		"Sześć sztabek miedzi, dwa śmigła i &6mechanizm precyzyjny&r. Przytrzymaj pod wodą lewy przycisk, a skuter pociągnie cię około 9 bloków na sekundę. Nie pali paliwa, tylko &6twój głód&r, więc zabierz jedzenie."
+		""
+		"Wynurz się z rozpędem, patrząc w górę, a wyskoczysz wysoko nad fale. Na lądzie wydłuża skoki w biegu, a gdy szybujesz na elytrach, ciągnie cię przez powietrze."
+	]
+	quest.729A5F1A32EBD9B1.title: "Podwodny skuter"
 	quest.7306F01D102DFF4B.quest_desc: [
-		"&6Komora reakcji&r z prądem i płynem robi szybko to, co zwykle wymaga wody i czekania: fluix, certus, a nawet osobliwość z 64 kul materii."
+		"&6Komora reakcji&r z prądem i płynem robi szybko to, co zwykle wymaga wody i czekania: fluix, certus, a nawet osobliwość z 64 kul materii. W tej paczce złoży też osiem mechanizmów logicznych naraz."
 		""
-		"Najważniejszy jest &6komputer kwantowy&r: wielki procesor rzemieślniczy z rdzeniem, akceleratorami i wielowątkowcami, który prowadzi wiele zleceń naraz. Jego rdzeń zużywa osobliwości."
+		"Najważniejszy jest &6komputer kwantowy&r: wielki procesor rzemieślniczy z rdzeniem, akceleratorami i wielowątkowcami, który prowadzi wiele zleceń naraz. Jego rdzeń zużywa osobliwości i mechanizm fuzyjny. Jak go zbudować, opisuje rozdział &6Sieć kwantowa&r."
 		""
-		"AdvancedAE ma też karty i zbroję kwantową z modułami, np. lotem i regeneracją."
+		"AdvancedAE ma też karty i zbroję kwantową z modułami, np. lotem i regeneracją. Każda część zbroi kosztuje mechanizm fuzyjny."
 	]
 	quest.7306F01D102DFF4B.quest_subtitle: "Komora reakcji i komputer kwantowy"
 	quest.7306F01D102DFF4B.title: "AdvancedAE"
@@ -5996,6 +7171,12 @@
 		"Spuść moby na kolce ze spawnera albo ciemnej komory, a reszta rozdziału zamieni to w pełną farmę."
 	]
 	quest.7328B4E0129D712C.title: "Żelazne kolce"
+	quest.733D198D53D209F1.quest_desc: [
+		"Trofea też się łowi. Po &6dziesięciu różnych gatunkach&r następny rzut wyciągnie miedziane trofeum."
+		""
+		"Żelazne czeka za 25 gatunków, złote za 50, a szmaragdowe za 75. Do dwóch ostatnich potrzebujesz też legendarnych ryb."
+	]
+	quest.733D198D53D209F1.title: "Miedziane trofeum"
 	quest.7360132DD2DAC735.quest_desc: [
 		"&6Mechaniczne oko&r (bloki redstone, sztabki żelaza i oko Kresu) prowadzi do starożytnej fabryki ukrytej pod ziemią."
 		""
@@ -6020,10 +7201,16 @@
 		"&8Epoka VI: receptura w tej paczce wymaga &6mechanizmu fuzyjnego&8."
 	]
 	quest.73779F97BC8F73CA.title: "Rdzeń energii"
-	quest.73829BE8BC6EEF0E.quest_desc: [
-		"&6Pylon żniwiarza&r zbiera i sadzi plony wokół siebie, a &6pylon infuzji&r daje ci efekty mikstur, gdy jesteś w jego zasięgu."
+	quest.737B8314D0EF0E9D.quest_desc: [
+		"Wrzuć legendarną rybę do statywu z klarowną miksturą. Wypij to, co wyjdzie, zanim zarzucisz wędkę."
 		""
-		"Są też pylony ochronne: jeden przegania niechcianych graczy, a drugi blokuje pojawianie się wybranych mobów."
+		"Póki działa, ryby mają o 25% mniej sił, a złote trafiają się częściej. Czerwony pył wydłuża działanie."
+	]
+	quest.737B8314D0EF0E9D.title: "Moc dawnego wędkarza"
+	quest.73829BE8BC6EEF0E.quest_desc: [
+		"&6Pylon żniwiarza&r zbiera i sadzi plony wokół siebie i wymaga mechanizmu indukcyjnego. &6Pylon infuzji&r daje ci efekty mikstur, gdy jesteś w jego zasięgu, a to już magia: potrzebuje &5mechanizmu arkanowego&r."
+		""
+		"Są też pylony ochronne: jeden przegania niechcianych graczy, a drugi blokuje pojawianie się wybranych mobów. Oba kosztują mechanizm przemysłowy."
 	]
 	quest.73829BE8BC6EEF0E.title: "Pylony"
 	quest.738C9C41E451F6A5.quest_desc: [
@@ -6049,6 +7236,26 @@
 		"Questy proszące o takie materiały przyjmują dowolny wariant z tagu, np. &6dowolną sztabkę stali&r. Nie musisz szukać stali z konkretnego moda."
 	]
 	quest.73C468579410631F.title: "Jeden materiał z wielu modów"
+	quest.7420991A6EB77469.quest_desc: [
+		"W rogach receptury zamiast ścian są cztery &6Bloki Mrocznej Stali&r z Ender IO, a w środku znowu mechanizm przemysłowy."
+		""
+		"Siedem bloków w każdą stronę wystarczy na całą linię Create: prasę, tygiel, taśmy i aplikatory."
+	]
+	quest.7420991A6EB77469.quest_subtitle: "Pokój 7x7x7"
+	quest.7420991A6EB77469.title: "Średnia maszyna"
+	quest.743DC7EC6FC200B1.quest_desc: [
+		"&6Matryca montażowa&r to dostawca wzorów i asembler w jednej dużej konstrukcji. Krawędzie zbuduj z ram, boki z paneli albo szkła matrycy, a środek wypełnij rdzeniami, bez pustych miejsc."
+		""
+		"&6Rdzeń wzorów&r mieści 36 wzorów, a &6rdzeń wytwarzania&r prowadzi osiem zleceń naraz: potrzebujesz co najmniej po jednym z nich. &6Rdzeń prędkości&r przyspiesza całość, a więcej niż pięć nic już nie daje."
+	]
+	quest.743DC7EC6FC200B1.title: "Matryca montażowa"
+	quest.7454960082F274D9.quest_desc: [
+		"W tej paczce oceany mają rafy koralowe, łąki trawy morskiej, głębokie rowy i jaskinie siarkowe. Ożyły też rzeki i plaże."
+		""
+		"Większość stworzeń jest spokojna, ale rekiny, jeżowce i meduzy już nie. Zacznij od płycizn: kraby, małże i ostrygi wystarczą na pierwszy sprzęt."
+	]
+	quest.7454960082F274D9.quest_subtitle: "Hybrid Aquatic"
+	quest.7454960082F274D9.title: "Ocean, który żyje"
 	quest.7475799B14F36843.quest_desc: [
 		"Rdzeń Kresu (oko Kresu, obudowa i mały kondensator w kuli) zamknięty w obsydianie daje &6ogniwo Kresu&r. Wszystkie twoje ogniwa Kresu na tym samym kanale dzielą jeden magazyn energii, gdziekolwiek stoją."
 		""
@@ -6074,6 +7281,12 @@
 		"Dwa &6podgrzewacze&r przy jego bokach, zasilane prądem, przyspieszą go jeszcze bardziej. Wzmocnione cegły przydadzą się też w piecu łukowym."
 	]
 	quest.74BC7DED9EF3E0E8.title: "Ulepszony wielki piec"
+	quest.74D6612C5DD618A4.quest_desc: [
+		"&6Procesor współbieżny&r robisz jak każdy inny, tylko z kryształu entro. Matrycę do niego złoży asembler: matryca krzemowa, cztery kryształy entro i trzy oczy Kresu."
+		""
+		"&6Krajarka obwodów&r tnie od razu całe bloki materiału na wydrukowane obwody, nawet dziewięć razy szybciej niż prasa drukująca. Do budowy zużywa po jednej matrycy każdego rodzaju, więc najpierw je skopiuj."
+	]
+	quest.74D6612C5DD618A4.title: "Procesory współbieżne i krajarka"
 	quest.750BC60F12FDE9B4.quest_desc: [
 		"Fuzja poziomu wywerny: katalizatorem są &6cztery bloki drakonium&r, a we wtryskiwaczach sześć rdzeni drakonium i &6smocze serce&r. Wynik to cztery bloki &6przebudzonego drakonium&r, a fuzja zużywa 50 milionów FE."
 		""
@@ -6086,6 +7299,12 @@
 		"Wielki piec zamienia &6sztabki żelaza w stal&r. Jako paliwo przyjmuje koks albo węgiel drzewny, a obok stali odkłada żużel."
 	]
 	quest.7517CDB0A0B8C337.title: "Wielki piec"
+	quest.7532FFD713B04702.quest_desc: [
+		"&6Kwantowy wytwarzacz&r bez przerwy powtarza wybrane receptury ze stołu, biorąc składniki prosto z sieci. Idealny do kompresowania rud, desek i wszystkiego, co i tak trzeba mieć w zapasie."
+		""
+		"Przy każdym wzorze ustawisz, ile składnika ma zawsze zostać w sieci i przy jakiej liczbie gotowych sztuk ma przestać. Karty przyspieszenia rozpędzą go do wielu sztuk na tick."
+	]
+	quest.7532FFD713B04702.title: "Kwantowy wytwarzacz"
 	quest.753A9180A7ACE3B3.quest_desc: [
 		"Pajęczyna otoczona odłamkami pryzmarynu. W kowadle zdejmuje z przedmiotu &cklątwy&r, zostawiając resztę zaklęć."
 		""
@@ -6104,6 +7323,18 @@
 		"Nieaktywne jajo smoka to najtrudniejszy składnik, sprawdź w JEI, skąd je wziąć. Ten quest zostaw na później."
 	]
 	quest.759A16AE894C44BE.title: "Podgrzewana wirowarka"
+	quest.76452D1D12D233BD.quest_desc: [
+		"Kula szlamu i świecący atrament dają &6świecący szlam&r. Na patyku zamienia się w cztery pałeczki świetlne, które nie gasną pod wodą."
+		""
+		"Ten sam szlam zamiast czarnej perły robi ze skafandra świecący: słabszy, ale widać w nim, dokąd płyniesz."
+	]
+	quest.76452D1D12D233BD.title: "Światło w głębinach"
+	quest.7669D88597581945.quest_desc: [
+		"32 paczki żagli to 256 sztuk, czyli ponad &65 tys. FE na tick&r, dniem za dniem. Jedenaście paczek belek je utrzyma."
+		""
+		"Zautomatyzuj całość: szyby, panele, stal, pakowanie i podawanie do wyrzutni. Druga i trzecia wyrzutnia pracują dla tej samej sfery."
+	]
+	quest.7669D88597581945.title: "Fabryka żagli"
 	quest.7692E9EA34AD9EAD.quest_desc: [
 		"Neo Vitae to magia krwi. &6Ara Vitae&r zamienia krew w &4Essentia Vitae&r (EV), płynną siłę życiową, którą zasilisz kule, runy i rytuały."
 		""
@@ -6147,6 +7378,21 @@
 		"Każda ściana maszyny ma swoją rolę: wejście, wyjście albo energia. Ustawisz je konfiguratorem albo w GUI maszyny, na bocznej zakładce konfiguracji. Tam włączysz też &6automatyczne wysyłanie&r produktów do sąsiedniej skrzyni lub rury."
 	]
 	quest.76F8E416DFF9F035.title: "Konfigurator"
+	quest.76FB496E86EC7CDB.quest_desc: [
+		"Na stole kowalskim połącz część netherytowej zbroi, &6płytę zbroi&r i &6szablon mrocznego ulepszenia&r. Płyta to cztery skóry potworów, cztery sztabki i w tej paczce &6mechanizm precyzyjny&r."
+		""
+		"Szablon miewa przy sobie Upadły Rycerz Chaosu, leży też w skrzyniach tego moda. Powielisz go siedmioma nasionami chaosu i sztabką mrocznego metalu."
+		""
+		"Pełny komplet uodparnia na &6obumieranie&r, a gdy zostaje ci mało zdrowia, wprawia w szał."
+	]
+	quest.76FB496E86EC7CDB.title: "Zbroja z mrocznego metalu"
+	quest.771774415A01C5AA.quest_desc: [
+		"Chmura daje szybki lot, łagodne lądowanie i błyskawicę na zawołanie. Je kwarc, a w powietrzu robi się głodna, więc napełnij torbę na karmę."
+		""
+		"Legendarne zwierzaki wymagają gwiazdy Netheru i &6mechanizmu logicznego&r."
+	]
+	quest.771774415A01C5AA.quest_subtitle: "Legenda z Epoki V"
+	quest.771774415A01C5AA.title: "Chmura"
 	quest.771A9497147EDBD9.quest_desc: [
 		"Kabel łączy urządzenia z kontrolerem. W RS nie ma kanałów: do jednej sieci podłączysz tyle maszyn, ile zechcesz, o ile starczy prądu."
 		""
@@ -6195,7 +7441,7 @@
 	quest.77CFD6031A153E78.quest_desc: [
 		"Mechanizm fuzyjny zjadają przeciążone cewki ZFN, kontrolery reaktorów, kadłuby EV, rdzenie fuzji Draconic i silniki rakietowe. Ustaw stałe dostawy: polon z aktywatora, blutonium z przetwórni, kryształy niotyczne z drugiej kuli i stopy atomowe z infuzera."
 		""
-		"Zbierz osiem mechanizmów fuzyjnych. Gwiazda Meow na końcu paczki wymaga dwóch kolejnych."
+		"Zbierz osiem mechanizmów fuzyjnych. Gwiazda Meow na końcu paczki wymaga dwóch kolejnych. Fuzja Draconic Evolution zrobi cztery naraz, a pokazuje to rozdział &6Linie produkcyjne&r."
 	]
 	quest.77CFD6031A153E78.title: "Fabryka mechanizmów fuzyjnych"
 	quest.77ED7D4F538573A8.quest_desc: [
@@ -6270,6 +7516,12 @@
 		"Naładowany kryształ certusu to składnik fluixu i wielu części AE2. W ładowarce zrobisz też &6kompas meteorytów&r ze zwykłego kompasu."
 	]
 	quest.78DD3C15370DBEE5.title: "Ładowarka i korba"
+	quest.78DE75D332438D78.quest_desc: [
+		"Na rafach i łąkach trawy morskiej leżą &6przydacznie olbrzymie&r, a ostrygi rosną na płyciznach oceanów. Kliknij otwartą muszlę: najczęściej dostaniesz zwykłą perłę, co czwarty raz &6czarną&r, a czasem perłę Kresu."
+		""
+		"Muszla zamyka się i po jakimś czasie otwiera znowu, więc jej nie niszcz. Zaznacz to miejsce na mapie i wracaj."
+	]
+	quest.78DE75D332438D78.title: "Perły zwykłe i czarne"
 	quest.78F56E4310EEDCF7.quest_desc: [
 		"Rzuć owoc snu demona na ziemię i podpal go krzesiwem. Powstanie &6duchowy ogień&r: nie rani istot, ale przemienia wrzucone przedmioty. &6Duchowe ognisko&r z owoców, patyków i kłód da ci stały płomień."
 		""
@@ -6281,9 +7533,15 @@
 	quest.7901730EA89F9ED4.quest_desc: [
 		"Każda maszyna z tej epoki zjada mechanizm, a stalowa obudowa Mekanism to jeden mechanizm na każdą maszynę. Ręczne składanie szybko się znudzi."
 		""
-		"Postaw obok siebie montaż mechanizmów indukcyjnych, prasę na płyty, infuzer na stopy i układy, a ramiona niech podają wszystko do stołów rzemieślniczych. Zbierz szesnaście mechanizmów na zapas."
+		"Postaw obok siebie montaż mechanizmów indukcyjnych, prasę na płyty, infuzer na stopy i układy, a ramiona niech podają wszystko do stołów rzemieślniczych. Zbierz szesnaście mechanizmów na zapas. W Epoce V zrobisz je taniej, po osiem naraz: zajrzyj do rozdziału &6Linie produkcyjne&r."
 	]
 	quest.7901730EA89F9ED4.title: "Linia mechanizmów"
+	quest.79031E1EDE72D00A.quest_desc: [
+		"Krab dekorator nosi na sobie kawałki rafy. Ostrzyż go nożycami, a dostaniesz &6odłamki koralowca&r."
+		""
+		"Narzędzia z koralowca same naprawiają się pod wodą, a te z muszli łodzika szybciej tam kopią."
+	]
+	quest.79031E1EDE72D00A.title: "Narzędzia z koralowca"
 	quest.791D0A63C11E7B10.quest_desc: [
 		"Generator diesla to elektrownia na biodiesel: bloki generatora, chłodnice, ciężka inżynieria i rury. W tej paczce &6blok generatora&r ma w recepturze &6mechanizm indukcyjny&r. Jedno wytworzenie daje cztery bloki."
 		""
@@ -6299,7 +7557,7 @@
 	]
 	quest.7932E57E3777F7E1.title: "Parownik termiczny"
 	quest.79345428C6E15391.quest_desc: [
-		"Dwa kondensatory dwuwarstwowe, Stop Wibracyjny i jasnogłaz. To najlepszy kondensator do maszyn, jaki zrobisz w warsztacie."
+		"Dwa kondensatory dwuwarstwowe, Stop Wibracyjny, a w tej paczce zamiast jasnogłazu &6wzmocniony stop&r Mekanism. To najlepszy kondensator do maszyn, jaki zrobisz w warsztacie."
 		""
 		"Z nim zbudujesz &6Wibracyjną Baterię Kondensatorów&r, największy magazyn energii Ender IO."
 	]
@@ -6358,6 +7616,14 @@
 		"Kable Powah łączą generatory, ogniwa i maszyny. Jedno wytworzenie daje 12 kabli, a lepsze poziomy przewodzą więcej prądu."
 	]
 	quest.79C76758F2FCB19D.title: "Kable energetyczne"
+	quest.79C8CC9CE44FC961.quest_desc: [
+		"&6Skrzynia&r otwiera się prosto z ręki i nosi rzeczy razem z tobą, a &6stół rzemieślniczy&r daje siatkę 3x3 w każdym miejscu. Oba jedzą dębowe deski."
+		""
+		"Chcesz mieć spokój z karmieniem? Osiem bryłek diamentu wokół zwierzaka skrzyni zrobi z niego wersję, która nigdy nie jest głodna."
+		""
+		"&8Epoka II: receptura w tej paczce wymaga &6mechanizmu precyzyjnego&8."
+	]
+	quest.79C8CC9CE44FC961.title: "Meble na pasku"
 	quest.79E0867958B727FE.quest_desc: [
 		"Cztery sztabki żelaza w rogach, pręty dielektryczne na bokach, a w środku &6mechanizm indukcyjny&r. Tak w tej paczce wygląda obudowa dielektryczna."
 		""
@@ -6371,12 +7637,24 @@
 		"Soczewka włożona do rekonstruktora zmienia jego laser: farbuje bloki, wybucha albo, w wersji górnika, zamienia kamień w rudy."
 	]
 	quest.79F794E95E805B5B.title: "Soczewki"
+	quest.79F88E2ADF017C31.quest_desc: [
+		"Ogromna muszla, dwie beczki, skrzynia, piec, wełna, żelazo i świecący szlam składają się na &6podwodny pojazd&r."
+		""
+		"Paliwo wkładasz takie jak do pieca, a obok masz dziewięć miejsc na znaleziska. Nurkowanie w rowach robi się dużo spokojniejsze."
+	]
+	quest.79F88E2ADF017C31.title: "Argonauta"
 	quest.7A1839E322DA9CDE.quest_desc: [
 		"&6Drzwi od pociągu&r (drewniane drzwi i obudowa kolejowa) pasują do wagonów Create: w czasie jazdy są zablokowane, więc nikt nie wypadnie po drodze."
 		""
 		"Create Train Parts dodaje resztę wyposażenia: stopnie, okna przesuwne, harmonijki między wagonami i rogatki na przejazdy."
 	]
 	quest.7A1839E322DA9CDE.title: "Drzwi i części wagonów"
+	quest.7A6136BCF42FC6CE.quest_desc: [
+		"Miedź, żelazo, łańcuch i barwnik, który nadaje jej kolor. To w niej wymieniasz &6haczyk, spławik i przynętę&r: postaw skrzynkę, włóż wędkę i przełóż części."
+		""
+		"Skrzynka trzyma też twój sprzęt, a w osobnym slocie zmieści praktycznie dowolną liczbę ryb. Połączona z łodzią popłynie razem z tobą."
+	]
+	quest.7A6136BCF42FC6CE.title: "Skrzynka na sprzęt"
 	quest.7A6217C65ACBA75E.quest_desc: [
 		"Puste runy zamienisz na lepsze. &6Runa szybkości&r (Tabula Rasa i cukier) przyspiesza rzemiosło ołtarza o 20% na sztukę. &6Runa ofiary&r (Tabula Robur, złoto i kula Discipulus) daje 10% więcej EV ze stworzeń zabitych przy ołtarzu."
 		""
@@ -6395,6 +7673,19 @@
 		"To dobra okazja, żeby zautomatyzować kranik i aplikator z poprzednich epok."
 	]
 	quest.7A8061AB7F55C37E.title: "Przyprawione orzechy"
+	quest.7A86A3660B36C170.quest_desc: [
+		"Miedź, skóra i szyba. Hełm daje po zanurzeniu &6pół minuty oddychania pod wodą&r i wyraźniejszy widok, a w butach wchodzisz na wyższe stopnie dna bez podskakiwania."
+		""
+		"Pełny skafander łagodzi też jad solanki, którą spotkasz na dnie rowów."
+	]
+	quest.7A86A3660B36C170.title: "Skafander"
+	quest.7A8CF472F0C13C06.quest_desc: [
+		"&6Stop pryzmarynu&r to pryzmaryn i bryłki miedzi. Z jego prętów i &6przewodni&r zbudujesz klatkę, która zastępuje całą ramę z pryzmarynu. Obudzisz ją, wpompowując od dołu płyn."
+		""
+		"Z wodą daje wszystkim wokół przewodnią potęgę, a inne płyny dają inne efekty. Strumień powietrza przepuszczony przez klatkę przetwarza też przedmioty: listę pokaże JEI."
+	]
+	quest.7A8CF472F0C13C06.quest_subtitle: "Create Aquatic Ambitions"
+	quest.7A8CF472F0C13C06.title: "Klatka przewodni"
 	quest.7B0AD756DAE5F009.quest_desc: [
 		"Create Train Parts pozwala zelektryfikować linię. &6Generator sieci trakcyjnej&r zasila przewody rozwieszone nad torem, a &6pantograf&r na dachu wagonu zbiera z nich prąd."
 		""
@@ -6421,12 +7712,30 @@
 		"Poza wodą Lewiatan jest nietykalny, więc walczysz pod wodą. Weź mikstury oddychania pod wodą i buty z &6Głębinowym wędrowcem&r. Upuszcza &6pływowe szpony&r i &6otchłanne jajo&r."
 	]
 	quest.7B386E4220F73CE8.title: "Lewiatan"
+	quest.7B388553A1D73FDA.quest_desc: [
+		"Siarka zalega w &6jaskiniach siarkowych&r i wypada z kominów hydrotermalnych, które stoją tam i w rowach. Z komina trafi się też surowa miedź, żelazo, a nawet złoto."
+		""
+		"W tej paczce liczy się jak każdy inny pył siarki. Pasuje do kwasu siarkowego Mekanism, nawozu Immersive Engineering, gumy Modern Industrialization i prochu."
+	]
+	quest.7B388553A1D73FDA.title: "Siarka z dna"
 	quest.7B4A318B168C9C1B.quest_desc: [
 		"Restonia to najczęściej używany kryształ moda: idzie do cewek, baterii, przekaźników laserowych i empowerera."
 		""
 		"Postaw przed rekonstruktorem blok redstone, a dostaniesz od razu cały blok kryształów. Lejek pod spodem zbierze przemienione przedmioty."
 	]
 	quest.7B4A318B168C9C1B.title: "Kryształ restonii"
+	quest.7B5FD92DB6C8F0EA.quest_desc: [
+		"&cKrampus&r przychodzi tylko do naprawdę niegrzecznych. Zamraża, przywołuje śnieżycę i przebija się przez bloki, więc walcz na otwartym terenie."
+		""
+		"Zostawia worek z rzadkimi łupami, odłamki zmarzliny i róg. W tej paczce róg zamienisz na dwa &5rogi dzikuna&r do Ars Nouveau, a odłamek zmarzliny działa w Iron's Spells jak zamarznięta kość."
+	]
+	quest.7B5FD92DB6C8F0EA.title: "Krampus"
+	quest.7B8F661B3B8129EE.quest_desc: [
+		"Belki to szkielet sfery. Trzy &6bloki stali&r, żelazne kraty i cztery bryłki żelaza dają dwie sztuki."
+		""
+		"Jedna belka utrzyma &6sześć żagli&r. Gdy na szkielecie nie ma miejsca, wyrzutnia nie wystrzeli ani jednego, więc belki zawsze wysyłaj pierwsze."
+	]
+	quest.7B8F661B3B8129EE.title: "Belki"
 	quest.7BC15DAA7B31F9A0.quest_desc: [
 		"Ramię przenosi przedmioty między wskazanymi miejscami: skrzynią, podstawką, taśmą i maszyną. Kliknij nim cele, zanim je postawisz."
 	]
@@ -6550,6 +7859,26 @@
 		"Szukaj &6rudy ostrumu&r: to metal kolejnej rakiety. Na Marsie są też diamenty, żelazo i lód."
 	]
 	quest.7E1F30F4C9572AA2.title: "Mars"
+	quest.7E3BB4AE591A655C.quest_desc: [
+		"Zwierzaki to przedmioty z charakterem. Działają tylko wtedy, gdy leżą na &6pasku szybkiego wyboru&r i są najedzone. Opis każdego podaje umiejętności, klawisze i ulubione jedzenie."
+		""
+		"Same zjadają to, co masz przy sobie. Im silniejszy zwierzak, tym wyższy mechanizm w recepturze: zwykłe wymagają &6precyzyjnego&r, mocniejsze przemysłowego albo &5arkanowego&r, a legendarne logicznego i gwiazdy Netheru."
+	]
+	quest.7E3BB4AE591A655C.quest_subtitle: "Inventory Pets, od Epoki II"
+	quest.7E3BB4AE591A655C.title: "Zwierzak w kieszeni"
+	quest.7E49ECBFD0FB93CE.quest_desc: [
+		"Znowu sześć ścian i oba moduły, ale w środku jest już &6mechanizm logiczny&r z Epoki V."
+		""
+		"To dobry rozmiar na serwerownię: kontroler ME, napędy, procesor rzemieślniczy i asemblery, wszystko w jednym bloku."
+	]
+	quest.7E49ECBFD0FB93CE.quest_subtitle: "Pokój 9x9x9"
+	quest.7E49ECBFD0FB93CE.title: "Duża maszyna"
+	quest.7E6578F0FF9B5BE8.quest_desc: [
+		"Pokażesz na niej najlepszą rybę albo swój podpisany przewodnik."
+		""
+		"Postaw obok piorunochron. Gdy w pobliże &euderzy piorun&r, wystawiona ryba ożyje."
+	]
+	quest.7E6578F0FF9B5BE8.title: "Gablota"
 	quest.7EA70ACFC5167C07.quest_desc: [
 		"&6Lejek&r wkłada przedmioty do skrzyń i maszyn albo z nich wyjmuje. &6Tunel&r na taśmie rozdziela towar na boki."
 		""
@@ -6557,11 +7886,17 @@
 	]
 	quest.7EA70ACFC5167C07.title: "Lejki i tunele"
 	quest.7EAA50E5733CA59F.quest_desc: [
-		"&6Karta nieskończonego zasięgu&r włożona do nadajnika bezprzewodowego sprawia, że terminale działają w całym wymiarze. Wymaga gwiazdy Netheru, netherytu i ulepszeń zasięgu."
+		"&6Karta nieskończonego zasięgu&r włożona do nadajnika bezprzewodowego sprawia, że terminale działają w całym wymiarze. Wymaga gwiazdy Netheru, netherytu, ulepszeń zasięgu i mechanizmu logicznego."
 		""
-		"&6Karta wymiarów&r idzie dalej: sieć odpowiada nawet z Netheru, Kresu i innych planet."
+		"&6Karta wymiarów&r idzie dalej: sieć odpowiada nawet z Netheru, Kresu i innych planet. Do niej potrzebny jest już mechanizm arkanowy."
 	]
 	quest.7EAA50E5733CA59F.title: "RS Infinity Booster"
+	quest.7EBF887C0158B61A.quest_desc: [
+		"Żagiel to &6panel słoneczny&r Mekanism, cztery szyby, dwie sztabki miedzi i dwa lazuryty."
+		""
+		"Sfera potrzebuje ich setek, a potem tysięcy. Zapisz recepturę na wzorze i zleć ją sieci ME albo RS."
+	]
+	quest.7EBF887C0158B61A.title: "Żagle słoneczne"
 	quest.7F5FCF7124FAEC13.quest_desc: [
 		"Stal z infuzera powstaje w dwóch krokach. &6Sztabka żelaza&r i 10 jednostek węgla dają &6wzbogacone żelazo&r, a wzbogacone żelazo z kolejną porcją węgla daje &6pył stali&r. Przetop go w piecu."
 		""
@@ -6578,6 +7913,13 @@
 	]
 	quest.7F7FE4BACD9D7FDE.quest_subtitle: "Flux Networks"
 	quest.7F7FE4BACD9D7FDE.title: "Rdzeń strumienia"
+	quest.7FE24FA437DDB545.quest_desc: [
+		"&6Sfera Dysona&r to rój żagli krążących wokół Słońca. Wystrzeliwujesz je z bazy jeden po drugim, a każdy już na zawsze dokłada &620 FE na tick&r. Bez paliwa, wody i dymu."
+		""
+		"Na początku to drobne, ale sfera nigdy nie maleje. Im wcześniej zaczniesz, tym więcej prądu będzie czekać w Epoce VII, gdy zażąda go Gwiazda Meow."
+	]
+	quest.7FE24FA437DDB545.quest_subtitle: "Prąd, który nigdy się nie kończy"
+	quest.7FE24FA437DDB545.title: "Kradniemy Słońce"
 	quest.7FE3DD407E744B02.quest_desc: [
 		"Kuźnia tworzy zwoje z zaklęciami, których nie znalazłeś. Zrobisz ją z trzech bloków polerowanego łupka, &6mechanizmu precyzyjnego&r i czterech płaczących obsydianów."
 		""
@@ -6587,17 +7929,35 @@
 	]
 	quest.7FE3DD407E744B02.quest_subtitle: "Wymaga mechanizmu precyzyjnego"
 	quest.7FE3DD407E744B02.title: "Kuźnia Zwojów"
+	quest.7FE5675910495FFF.quest_desc: [
+		"Cztery TNT i cztery bloki przemysłowego żelaza. W tej paczce zamiast TNT możesz dać cztery &6bomby głębinowe&r z Hybrid Aquatic."
+		""
+		"Mina zamocowana na konstrukcji z fizyką wybucha, gdy ktoś albo jakaś łódź podpłynie za blisko. Sonar pokazuje ją na mapie. &cNie zostawiaj min na wspólnych wodach.&r"
+	]
+	quest.7FE5675910495FFF.title: "Mina morska"
+	quest.7FFF9E4C56185507.quest_desc: [
+		"Do &6pneumatycznych butów&r włóż ulepszenie odrzutowe. Przytrzymaj skok, a polecisz tam, gdzie patrzysz, dopóki starczy sprężonego powietrza."
+		""
+		"Pierwszy poziom wymaga mechanizmu przemysłowego, trzeci &6logicznego&r, a piąty &6fuzyjnego&r. Wyższe poziomy dają zawis i lot prawie jak w trybie kreatywnym."
+	]
+	quest.7FFF9E4C56185507.quest_subtitle: "PneumaticCraft, trzy progi"
+	quest.7FFF9E4C56185507.title: "Odrzutowe buty"
 	task.15616852620F6EBB.title: "Miedziany drut (dowolny mod)"
 	task.159F24B5C976AA0F.title: "Sztabka uranu (dowolny mod)"
 	task.207A8C6CA1F7E5A7.title: "Steel Plate (dowolny mod)"
 	task.20940912D84820E6.title: "Steel Rod (dowolny mod)"
+	task.216BDBFDCCC0834B.title: "Dowolna legendarna ryba"
 	task.216E6E1F5B72B17D.title: "Block of Steel (dowolny mod)"
+	task.2213FEAFD275BC21.title: "Dowolna ryba ze Starcatchera"
 	task.284E1FFAE276A1EB.title: "Blutonium Ingot (dowolny mod)"
 	task.2AF3EADB4549B972.title: "Arkusz żelaza (dowolny mod)"
 	task.2C135880BF613929.title: "Sztabka stali (dowolny mod)"
 	task.4272CD75B98BEB3B.title: "Steel Ingot (dowolny mod)"
+	task.5B7FF980E65CCCF3.title: "Dowolna skrzynka Starcatchera"
 	task.5C15BAF886F4CAF1.title: "Block of Steel (dowolny mod)"
 	task.5EB5D59A9F3F0C03.title: "Yellorium Ingot (dowolny mod)"
 	task.651904F3C58B89F5.title: "Sztabka Niklu (dowolny mod)"
+	task.6611ACDC247EA589.title: "Arkusz Plastiku (dowolny mod)"
 	task.7B2FA0BD250EE7EB.title: "Bronze Ingot (dowolny mod)"
+	task.7B3BB281FE55AD5C.title: "Dowolny kapelusz rybaka"
 }

@@ -1,7 +1,7 @@
 {
 	id: "7A08F80899072908"
 	group: "79124BE20F43D124"
-	order_index: 30
+	order_index: 35
 	filename: "defense"
 	icon: { id: "mffs:projector" }
 	default_hide_dependency_lines: false
@@ -64,7 +64,7 @@
 			x: 8.00d
 			y: -2.20d
 			optional: true
-			dependencies: ["13F763030E25442C"]
+			dependencies: ["13F763030E25442C", "4E59EBEBF833162D"]
 			tasks: [{ id: "63F075EB54C06368", type: "item", item: { count: 1, id: "openmodularturrets:turret_base_tier_four" }, count: 1L }, { id: "45C63BFD52DC3F42", type: "item", item: { count: 1, id: "openmodularturrets:rocket_turret" }, count: 1L }]
 			icon: { id: "openmodularturrets:rocket_turret" }
 			rewards: [{ id: "26C0D728E72B0E02", type: "xp", xp: 75 }]
@@ -81,7 +81,7 @@
 			id: "5D816F3FA8399422"
 			x: 4.00d
 			y: 0.00d
-			dependencies: ["1C404DBC9F3ACC4D"]
+			dependencies: ["1C404DBC9F3ACC4D", "4E59EBEBF833162D"]
 			tasks: [{ id: "11DD2D0A4C3C173D", type: "item", item: { count: 1, id: "mffs:coercion_deriver" }, count: 1L }, { id: "208B19AB7142B8D2", type: "item", item: { count: 1, id: "mffs:fortron_capacitor" }, count: 1L }]
 			icon: { id: "mffs:coercion_deriver" }
 			rewards: [{ id: "76BA491E941F2067", type: "xp", xp: 50 }]

@@ -1,7 +1,7 @@
 {
 	id: "79A88889FB07A168"
 	group: "38885BDA2FBCB3BE"
-	order_index: 17
+	order_index: 19
 	filename: "oritech"
 	icon: { id: "oritech:assembler_block" }
 	default_hide_dependency_lines: false

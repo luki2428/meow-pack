@@ -1,7 +1,7 @@
 {
 	id: "29543B91B61DE78F"
 	group: "2CD8268861E0B958"
-	order_index: 42
+	order_index: 48
 	filename: "irons_spells"
 	icon: { id: "irons_spellbooks:gold_spell_book" }
 	default_hide_dependency_lines: false

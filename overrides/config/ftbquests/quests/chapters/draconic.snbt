@@ -1,7 +1,7 @@
 {
 	id: "5691A5588D2BE8CB"
 	group: "5EB5D9AB5BA7941E"
-	order_index: 32
+	order_index: 38
 	filename: "draconic"
 	icon: { id: "draconicevolution:awakened_core" }
 	default_hide_dependency_lines: false

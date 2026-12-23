@@ -1,0 +1,193 @@
+{
+	id: "4A4E6F9D40FA8631"
+	group: "2F7F4D0A9F965278"
+	order_index: 7
+	filename: "create_addons"
+	icon: { id: "create_connected:kinetic_battery" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "635B341A0EE6528C", image: "meowsmp:textures/quests/banner_age2.png", x: 5.00d, y: -5.60d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "5F52FF777D6AAECF", image: "create_connected:item/control_chip", x: 9.80d, y: -3.20d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+		{ id: "2DDB3ECD43938180", image: "simulatedcoasters:item/coaster_track", x: 5.00d, y: 1.30d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "223CCEB59EC81C8F"
+			x: 0.00d
+			y: -3.20d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["23BFF64D88E5A953"]
+			tasks: [{ id: "3715370719AD61A3", type: "item", item: { count: 1, id: "create_connected:parallel_gearbox" }, count: 1L }, { id: "21BDCAE35BC3565A", type: "item", item: { count: 1, id: "create_connected:six_way_gearbox" }, count: 1L }]
+			icon: { id: "create_connected:six_way_gearbox" }
+			rewards: [{ id: "79BA57AA5A2805AB", type: "item", item: { count: 1, id: "create:large_cogwheel" }, count: 4 }, { id: "5684B1DEADD4FB48", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6803C9E46C955E0B"
+			x: 2.40d
+			y: -4.00d
+			dependencies: ["223CCEB59EC81C8F", "27DFAA1C45847DAB"]
+			tasks: [{ id: "137709ABA197185C", type: "item", item: { count: 1, id: "create_connected:kinetic_battery" }, count: 2L }]
+			rewards: [{ id: "3A522790644C734B", type: "xp", xp: 50 }]
+		}
+		{
+			id: "600B8437C43A6148"
+			x: 2.40d
+			y: -2.40d
+			dependencies: ["223CCEB59EC81C8F"]
+			tasks: [{ id: "229C1A9A0472143B", type: "item", item: { count: 1, id: "create_connected:overstress_clutch" }, count: 1L }]
+			rewards: [{ id: "51EB23E66CEACE85", type: "item", item: { count: 1, id: "create:shaft" }, count: 8 }, { id: "10340C4C9F988657", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6ED705EEC1E87DE1"
+			x: 4.80d
+			y: -2.40d
+			dependencies: ["600B8437C43A6148", "42DB78FC9B5DD941"]
+			tasks: [{ id: "76BBF30A601F229E", type: "item", item: { count: 1, id: "create_connected:fan_blasting_catalyst" }, count: 1L }, { id: "7EDA9903824B2195", type: "item", item: { count: 1, id: "create_connected:fan_splashing_catalyst" }, count: 1L }]
+			icon: { id: "create_connected:fan_blasting_catalyst" }
+			rewards: [{ id: "6337C8DB3AC7F740", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 4 }, { id: "234DA60504779FBB", type: "xp", xp: 50 }]
+		}
+		{
+			id: "67ED22483A8BC0CB"
+			x: 4.80d
+			y: -4.00d
+			optional: true
+			dependencies: ["600B8437C43A6148", "4865CAC0FEFE38FD"]
+			tasks: [{ id: "64649D7772688A5D", type: "item", item: { count: 1, id: "create_connected:item_silo" }, count: 4L }, { id: "7CDE3FA057FF7749", type: "item", item: { count: 1, id: "create_connected:fluid_vessel" }, count: 4L }, { id: "5C30F96BBCCFE6D3", type: "item", item: { count: 1, id: "create_dragons_plus:fluid_hatch" }, count: 1L }]
+			icon: { id: "create_connected:item_silo" }
+			rewards: [{ id: "1B06440A4CA28FBD", type: "item", item: { count: 1, id: "minecraft:barrel" }, count: 4 }, { id: "1124B8B6AB331627", type: "xp", xp: 25 }]
+		}
+		{
+			id: "3FBE4580986509A1"
+			x: 7.20d
+			y: -2.40d
+			optional: true
+			dependencies: ["6ED705EEC1E87DE1", "327CD505D5F851CB"]
+			tasks: [{ id: "2043988F0208FAB1", type: "item", item: { count: 1, id: "create_connected:control_chip" }, count: 2L }, { id: "2B743944FC0880DA", type: "item", item: { count: 1, id: "create_connected:sequenced_pulse_generator" }, count: 1L }]
+			icon: { id: "create_connected:sequenced_pulse_generator" }
+			rewards: [{ id: "22F54CC0CF8780C5", type: "item", item: { count: 1, id: "create:golden_sheet" }, count: 4 }, { id: "2A54BC63538FDF76", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5C3B4C39C25DF474"
+			x: 7.20d
+			y: -4.00d
+			optional: true
+			dependencies: ["6ED705EEC1E87DE1"]
+			tasks: [{ id: "11E644A6E7C85FA3", type: "item", item: { count: 1, id: "create_connected:inventory_access_port" }, count: 2L }, { id: "35BABB501FA37605", type: "item", item: { count: 1, id: "create_connected:inventory_bridge" }, count: 1L }]
+			icon: { id: "create_connected:inventory_bridge" }
+			rewards: [{ id: "1F2C2277502D5109", type: "xp", xp: 25 }]
+		}
+		{
+			id: "7A8CF472F0C13C06"
+			x: 2.40d
+			y: -0.80d
+			optional: true
+			dependencies: ["223CCEB59EC81C8F", "12F873EDBC1F6303"]
+			tasks: [{ id: "31125413F7A732B1", type: "item", item: { count: 1, id: "create_aquatic_ambitions:prismarine_alloy" }, count: 8L }, { id: "557540CD3AEB7478", type: "item", item: { count: 1, id: "create_aquatic_ambitions:mechanical_conduit" }, count: 1L }]
+			icon: { id: "create_aquatic_ambitions:mechanical_conduit" }
+			rewards: [{ id: "3739B3936496DF33", type: "item", item: { count: 1, id: "minecraft:prismarine_shard" }, count: 16 }, { id: "4E624A83E8AC21AF", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2CDEA0005E05B39E"
+			x: 0.00d
+			y: 1.60d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["1AA0EBDB243A6344"]
+			tasks: [{ id: "33327398BD1D6777", type: "item", item: { count: 1, id: "offroad:wheel_mount" }, count: 4L }, { id: "1E16EB27BA5B26A4", type: "item", item: { count: 1, id: "offroad:tire" }, count: 4L }]
+			icon: { id: "offroad:wheel_mount" }
+			rewards: [{ id: "6377E5A4637BFC74", type: "item", item: { count: 1, id: "minecraft:dried_kelp" }, count: 16 }, { id: "17D993457CCC81C5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5E25407BBBA5749F"
+			x: 2.40d
+			y: 0.50d
+			dependencies: ["2CDEA0005E05B39E", "45BB5D3EBF82A9E4"]
+			tasks: [{ id: "6D502D8D079E0DF3", type: "item", item: { count: 1, id: "offroad:borehead_bearing" }, count: 1L }, { id: "22F04132E2F63BCF", type: "item", item: { count: 1, id: "offroad:rockcutting_wheel" }, count: 2L }]
+			icon: { id: "offroad:borehead_bearing" }
+			rewards: [{ id: "5E7FE886F375E399", type: "item", item: { count: 1, id: "create:industrial_iron_block" }, count: 8 }, { id: "3ADEE41386D6BFBB", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3D59357CCEB398BB"
+			x: 2.40d
+			y: 2.70d
+			dependencies: ["2CDEA0005E05B39E", "27DFAA1C45847DAB"]
+			tasks: [{ id: "7BBD7C634CAA193D", type: "item", item: { count: 1, id: "aeroworks:control_desk" }, count: 1L }, { id: "5240BED9C4676B84", type: "item", item: { count: 1, id: "aeroworks:joystick_module" }, count: 1L }]
+			icon: { id: "aeroworks:control_desk" }
+			rewards: [{ id: "687DA97733A86DFA", type: "item", item: { count: 1, id: "create:redstone_link" }, count: 2 }, { id: "33CA6FA272938AFA", type: "xp", xp: 50 }]
+		}
+		{
+			id: "13CCB3A08754230F"
+			x: 4.80d
+			y: 2.70d
+			optional: true
+			dependencies: ["3D59357CCEB398BB"]
+			tasks: [{ id: "76C22970DBEF3A3A", type: "item", item: { count: 1, id: "aeroworks:gyroscope" }, count: 1L }, { id: "3CE9E9C6058D27BF", type: "item", item: { count: 1, id: "aeroworks:mechanical_servo" }, count: 1L }]
+			icon: { id: "aeroworks:gyroscope" }
+			rewards: [{ id: "4C11E4786C2366A5", type: "xp", xp: 50 }]
+		}
+		{
+			id: "32C6DD6F5229B315"
+			x: 2.40d
+			y: 1.60d
+			optional: true
+			dependencies: ["2CDEA0005E05B39E", "327CD505D5F851CB"]
+			tasks: [{ id: "7DF971A3B0980049", type: "item", item: { count: 1, id: "simulatedcoasters:coaster_track" }, count: 16L }, { id: "790AD6ABE7FEAC6B", type: "item", item: { count: 1, id: "simulatedcoasters:coaster_anchorpoint" }, count: 4L }, { id: "323A0E6B53CEDBF5", type: "item", item: { count: 1, id: "simulatedcoasters:coaster_cart" }, count: 1L }]
+			icon: { id: "simulatedcoasters:coaster_cart" }
+			rewards: [{ id: "6C098AA5DCC20791", type: "item", item: { count: 1, id: "create:metal_girder" }, count: 8 }, { id: "4BBA7B098551D372", type: "xp", xp: 50 }]
+		}
+		{
+			id: "4116FCA7A026F847"
+			x: 0.00d
+			y: 4.30d
+			optional: true
+			dependencies: ["23BFF64D88E5A953", "42DB78FC9B5DD941"]
+			tasks: [{ id: "63A5207113652709", type: "item", item: { count: 1, id: "pipeorgans:windchest_master" }, count: 1L }, { id: "42B393CF3A93F7C8", type: "item", item: { count: 1, id: "pipeorgans:windchest" }, count: 6L }, { id: "7BC3A1FA78B254DD", type: "item", item: { count: 1, id: "pipeorgans:diapason" }, count: 6L }]
+			icon: { id: "pipeorgans:diapason" }
+			rewards: [{ id: "2C577FB5159EDDA4", type: "item", item: { count: 1, id: "minecraft:note_block" }, count: 4 }, { id: "5C22199F949000DE", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3145719060D8169E"
+			x: 2.40d
+			y: 4.30d
+			optional: true
+			dependencies: ["28628861E73E90E6"]
+			tasks: [{ id: "29EF781C74D71249", type: "item", item: { count: 1, id: "interiors:kelp_chair" }, count: 2L }, { id: "31AB1008AFCBB3DB", type: "item", item: { count: 1, id: "interiors:wall_mounted_table" }, count: 1L }]
+			icon: { id: "interiors:kelp_chair" }
+			rewards: [{ id: "4A36469F015B7916", type: "item", item: { count: 1, id: "minecraft:dried_kelp" }, count: 8 }, { id: "620D6B67D41F741B", type: "xp", xp: 10 }]
+		}
+		{
+			id: "4812FECE7A29CCE0"
+			x: 4.80d
+			y: 4.30d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["6ADB5A6A9A8D8221"]
+			tasks: [{ id: "27A2795747AECE84", type: "item", item: { count: 1, id: "electroenergetics:accumulator" }, count: 1L }, { id: "78711FDB78B1243F", type: "item", item: { count: 1, id: "electroenergetics:bulb" }, count: 2L }, { id: "5F940E84D6272E3B", type: "item", item: { count: 1, id: "electroenergetics:connector" }, count: 8L }, { id: "7A924FC31280EBC1", type: "item", item: { count: 1, id: "electroenergetics:copper_wire_spool" }, count: 2L }]
+			icon: { id: "electroenergetics:bulb" }
+			rewards: [{ id: "48687A2213DDB1A7", type: "item", item: { count: 1, id: "createaddition:copper_wire" }, count: 8 }, { id: "242A972101EF958A", type: "xp", xp: 50 }]
+		}
+		{
+			id: "31D17671CE4734CF"
+			x: 7.20d
+			y: 4.30d
+			optional: true
+			dependencies: ["4812FECE7A29CCE0", "4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "3B668EE08C23530F", type: "item", item: { count: 1, id: "electroenergetics:alternator_rotor" }, count: 1L }, { id: "12AB02AA4A501D90", type: "item", item: { count: 1, id: "electroenergetics:stator" }, count: 4L }, { id: "4737EA1683EA3196", type: "item", item: { count: 1, id: "electroenergetics:alternator_brushes" }, count: 1L }, { id: "7E66A59ADB2D3BC8", type: "item", item: { count: 1, id: "electroenergetics:converter" }, count: 1L }]
+			icon: { id: "electroenergetics:alternator_rotor" }
+			rewards: [{ id: "7657576C835ABD72", type: "xp", xp: 75 }]
+		}
+		{
+			id: "38560DBE3BE54EDF"
+			x: 9.60d
+			y: 4.30d
+			optional: true
+			dependencies: ["31D17671CE4734CF", "28628861E73E90E6"]
+			tasks: [{ id: "7ABFDFA9811140BE", type: "item", item: { count: 1, id: "electroenergetics:pantograph" }, count: 1L }, { id: "3C02EFA1AFF11E1A", type: "item", item: { count: 1, id: "electroenergetics:catenary_holder" }, count: 8L }, { id: "39BCF3A1ECD55427", type: "item", item: { count: 1, id: "electroenergetics:red_electric_motor" }, count: 1L }]
+			icon: { id: "electroenergetics:pantograph" }
+			rewards: [{ id: "4D880449B4450742", type: "xp", xp: 75 }]
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+  "entity": "hybrid_aquatic:great_white_shark",
+  "variants": [],
+  "name_color": "#8FA7B8",
+  "display": {
+    "scale": 0.5
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meowsmp.great_white_shark",
+  "fabricator_drops": [
+    {
+      "id": "hybrid_aquatic:raw_fish_steak",
+      "count": 32
+    },
+    {
+      "id": "hybrid_aquatic:shark_tooth",
+      "count": 8
+    }
+  ]
+}

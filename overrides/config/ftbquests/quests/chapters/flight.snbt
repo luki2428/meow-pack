@@ -1,0 +1,126 @@
+{
+	id: "2628543C7F9EACAA"
+	group: "6F8DDA68FC978434"
+	order_index: 53
+	filename: "flight"
+	icon: { id: "minecraft:elytra" }
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	quest_links: [ ]
+	images: [
+		{ id: "41D46468B7DCDC4D", image: "meowsmp:textures/quests/banner_adventure.png", x: 6.00d, y: -4.40d, width: 9.00d, height: 1.60d, rotation: 0.0d }
+		{ id: "6372D2C10637594A", image: "minecraft:item/elytra", x: 4.00d, y: 2.20d, width: 1.40d, height: 1.40d, rotation: 0.0d }
+		{ id: "17562CCD44C91F88", image: "kubejs:item/fusion_mechanism", x: 13.00d, y: 0.00d, width: 1.20d, height: 1.20d, rotation: 0.0d }
+	]
+	quests: [
+		{
+			id: "11CA991DAF3E0CD5"
+			x: 0.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.50d
+			dependencies: ["2B7008D5D604CE8F"]
+			tasks: [{ id: "2234979DFE7B1855", type: "checkmark" }]
+			icon: { id: "minecraft:feather" }
+			rewards: [{ id: "7A4E86DA21EEB64C", type: "item", item: { count: 1, id: "minecraft:feather" }, count: 8 }, { id: "5FCE7600F383ED47", type: "xp", xp: 10 }]
+		}
+		{
+			id: "3B75452FD308837B"
+			x: 2.00d
+			y: 0.00d
+			dependencies: ["11CA991DAF3E0CD5", "481CC55EF745E1AC"]
+			tasks: [{ id: "5A41EF7D1B22C8F8", type: "item", item: { count: 1, id: "immersiveengineering:glider" }, count: 1L }]
+			rewards: [{ id: "1AEA6A48201B8634", type: "item", item: { count: 1, id: "minecraft:leather" }, count: 4 }, { id: "2F2A02F6704BCA7D", type: "xp", xp: 25 }]
+		}
+		{
+			id: "6990E79BC37B873A"
+			x: 4.00d
+			y: 0.00d
+			shape: "hexagon"
+			size: 1.30d
+			dependencies: ["3B75452FD308837B", "4D19A9ECF1A7B1F4"]
+			tasks: [{ id: "40D6E6BFDD8D790E", type: "item", item: { count: 1, id: "ironjetpacks:strap" }, count: 2L }]
+			rewards: [{ id: "7C96228E38DC2475", type: "item", item: { count: 1, id: "minecraft:redstone_block" }, count: 2 }, { id: "3DF06AC43AD29E80", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2ED13494FA93ED52"
+			x: 6.00d
+			y: -1.40d
+			dependencies: ["6990E79BC37B873A", "23D99A1B7599ED32"]
+			tasks: [{ id: "45F93AF300855B25", type: "item", item: { count: 1, id: "oritech:jetpack" }, count: 1L }]
+			rewards: [{ id: "20D21038131D6792", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 16 }, { id: "16BAA05CC5EA7966", type: "xp", xp: 75 }]
+		}
+		{
+			id: "7FFF9E4C56185507"
+			x: 6.00d
+			y: 0.00d
+			optional: true
+			dependencies: ["6990E79BC37B873A", "23D99A1B7599ED32", "3F8DD9EEE696C57E", "39C4F568D9EF5224"]
+			tasks: [{ id: "280FA0C98D5B9ACD", type: "item", item: { count: 1, id: "pneumaticcraft:pneumatic_boots" }, count: 1L }, { id: "74DB2CBA1040A0FD", type: "item", item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_1" }, count: 1L }]
+			icon: { id: "pneumaticcraft:pneumatic_boots" }
+			rewards: [{ id: "3F8FA793298CD49D", type: "xp", xp: 75 }]
+		}
+		{
+			id: "3A0959C294D1C03C"
+			x: 8.40d
+			y: -1.40d
+			dependencies: ["2ED13494FA93ED52", "4E59EBEBF833162D", "2A6166FBD8096A95"]
+			tasks: [{ id: "2EA085723C5C6A9E", type: "item", item: { count: 1, id: "justdirethings:upgrade_flight" }, count: 1L }]
+			rewards: [{ id: "2AFF968C4D449131", type: "item", item: { count: 1, id: "minecraft:phantom_membrane" }, count: 2 }, { id: "43B3071FA705939C", type: "xp", xp: 100 }]
+		}
+		{
+			id: "2AB5433D2B1B3506"
+			x: 11.00d
+			y: -1.40d
+			optional: true
+			dependencies: ["3A0959C294D1C03C", "6C770C56FC06607C", "716A52954A477CFF"]
+			tasks: [{ id: "46D46FB00AB323B4", type: "item", item: { count: 1, id: "modern_industrialization:gravichestplate" }, count: 1L }]
+			rewards: [{ id: "283E8FD82005DE3D", type: "xp", xp: 150 }]
+		}
+		{
+			id: "4189B7677D8BF1EA"
+			x: 11.00d
+			y: 0.00d
+			optional: true
+			dependencies: ["3A0959C294D1C03C", "26E192A0C1146670"]
+			tasks: [{ id: "196CB91904DE4E53", type: "item", item: { count: 1, id: "advanced_ae:flight_card" }, count: 1L }]
+			rewards: [{ id: "30454B7443319568", type: "xp", xp: 150 }]
+		}
+		{
+			id: "4A7A68910B1B0B57"
+			x: 11.00d
+			y: 1.40d
+			optional: true
+			dependencies: ["3A0959C294D1C03C", "234F33736C2487CF"]
+			tasks: [{ id: "57E5B8FE655ECF76", type: "checkmark" }]
+			icon: { id: "mekanism:mekasuit_bodyarmor" }
+			rewards: [{ id: "2E6C091B706B71C1", type: "xp_levels", xp_levels: 3 }, { id: "29CF1425BE5750A8", type: "xp", xp: 100 }]
+		}
+		{
+			id: "1846FB9AE41FF88C"
+			x: 2.00d
+			y: 3.40d
+			dependencies: ["11CA991DAF3E0CD5", "1AE92DEA31890431", "13A4CCEA57C06583"]
+			tasks: [{ id: "7681320DC4F33799", type: "item", item: { count: 1, id: "ars_nouveau:ritual_flight" }, count: 1L }]
+			rewards: [{ id: "77B25B911F33DEBE", type: "item", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 4 }, { id: "478A1524908A04E0", type: "xp", xp: 50 }]
+		}
+		{
+			id: "3D3D9E503A5B6534"
+			x: 4.60d
+			y: 3.40d
+			dependencies: ["1846FB9AE41FF88C", "1671340A5ACA245D", "12887A1747CB8AB1"]
+			tasks: [{ id: "28B7EC526D91394A", type: "item", item: { count: 1, id: "reliquary:rending_gale" }, count: 1L }]
+			rewards: [{ id: "66F855BBAF2898B7", type: "item", item: { count: 1, id: "minecraft:feather" }, count: 16 }, { id: "1C60145857F4396F", type: "xp", xp: 75 }]
+		}
+		{
+			id: "1742E1E26A28B934"
+			x: 7.20d
+			y: 3.40d
+			optional: true
+			dependencies: ["3D3D9E503A5B6534", "671FC340BBE37F45", "6DFBD0E7FAE0683E", "2ACE9475D7105FED"]
+			tasks: [{ id: "75E1B432C4DC2B2E", type: "item", item: { count: 1, id: "mysticalagriculture:flight_augment" }, count: 1L }]
+			icon: { id: "mysticalagriculture:supremium_chestplate" }
+			rewards: [{ id: "4B53CD96FF82F687", type: "xp_levels", xp_levels: 3 }, { id: "69F28E9444BD90DC", type: "xp", xp: 100 }]
+		}
+	]
+}

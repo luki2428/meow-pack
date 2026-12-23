@@ -1,7 +1,7 @@
 {
 	id: "277FDEE637F9AD8B"
 	group: "2CD8268861E0B958"
-	order_index: 36
+	order_index: 42
 	filename: "occultism"
 	icon: { id: "occultism:golden_sacrificial_bowl" }
 	default_hide_dependency_lines: false

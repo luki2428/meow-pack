@@ -1,7 +1,7 @@
 {
 	id: "4A377D6E8AC0DF74"
 	group: "6F8DDA68FC978434"
-	order_index: 44
+	order_index: 50
 	filename: "bosses"
 	icon: { id: "cataclysm:ignitium_ingot" }
 	default_hide_dependency_lines: false

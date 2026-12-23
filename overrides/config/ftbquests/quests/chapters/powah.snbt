@@ -1,7 +1,7 @@
 {
 	id: "338B56AC650203DD"
 	group: "3EC4F57E1C5A360B"
-	order_index: 10
+	order_index: 12
 	filename: "powah"
 	icon: { id: "powah:energizing_orb" }
 	default_hide_dependency_lines: false
@@ -194,7 +194,7 @@
 			x: 14.00d
 			y: 2.60d
 			optional: true
-			dependencies: ["55BE015349A3C6B0"]
+			dependencies: ["55BE015349A3C6B0", "23D99A1B7599ED32"]
 			tasks: [{ id: "191B150AAB4678E1", type: "item", item: { count: 1, id: "powah:reactor_starter" }, count: 36L }]
 			rewards: [{ id: "4179D02177460758", type: "xp", xp: 100 }]
 		}

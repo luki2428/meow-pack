@@ -1,7 +1,7 @@
 {
 	id: "77F0897CD0DE18A1"
 	group: "3EC4F57E1C5A360B"
-	order_index: 12
+	order_index: 14
 	filename: "modular_routers"
 	icon: { id: "modularrouters:modular_router" }
 	default_hide_dependency_lines: false

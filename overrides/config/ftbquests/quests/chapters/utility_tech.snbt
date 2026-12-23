@@ -1,7 +1,7 @@
 {
 	id: "6ED36C4126A42F3F"
 	group: "38885BDA2FBCB3BE"
-	order_index: 20
+	order_index: 22
 	filename: "utility_tech"
 	icon: { id: "rftoolsbase:machine_frame" }
 	default_hide_dependency_lines: false
@@ -200,7 +200,7 @@
 			id: "2EB8C1350FF61EA9"
 			x: 4.00d
 			y: 4.80d
-			dependencies: ["40CB9BABDC90A958"]
+			dependencies: ["40CB9BABDC90A958", "4D19A9ECF1A7B1F4"]
 			tasks: [{ id: "10ED4D92C7BF91D4", type: "item", item: { count: 1, id: "justdirethings:gooblock_tier2" }, count: 1L }, { id: "27BB01BCD368B390", type: "item", item: { count: 1, id: "justdirethings:blazegold_ingot" }, count: 8L }]
 			icon: { id: "justdirethings:blazegold_ingot" }
 			rewards: [{ id: "578DA27CCBADA0CA", type: "item", item: { count: 1, id: "minecraft:gold_block" }, count: 1 }, { id: "2EDFB08CC07F721E", type: "xp", xp: 50 }]
@@ -209,7 +209,7 @@
 			id: "53C7742235E68231"
 			x: 6.00d
 			y: 4.80d
-			dependencies: ["2EB8C1350FF61EA9"]
+			dependencies: ["2EB8C1350FF61EA9", "23D99A1B7599ED32"]
 			tasks: [{ id: "2E4D60DDFCBBBD1A", type: "item", item: { count: 1, id: "justdirethings:gooblock_tier3" }, count: 1L }, { id: "6D7BB15AA386CCBE", type: "item", item: { count: 1, id: "justdirethings:celestigem" }, count: 8L }]
 			icon: { id: "justdirethings:celestigem" }
 			rewards: [{ id: "26E91CB19F5BD94E", type: "xp", xp: 75 }]
@@ -220,7 +220,7 @@
 			y: 4.80d
 			shape: "hexagon"
 			size: 1.30d
-			dependencies: ["53C7742235E68231"]
+			dependencies: ["53C7742235E68231", "4E59EBEBF833162D"]
 			tasks: [{ id: "72430DA12EBE7F26", type: "item", item: { count: 1, id: "justdirethings:gooblock_tier4" }, count: 1L }, { id: "70DB543D173BF8E5", type: "item", item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }, count: 4L }]
 			icon: { id: "justdirethings:eclipsealloy_ingot" }
 			rewards: [{ id: "7938326C2DCDDB77", type: "xp", xp: 100 }]

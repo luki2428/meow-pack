@@ -1,7 +1,7 @@
 {
 	id: "3E8017DC57952021"
 	group: "2CD8268861E0B958"
-	order_index: 38
+	order_index: 44
 	filename: "mystical_agriculture"
 	icon: { id: "mysticalagriculture:prudentium_essence" }
 	default_hide_dependency_lines: false

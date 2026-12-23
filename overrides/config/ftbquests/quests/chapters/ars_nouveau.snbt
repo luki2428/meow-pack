@@ -1,7 +1,7 @@
 {
 	id: "12BEDA82D0A0E2AD"
 	group: "2CD8268861E0B958"
-	order_index: 35
+	order_index: 41
 	filename: "ars_nouveau"
 	icon: { id: "ars_nouveau:source_gem" }
 	default_hide_dependency_lines: false

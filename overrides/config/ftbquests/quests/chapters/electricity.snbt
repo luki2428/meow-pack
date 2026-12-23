@@ -1,7 +1,7 @@
 {
 	id: "4D95FE2A1AD16444"
 	group: "3EC4F57E1C5A360B"
-	order_index: 7
+	order_index: 9
 	filename: "electricity"
 	icon: { id: "createaddition:alternator" }
 	default_hide_dependency_lines: false

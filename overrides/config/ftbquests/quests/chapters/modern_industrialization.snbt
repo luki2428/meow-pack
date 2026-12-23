@@ -1,7 +1,7 @@
 {
 	id: "4BDEF92DF13517F9"
 	group: "38885BDA2FBCB3BE"
-	order_index: 19
+	order_index: 21
 	filename: "modern_industrialization"
 	icon: { id: "modern_industrialization:basic_machine_hull" }
 	default_hide_dependency_lines: false

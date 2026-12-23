@@ -1,7 +1,7 @@
 {
 	id: "2C665B879D3291B7"
 	group: "1F87C288DC34E475"
-	order_index: 49
+	order_index: 58
 	filename: "building"
 	icon: { id: "mcwwindows:oak_window" }
 	default_hide_dependency_lines: false
@@ -148,7 +148,7 @@
 			id: "68A0A95869EAFD2B"
 			x: 4.00d
 			y: 3.20d
-			dependencies: ["4F569961BBD4D269"]
+			dependencies: ["4F569961BBD4D269", "27DFAA1C45847DAB"]
 			tasks: [{ id: "6BED1CC478582CA7", type: "item", item: { count: 1, id: "torchmaster:megatorch" }, count: 1L }]
 			rewards: [{ id: "21ECD180EB64D768", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 16 }, { id: "1590AAB8900B5898", type: "xp", xp: 50 }]
 		}

@@ -1,7 +1,7 @@
 {
 	id: "76FECF65E64E04C8"
 	group: "38885BDA2FBCB3BE"
-	order_index: 16
+	order_index: 18
 	filename: "industrial_foregoing"
 	icon: { id: "industrialforegoing:machine_frame_simple" }
 	default_hide_dependency_lines: false
@@ -136,7 +136,7 @@
 			y: 0.00d
 			shape: "hexagon"
 			size: 1.50d
-			dependencies: ["713465D6DF3A6D4F", "1DF448EFE837BEDA"]
+			dependencies: ["713465D6DF3A6D4F", "1DF448EFE837BEDA", "4E59EBEBF833162D"]
 			tasks: [{ id: "50C8840D04456BD5", type: "item", item: { count: 1, id: "industrialforegoing:ore_laser_base" }, count: 1L }]
 			rewards: [{ id: "19021E7CB778CAE8", type: "xp", xp: 100 }]
 		}
@@ -144,7 +144,7 @@
 			id: "3FFC0F9F57940C4B"
 			x: 12.00d
 			y: 3.20d
-			dependencies: ["713465D6DF3A6D4F"]
+			dependencies: ["713465D6DF3A6D4F", "6C770C56FC06607C"]
 			tasks: [{ id: "5AE122209B0CED48", type: "item", item: { count: 1, id: "industrialforegoing:infinity_drill" }, count: 1L }, { id: "6DD3E5D9F8CA6489", type: "item", item: { count: 1, id: "industrialforegoing:infinity_charger" }, count: 1L }]
 			icon: { id: "industrialforegoing:infinity_drill" }
 			rewards: [{ id: "5D0D69F2C2B790CE", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 4 }, { id: "2531D3D592D80DE9", type: "xp", xp: 100 }]
