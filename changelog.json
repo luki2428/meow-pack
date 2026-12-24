@@ -1,5 +1,11 @@
 [
   {
+    "id": "1.0.2",
+    "date": "2026-12-24",
+    "title": "Nowe mody w paczce",
+    "body": "- Nowe mody: FTB Essentials, FTB Ultimine\n- Zmiany w questach\n- Zmiany w skryptach KubeJS\n- Zmiany w konfiguracji modów (2 pliki)"
+  },
+  {
     "id": "1.0.1",
     "date": "2026-12-23",
     "title": "Optymalizacja zużycia RAM",

@@ -1762,6 +1762,8 @@
 		"Combine a book with an iron shovel, pickaxe, axe and sword. The book stores spells and casts them for &bmana&r."
 		""
 		"You build a spell from glyphs: a form (for example projectile or touch), an effect (for example break or ignite) and augments. The Novice book only knows first-circle glyphs."
+		""
+		"You put them together in the book window. The &6Open Book&r key opens it: set it in Controls, in the Ars Nouveau section. The keys for switching spells are there too."
 	]
 	quest.206771918FC13D1D.title: "Novice Spell Book"
 	quest.207AD1D7F7FB3C35.quest_desc: [
@@ -2288,7 +2290,7 @@
 	quest.26E192A0C1146670.quest_desc: [
 		"Quantum armor protects about as well as netherite, and its energy buffer absorbs part of the damage. Every piece is its netherite counterpart, Quantum Alloy Plates, Quantum Processors and a &6Fusion Mechanism&r."
 		""
-		"Put a piece into an &6ME Wireless Access Point&r to link it to the network. You add upgrade cards in its window (the N key): feeding from the network, a magnet, regeneration, charging your inventory and flight."
+		"Put a piece into an &6ME Wireless Access Point&r to link it to the network. You add upgrade cards in its window (set the key in Controls, in the Advanced AE section): feeding from the network, a magnet, regeneration, charging your inventory and flight."
 	]
 	quest.26E192A0C1146670.title: "Quantum Armor"
 	quest.273D77B6FBBFC266.quest_desc: [
@@ -4958,7 +4960,7 @@
 		""
 		"Make a Chromatic Aercloud in the Altar from a &6Sterling Aercloud&r. Sterling Aerclouds rarely appear very high up, above Y = 200, and sometimes lie in dungeon chests."
 		""
-		"The Stratus Upgrade smithing template turns up in Aether dungeon treasure. On a Smithing Table it turns gravitite gear into stratus gear: the full armor set gives a dash and a high jump. Once you have one template, you can copy it with diamonds or Enchanted Gravitite and Holystone."
+		"The Stratus Upgrade smithing template turns up in Aether dungeon treasure. On a Smithing Table it turns gravitite gear into stratus gear: the full armor set gives a dash (set the key in Controls, in the Aether section) and a high jump. Once you have one template, you can copy it with diamonds or Enchanted Gravitite and Holystone."
 	]
 	quest.4E5751C171BAC3B6.title: "Stratus Ingot"
 	quest.4E59EBEBF833162D.quest_desc: [
@@ -5314,6 +5316,14 @@
 	]
 	quest.538B2528B61F7830.quest_subtitle: "Your way into Iron's Spells"
 	quest.538B2528B61F7830.title: "Arcane Essence"
+	quest.538EEC8AFC08F0FB.quest_desc: [
+		"The mods in this pack have more than 200 key bindings, and most of them clashed. That is why almost all of them start &6unassigned&r: you pick the ones you use."
+		""
+		"Open &6Options > Controls > Key Binds&r, type the name of a mod in the search bar and click its function. &6Reset&r next to a key brings back the one the mod author chose."
+		""
+		"These work right away: &eB&r backpack, &eC&r zoom, &eV&r voice chat, &eJ&r and &eM&r maps. Hold &e`&r (above Tab) to mine a whole vein or tree at once (FTB Ultimine)."
+	]
+	quest.538EEC8AFC08F0FB.title: "Mod Keys"
 	quest.539AB8F877637378.quest_desc: [
 		"The Supercharged Coil powers the Supercritical Phase Shifter (SPS). In this pack a &6Fusion Mechanism&r sits in its middle instead of a laser, with three polonium pellets, two ultimate circuits and copper next to it."
 		""
@@ -5567,7 +5577,7 @@
 	]
 	quest.55D793D0223EA79E.title: "Cutting Board"
 	quest.560F39F646A194DE.quest_desc: [
-		"The Amethyst Hook (amethyst and a diamond) can take the heat, so you can cast your line straight into &6lava&r. In the Nether and deep underground there are fish you will never meet in water."
+		"The Amethyst Hook (an Iron Hook, amethyst and a diamond) can take the heat, so you can cast your line straight into &6lava&r. In the Nether and deep underground there are fish you will never meet in water."
 		""
 		"&6Cerberay&r, the legend of the Nether, lives there too."
 	]
@@ -6554,6 +6564,8 @@
 	quest.6990E79BC37B873A.quest_desc: [
 		"Every jetpack starts with a &6Leather Strap&r, and in this pack the strap costs an &6Inductive Mechanism&r. The rest is a cell, a capacitor and thrusters of the same material."
 		""
+		"A new jetpack has its engine off. Set the &6Toggle Engine&r and &6Toggle Hover Mode&r keys in Controls, in the Iron Jetpacks section."
+		""
 		"You start with wood, stone and copper, and end with diamond and emerald: a better material means a bigger battery and faster flight. Elite and Ultimate Coils want &6Advanced&r and Elite Control Circuits from Mekanism."
 	]
 	quest.6990E79BC37B873A.quest_subtitle: "Age III: the first powered jetpack"
@@ -7222,6 +7234,8 @@
 	quest.738F3BFAFE776FCB.title: "Particle Accelerator"
 	quest.73AFD572ED71E4BD.quest_desc: [
 		"A backpack on compressed air from a copper tank. It flies briefly, but lets you climb any cliff."
+		""
+		"Set the engine and hover keys in Controls, in the Create Jetpack section."
 	]
 	quest.73AFD572ED71E4BD.title: "Create Jetpack"
 	quest.73C468579410631F.quest_desc: [

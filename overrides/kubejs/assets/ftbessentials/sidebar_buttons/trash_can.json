@@ -1,0 +1,10 @@
+{
+  "icon": "ftblibrary:icons/bin",
+  "sort_index": 1000,
+  "click": [
+    "command:/trashcan"
+  ],
+  "required_mods": [
+    "meowsmp_przycisk_ukryty_bo_trashcan_jest_wylaczone"
+  ]
+}

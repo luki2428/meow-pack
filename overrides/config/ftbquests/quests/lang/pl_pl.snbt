@@ -1762,6 +1762,8 @@
 		"Połącz książkę z żelazną łopatą, kilofem, siekierą i mieczem. Księga przechowuje zaklęcia i rzuca je za &bmanę&r."
 		""
 		"Zaklęcie składasz z glifów: forma (na przykład pocisk albo dotyk), efekt (na przykład wykop albo podpal) i ulepszenia. Księga nowicjusza zna tylko glify pierwszego kręgu."
+		""
+		"Układasz je w oknie księgi. Otwiera je klawisz &6Otwórz Księgę&r: ustaw go w Sterowaniu, w sekcji Ars Nouveau. Tam też są klawisze do zmiany zaklęć."
 	]
 	quest.206771918FC13D1D.title: "Księga Zaklęć Nowicjusza"
 	quest.207AD1D7F7FB3C35.quest_desc: [
@@ -2288,7 +2290,7 @@
 	quest.26E192A0C1146670.quest_desc: [
 		"Zbroja kwantowa ma ochronę podobną do netherytu, a część obrażeń bierze na siebie jej bufor energii. Każda część to netherytowy odpowiednik, płyty stopu kwantowego, procesory kwantowe i &6mechanizm fuzyjny&r."
 		""
-		"Włóż część do &6punktu dostępu bezprzewodowego&r ME, żeby połączyć ją z siecią. Karty ulepszeń dodasz w jej oknie (klawisz N): karmienie z sieci, magnes, regenerację, ładowanie ekwipunku i lot."
+		"Włóż część do &6punktu dostępu bezprzewodowego&r ME, żeby połączyć ją z siecią. Karty ulepszeń dodasz w jej oknie (klawisz ustawisz w Sterowaniu, w sekcji Advanced AE): karmienie z sieci, magnes, regenerację, ładowanie ekwipunku i lot."
 	]
 	quest.26E192A0C1146670.title: "Zbroja kwantowa"
 	quest.273D77B6FBBFC266.quest_desc: [
@@ -4958,7 +4960,7 @@
 		""
 		"Tęczową aerochmurę zrobisz na ołtarzu ze &6srebrzystej aerochmury&r (Sterling Aercloud). Srebrzyste chmury rzadko trafiają się bardzo wysoko, powyżej Y = 200, a czasem leżą w skrzyniach lochów."
 		""
-		"Szablon ulepszenia stratusu trafia się w skarbcach lochów Aetheru. Na stole kowalskim zamienisz nim grawitytowy sprzęt w stratusowy: pełny pancerz daje zryw i wysoki skok. Mając jeden szablon, skopiujesz go z diamentów albo zaklętego grawitytu i świętokamienia."
+		"Szablon ulepszenia stratusu trafia się w skarbcach lochów Aetheru. Na stole kowalskim zamienisz nim grawitytowy sprzęt w stratusowy: pełny pancerz daje zryw (klawisz ustawisz w Sterowaniu, w sekcji Aether) i wysoki skok. Mając jeden szablon, skopiujesz go z diamentów albo zaklętego grawitytu i świętokamienia."
 	]
 	quest.4E5751C171BAC3B6.title: "Sztabka stratusu"
 	quest.4E59EBEBF833162D.quest_desc: [
@@ -5314,6 +5316,14 @@
 	]
 	quest.538B2528B61F7830.quest_subtitle: "Wejście do Iron's Spells"
 	quest.538B2528B61F7830.title: "Esencja Czarów"
+	quest.538EEC8AFC08F0FB.quest_desc: [
+		"Mody w tej paczce mają ponad 200 skrótów klawiszowych i większość się gryzła. Dlatego prawie wszystkie są na start &6nieprzypisane&r: sam wybierasz te, których używasz."
+		""
+		"Otwórz &6Opcje > Sterowanie > Przypisane klawisze&r, wpisz w wyszukiwarkę nazwę moda i kliknij jego funkcję. &6Zresetuj&r przy klawiszu przywraca ten, który wymyślił autor moda."
+		""
+		"Od razu działają: &eB&r plecak, &eC&r przybliżenie, &eV&r czat głosowy, &eJ&r i &eM&r mapy. Trzymając &e`&r (nad Tab), wykopiesz całą żyłę albo drzewo naraz (FTB Ultimine)."
+	]
+	quest.538EEC8AFC08F0FB.title: "Klawisze modów"
 	quest.539AB8F877637378.quest_desc: [
 		"Przeciążona cewka zasila zmiennik fazy nadkrytycznej (SPS, w grze ZFN). W tej paczce w jej środku zamiast lasera siedzi &6mechanizm fuzyjny&r, a obok trzy kulki polonu, dwa ostateczne obwody i miedź."
 		""
@@ -5567,7 +5577,7 @@
 	]
 	quest.55D793D0223EA79E.title: "Deska do krojenia"
 	quest.560F39F646A194DE.quest_desc: [
-		"Ametystowy haczyk (ametyst i diament) wytrzymuje gorąco, więc zarzucisz wędkę prosto w &6lawę&r. W Netherze i głęboko pod ziemią pływają ryby, których w wodzie nie spotkasz."
+		"Ametystowy haczyk (żelazny haczyk, ametysty i diament) wytrzymuje gorąco, więc zarzucisz wędkę prosto w &6lawę&r. W Netherze i głęboko pod ziemią pływają ryby, których w wodzie nie spotkasz."
 		""
 		"Mieszka tam też &6Cerberay&r, legenda Netheru."
 	]
@@ -6554,6 +6564,8 @@
 	quest.6990E79BC37B873A.quest_desc: [
 		"Każdy plecak zaczyna się od &6skórzanego pasa&r, a pas w tej paczce kosztuje &6mechanizm indukcyjny&r. Reszta to ogniwo, kondensator i silniki z tego samego materiału."
 		""
+		"Nowy plecak ma wyłączony silnik. Klawisze &6Toggle Engine&r (silnik) i &6Toggle Hover Mode&r (zawis) ustaw w Sterowaniu, w sekcji Iron Jetpacks."
+		""
 		"Zaczynasz od drewna, kamienia i miedzi, a kończysz na diamencie i szmaragdzie: lepszy materiał to większa bateria i szybszy lot. Cewki elitarne i ostateczne chcą &6zaawansowanych&r i elitarnych układów sterowania Mekanism."
 	]
 	quest.6990E79BC37B873A.quest_subtitle: "Epoka III: pierwszy plecak na prąd"
@@ -7222,6 +7234,8 @@
 	quest.738F3BFAFE776FCB.title: "Akcelerator Cząsteczek"
 	quest.73AFD572ED71E4BD.quest_desc: [
 		"Plecak na sprężone powietrze z miedzianego zbiornika. Lata krótko, ale pozwala wspiąć się na każdy klif."
+		""
+		"Klawisze silnika i zawisu ustawisz w Sterowaniu, w sekcji Create Jetpack."
 	]
 	quest.73AFD572ED71E4BD.title: "Plecak odrzutowy Create"
 	quest.73C468579410631F.quest_desc: [

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft": "1.21.1",
   "java": {
     "majorVersion": 21,
@@ -1494,6 +1494,12 @@
       "sha512": "65dcfc0c5596ec01a52cbdc4277878f2adae3ba0a1b5cc65d0516abca0aed7f9f47b7172adcc12406cf776c9707ecebc318b8c676a4e3bbe97dadf46766fe8e4",
       "url": "https://cdn.modrinth.com/data/GRvMb5oF/versions/EaulIFkA/jeioptimizer-1.21.1-1.2.3-19.76.jar",
       "size": 26844
+    },
+    {
+      "path": "mods/discord_chat_mod-neoforge-1.21.1-2.9.0.jar",
+      "sha512": "89d9aa211e9a4ae60f59c2a4de583137b57ac07ce31fca78d84fb49b7668149f838013fa3d48eb465a673f291cb98a24a57a82ec1672e292dbaf3ae4b01ee028",
+      "url": "https://cdn.modrinth.com/data/yIWYj2mo/versions/sRj37Hqv/discord_chat_mod-neoforge-1.21.1-2.9.0.jar",
+      "size": 17083489
     }
   ]
 }

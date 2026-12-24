@@ -2,3 +2,5 @@
 # Questy i skrypty KubeJS muszą być identyczne z serwerem, inaczej receptury i postęp się rozjadą.
 config/ftbquests/**
 kubejs/**
+# FancyMenu sam przepisuje ten plik, a bez trybu paczki pisanie "ł" lub "ć" (AltGr) otwiera u graczy edytor menu.
+config/fancymenu/options.txt
