@@ -9,5 +9,7 @@
   "item.kubejs.meow_star": "Gwiazda Meow",
   "item.create.precision_mechanism": "Mechanizm precyzyjny",
   "item.create.incomplete_precision_mechanism": "Niedokończony mechanizm precyzyjny",
-  "block.ars_nouveau.enchanting_apparatus": "Aparatura zaklinająca"
+  "block.ars_nouveau.enchanting_apparatus": "Aparatura zaklinająca",
+  "meowsmp.questy.klawisz": "Questy otworzysz klawiszem [%s].",
+  "meowsmp.questy.ekwipunek": "Questy otworzysz w ekwipunku: kliknij ikonę książki w lewym górnym rogu."
 }

@@ -1,5 +1,11 @@
 [
   {
+    "id": "1.0.3",
+    "date": "2026-12-25",
+    "title": "Nowe mody w paczce",
+    "body": "- Nowe mody: FTB XMod Compat\n- Zmiany w skryptach KubeJS"
+  },
+  {
     "id": "1.0.2",
     "date": "2026-12-24",
     "title": "Nowe mody w paczce",

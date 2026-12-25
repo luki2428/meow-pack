@@ -6,5 +6,7 @@
   "item.kubejs.logic_mechanism": "Logic Mechanism",
   "item.kubejs.fusion_mechanism": "Fusion Mechanism",
   "item.kubejs.arcane_mechanism": "Arcane Mechanism",
-  "item.kubejs.meow_star": "Meow Star"
+  "item.kubejs.meow_star": "Meow Star",
+  "meowsmp.questy.klawisz": "Press [%s] to open the quests.",
+  "meowsmp.questy.ekwipunek": "To open the quests, open your inventory and click the book icon in the top left corner."
 }

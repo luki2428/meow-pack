@@ -7,6 +7,7 @@
 // - Klawisz nowego moda też zostanie odpięty. Jeśli ma działać od razu, dopisz jego nazwę do KEYS_KEPT
 //   (nazwy są w options.txt, bez "key_" na początku). Dopisanie nazwy przywraca klawisz także obecnym graczom.
 // - Po "Zresetuj wszystkie" klawisze modów wracają, a przy następnym starcie gry skrypt sprząta od nowa.
+// - Questom, które nie mają klawisza od autora moda, skrypt raz nadaje wolny klawisz (KEYS_GIVEN).
 
 if (Platform.isClientEnvironment()) {
   let KEYS_KEPT = [
@@ -58,6 +59,11 @@ if (Platform.isClientEnvironment()) {
   ]
   // Całe mody, których klawiszy nie ruszamy: JEI działa tylko w oknach, a mapy Xaero gracz włącza sam w launcherze
   let KEYS_KEPT_GROUPS = ['key.jei.', 'gui.xaero']
+  // Klawisze od paczki dla funkcji, którym mod nie dał żadnego: pierwszy wolny z listy. Nadajemy je tylko raz, a gracza, który
+  // ma już własny, nie ruszamy. Wiadomość o klawiszu questów pokazuje meowsmp_questy_wiadomosc.js.
+  let KEYS_GIVEN = {
+    'key.ftbquests.quests': ['k', 'h', 'y', 'z', 'x']   // K jak książka questów
+  }
   let KEYS_FILE = 'config/meowsmp-klawisze.json'
 
   let KeysMinecraft = Java.loadClass('net.minecraft.client.Minecraft')
@@ -69,11 +75,14 @@ if (Platform.isClientEnvironment()) {
   let tidyKeys = options => {
     let kept = {}
     KEYS_KEPT.forEach(name => { kept[name] = true })
+    Object.keys(KEYS_GIVEN).forEach(name => { kept[name] = true })
     let isKept = name => kept[name] === true || KEYS_KEPT_GROUPS.some(group => name.startsWith(group))
 
     let saved = JsonIO.read(KEYS_FILE)
     let unbound = {}
+    let given = {}
     if (saved != null && saved.odpiete != null) saved.odpiete.forEach(name => { unbound[String(name)] = true })
+    if (saved != null && saved.nadane != null) saved.nadane.forEach(name => { given[String(name)] = true })
 
     let keys = []
     for (let i = 0; i < options.keyMappings.length; i++) keys.push(options.keyMappings[i])
@@ -81,7 +90,10 @@ if (Platform.isClientEnvironment()) {
     // "Zresetuj wszystkie" przywraca klawisze modów: gdy wróciła większość odpiętych, zacznij od nowa
     let ours = keys.filter(key => unbound[String(key.getName())] === true)
     let back = ours.filter(key => key.isDefault() && !key.isUnbound())
-    if (ours.length >= 20 && back.length > ours.length * 0.8) unbound = {}
+    if (ours.length >= 20 && back.length > ours.length * 0.8) {
+      unbound = {}
+      given = {}
+    }
 
     let removed = 0
     let restored = 0
@@ -102,14 +114,32 @@ if (Platform.isClientEnvironment()) {
         removed++
       }
     })
-    if (removed + restored == 0) return
+
+    // po odpinaniu, bo dopiero wtedy widać, co jest wolne
+    let assigned = 0
+    let decided = 0
+    let isTaken = code => keys.some(key => String(key.saveString()) == code && String(key.getKeyModifier()) == 'NONE')
+    Object.keys(KEYS_GIVEN).forEach(name => {
+      let key = keys.filter(k => String(k.getName()) == name)[0]
+      if (key == null || given[name] === true) return
+      given[name] = true
+      decided++
+      if (!key.isUnbound()) return
+      let free = KEYS_GIVEN[name].map(letter => 'key.keyboard.' + letter).filter(code => !isTaken(code))[0]
+      if (free == null) return
+      key.setKeyModifierAndCode(KeysModifier.NONE, KeysInput.getKey(free))
+      assigned++
+    })
+
+    if (removed + restored + decided == 0) return
     KeysMapping.resetMapping()
     options.save()
     JsonIO.write(KEYS_FILE, {
-      opis: 'Klawisze modów odpięte raz przez paczkę MeowSMP. Przypisz je w grze: Opcje > Sterowanie > Przypisane klawisze. Usuń ten plik, żeby posprzątać klawisze od nowa.',
-      odpiete: Object.keys(unbound).sort()
+      opis: 'Klawisze modów odpięte (odpiete) albo nadane (nadane) raz przez paczkę MeowSMP. Zmienisz je w grze: Opcje > Sterowanie > Przypisane klawisze. Usuń ten plik, żeby posprzątać klawisze od nowa.',
+      odpiete: Object.keys(unbound).sort(),
+      nadane: Object.keys(given).sort()
     })
-    console.info('MeowSMP: odpięte klawisze modów: ' + removed + ', przywrócone: ' + restored)
+    console.info('MeowSMP: odpięte klawisze modów: ' + removed + ', przywrócone: ' + restored + ', nadane przez paczkę: ' + assigned)
   }
 
   // Dopiero gdy zniknie ekran ładowania: wcześniej gra nie wczytała jeszcze klawiszy z options.txt i zapisalibyśmy
